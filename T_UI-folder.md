@@ -10,8 +10,8 @@ The "t-ui" folder is usually located in the internal storage of your device (not
 
 ## What's inside?
 
-The folder shows this structure:  
-**t-ui**
+The folder shows this structure:
+
 - alias.txt
 - apps.xml
 - behavior.xml
