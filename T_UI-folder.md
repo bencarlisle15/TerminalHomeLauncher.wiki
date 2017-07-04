@@ -12,14 +12,14 @@ The "t-ui" folder is usually located in the internal storage of your device (not
 
 The folder shows this structure:  
 **t-ui**  
-    -- alias.txt  
-    -- apps.xml  
-    -- behavior.xml  
-    -- cmd.xml  
-    -- notifications.xml  
-    -- suggestions.xml  
-    -- theme.xml  
-    -- toolbar.xml  
-    -- ui.xml
+- alias.txt
+- apps.xml
+- behavior.xml
+- cmd.xml
+- notifications.xml
+- suggestions.xml
+- theme.xml
+- toolbar.xml
+- ui.xml
 
 I will tell you something about every file in a dedicated section.
