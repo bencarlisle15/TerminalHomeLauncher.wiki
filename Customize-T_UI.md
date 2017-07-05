@@ -1,1 +1,1 @@
-customize
+t-ui customization files are located in the t-ui folder (more info [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/T_UI-folder)).
