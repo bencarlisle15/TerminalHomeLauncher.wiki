@@ -58,10 +58,19 @@ Then **save**, go back to t-ui and use the command `restart`.
 
 
 # Options Index
-<br><br>
+<br>
 ## behavior.xml
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-double_tap_closes | boolean | true | Lock the screen on db tap
+double_tap_closes | boolean | true | If true, t-ui will lock the screen on db tap
 double_tap_cmd | String | "" | The command that will run when you db tap the screen
+random_play | boolean | true | If true, music player will play your tracks in random order
+songs_folder | String | "" | The folder that contains your music files
+songs_from_mediastore | boolean | true | If true, t-ui will get tracks from the system Mediastore 
+tui_notification | boolean | false | If true, there will always be a notification in your status bar, telling you that t-ui is running
+auto_show_keyboard | boolean | true | If true, your keyboard will be shown everytime you go back to t-ui
+donation_message | boolean | true | If true, t-ui will remind you that you can offer me a coffee with a small donation 
+show_alias_content | boolean | true | If true, when you use an alias you'll also be able to know what command has been executed
+show_launch_history | boolean | true | If false, t-ui won't show the apps that you launch
+show_alias_suggestions | boolean | true | If true, t-ui will suggest aliases
