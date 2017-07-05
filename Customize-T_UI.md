@@ -38,16 +38,16 @@ Use the command
 but replace "file.xml" with one of suggestions.xml, behavior.xml, ui.xml, ...  
 This will open the corresponding file.
 
-Then, look for the line that starts with "<optionName" (where "optionName" is the option that you want to change) and replace the value of the attribute "value".
+Then, look for the line that starts with `<optionName` (where "optionName" is the option that you want to change) and replace the value of the attribute "value".
 
 For example, let's say that you want to set your output color to green.  
 Use the command  
 `config -open theme.xml`  
 
-Then look for the line that begins with "<output_color".
+Then look for the line that begins with `<output_color`.
 
 When you find it, it should look like that:  
-`<output_color value="#123456"/>
+`<output_color value="#123456"/>`
 
 We want output_color to be green (#00ff00).
 
