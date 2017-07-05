@@ -59,6 +59,6 @@ Then **save**, go back to t-ui and use the command `restart`.
 
 # Options Index
 
-+-------+----------+------+
-|la     | cacacc   | puzzz|
-+-------+----------+------+
+|:- Header -:|:- Header -:|
+|   Row      |   Row      |
+|   Row      |   Row      |
