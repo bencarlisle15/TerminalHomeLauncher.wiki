@@ -54,4 +54,4 @@ We want output_color to be green (#00ff00).
 So, change what's after "value=", and it will look like that:  
 `<output_color value="#00ff00">`
 
-Then **save**, go back t-ui and use the command `restart`.
+Then **save**, go back to t-ui and use the command `restart`.
