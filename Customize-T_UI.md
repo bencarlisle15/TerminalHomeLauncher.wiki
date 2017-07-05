@@ -56,8 +56,10 @@ So, change what's after "value=", and it will look like that:
 
 Then **save**, go back to t-ui and use the command `restart`.
 
+<br><br>
 
 # Options Index
+
 <br>
 
 ## behavior.xml
