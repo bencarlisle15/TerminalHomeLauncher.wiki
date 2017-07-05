@@ -92,17 +92,17 @@ default_search | Param | "-gg" | The param that will be used if you type `search
 --- | --- | --- | ---
 enabled | boolean | true | If false, suggestions won't be shown
 transparent | boolean | false | If true, background will be transparent
-default_text_color | color | #000000 (black) | The default text color
-default_bg_color | color | #ffffff (white) | The default background color
-apps_text_color | color | "" (null) | Apps suggestions text color
-apps_bg_color | color | #00897B (teal) | Apps suggestions background color
-alias_text_color | color | "" (null) | Aliases suggestions text color
-alias_bg_color | color | #FF5722 (orange) | Aliases suggestions background color
-cmd_text_color | color | "" (null) | Commands suggestions text color
-cmd_bg_color | color | #76FF03 (green) | Commands suggestions background color
-song_text_color | color | "" (null) | Songs suggestions text color
-song_bg_color | color | #EEFF41 (yellow) | Songs suggestions background color
-contact_text_color | color | "" (null) | Contacts suggestions text color
-contact_bg_color | color | #64FFDA (light blue) | Contacts suggestions background color
-file_text_color | color | "" (null) | Files suggestions text color
-file_bg_color | color | #03A9F4 (blue) | Files suggestions background color
+default_text_color | color | #000000 | The default text color
+default_bg_color | color | #ffffff | The default background color
+apps_text_color | color | "" | Apps suggestions text color
+apps_bg_color | color | #00897B | Apps suggestions background color
+alias_text_color | color | "" | Aliases suggestions text color
+alias_bg_color | color | #FF5722 | Aliases suggestions background color
+cmd_text_color | color | "" | Commands suggestions text color
+cmd_bg_color | color | #76FF03 | Commands suggestions background color
+song_text_color | color | "" | Songs suggestions text color
+song_bg_color | color | #EEFF41 | Songs suggestions background color
+contact_text_color | color | "" | Contacts suggestions text color
+contact_bg_color | color | #64FFDA | Contacts suggestions background color
+file_text_color | color | "" | Files suggestions text color
+file_bg_color | color | #03A9F4 | Files suggestions background color
