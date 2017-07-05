@@ -59,4 +59,6 @@ Then **save**, go back to t-ui and use the command `restart`.
 
 # Options Index
 
-la cacca_puzza_di _ negro
++-------+----------+------+
+|la     | cacacc   | puzzz|
++-------+----------+------+
