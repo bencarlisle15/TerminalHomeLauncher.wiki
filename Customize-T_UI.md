@@ -59,6 +59,9 @@ Then **save**, go back to t-ui and use the command `restart`.
 
 # Options Index
 
-|:- Header -:|:- Header -:|
-|   Row      |   Row      |
-|   Row      |   Row      |
+## behavior.xml
+
+|     **NAME**      |    **TYPE**    |    **DEFAULT**    |  
+|--------------------------------------------------------|  
+|double_tap_closes  |boolean         |true               |  
+|--------------------------------------------------------|  
