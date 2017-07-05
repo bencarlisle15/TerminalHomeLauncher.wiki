@@ -108,3 +108,48 @@ contact_text_color | color | "" | Contacts suggestions text color
 contact_bg_color | color | #64FFDA | Contacts suggestions background color
 file_text_color | color | "" | Files suggestions text color
 file_bg_color | color | #03A9F4 | Files suggestions background color
+
+<br>
+
+## theme.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+input_color | color | #ff00ff00 | Input color
+output_color | color | #ffffffff | Output color
+bg_color | color | #ff000000 | Background color
+device_color | color | #ffff9800 | Device label color
+ram_color | color | #fff44336 | RAM label color
+toolbar_color | color | #ffff0000 | Toolbar icons color
+enter_color | color | #ffffffff | Enter icon color
+overlay_color | color | #80000000 | The overlay that overlaps to the background (only when system_wallpaper is true)
+
+<br>
+
+## toolbar.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+enabled | boolean | true | If false, toolbar is hidden
+
+<br>
+
+## ui.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+show_username_ssninfo | boolean | true | If true, your username will be shown in session info
+show_ssninfo | boolean | true | If true, when your input field is empty there will be a short line with the current path and (optionally) username
+linux_like | boolean | true | Switch between t-ui session info and linux session info
+show_path_ssninfo | boolean | true | If true, session info will contain path
+show_devicename_ssninfo | boolean | true | If true, your device name will be shown in session info
+show_enter_button | boolean | true | hide/show the enter button
+system_font | boolean | false | If false, t-ui font will be used for all texts (Lucida Console)
+font_size | int | 15 | An integer that will be used to scale ui
+input_bottom | boolean | true | If false, input field will be placed on top of the screen
+show_ram | boolean | true | If true, there will be a small label on top of the screen containing your current free RAM
+show_device_name | boolean | true | If true, your device name will be shown in a small label on top of the screen
+username | String | user | Your username
+deviceName | String | "" | Your device name
+system_wallpaper | boolean | false | If true, your system wallpaper will be used as background
+fullscreen | boolean | false | If true, t-ui will run in fullscreen mode
