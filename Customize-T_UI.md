@@ -63,8 +63,8 @@ Then **save**, go back to t-ui and use the command `restart`.
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-double_tap_closes | boolean | true | If true, t-ui will lock the screen on db tap
-double_tap_cmd | String | "" | The command that will run when you db tap the screen
+double_tap_closes | boolean | true | If true, t-ui will lock the screen on double tap
+double_tap_cmd | String | "" | The command that will run when you touch two times the screen quickly
 random_play | boolean | true | If true, music player will play your tracks in random order
 songs_folder | String | "" | The folder that contains your music files
 songs_from_mediastore | boolean | true | If true, t-ui will get tracks from the system Mediastore 
