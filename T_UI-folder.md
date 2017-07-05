@@ -21,5 +21,3 @@ The folder shows this structure:
 - theme.xml
 - toolbar.xml
 - ui.xml
-
-I will tell you something about every file in a dedicated section.
