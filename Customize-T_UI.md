@@ -76,6 +76,7 @@ show_alias_content | boolean | true | If true, when you use an alias you'll also
 show_launch_history | boolean | true | If false, t-ui won't show the apps that you launch
 show_alias_suggestions | boolean | true | If true, t-ui will suggest aliases
 
+<br>
 
 ## cmd.xml
 
