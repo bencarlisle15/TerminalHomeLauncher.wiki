@@ -9,7 +9,7 @@ That folder contains many files that tell t-ui how to work and decorate itself.
 - toolbar.xml -> options for toolbar
 - ui.xml -> enable/disable ui element, define some behaviors
 
-## How
+# How
 
 There are two ways:
 - command
@@ -19,7 +19,7 @@ There are two ways:
 When you change a value you need to restart t-ui in order to get your value applied. Use the command
 `restart`
 
-### Command
+## Command
 
 Use the command  
 `config -set`  
@@ -32,7 +32,7 @@ will set input_color to #123456.
 The bad aspect of this command is that there are some duplicated options (like "enabled"): same name, but refers to different files. "enabled" refers to notifications.xml and toolbar.xml.  
 But this is very rare, and will happen only with "enabled".
 
-### File
+## File
 
 Use the command  
 `config -open file.xml`  
