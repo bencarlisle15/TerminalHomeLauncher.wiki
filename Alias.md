@@ -21,7 +21,7 @@ There are two ways:
 - using a command
 - editing alias.txt
 
-### 1. using a command
+### 1. command
 
 You can use the command "alias -add" to append a new alias to your alias.txt. It's simple and fast, and you won't need to bother looking for the file, saving, checking syntax, etc.
 
@@ -35,3 +35,18 @@ The syntax is the following:
 
 For example:  
 `alias -add news search -g news`
+
+### 2. file
+
+Use the command:  
+`alias -file`  
+
+Then, append this line to that file:  
+`alias name=alias value`
+
+As you can see, you're able to use spaces in "alias name". You can also define a no-named alias:
+`=alias value`  
+This is pretty useful when you don't want to waste time for an emergency, or something similar.  
+For example, this would be very useful in my country:  
+`=call 112`  
+(112 is the number of police).
