@@ -29,9 +29,6 @@ For example, this:
 `config -set input_color #123456`  
 will set input_color to #123456.
 
-The bad aspect of this command is that there are some duplicated options (like "enabled"): same name, but refers to different files. "enabled" refers to notifications.xml and toolbar.xml.  
-But this is very rare, and will happen only with "enabled".
-
 ## File
 
 Use the command  
@@ -39,4 +36,18 @@ Use the command
 but replace "file.xml" with one of suggestions.xml, behavior.xml, ui.xml, ...  
 This will open the corresponding file.
 
-Then, locate the option that you want to change and replace what's after the equal mark ("=") with your custom value.
+Then, look for the line that starts with "<optionName" (where "optionName" is the option that you want to change) and replace the value of the attribute "value".
+
+For example, let's say that you want to set your output color to green.  
+Use the command  
+`config -open theme.xml`  
+
+Then look for the line that begins with "<output_color".
+
+When you find it, it should look like that:  
+`<output_color value="#123456"/>
+
+We want output_color to be green (#00ff00).
+
+So, change what's after "value=", and it will look like that:  
+`<output_color value="#00ff00">`
