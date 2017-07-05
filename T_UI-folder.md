@@ -12,7 +12,7 @@ The "t-ui" folder is usually located in the internal storage of your device (not
 
 The folder shows this structure:
 
-- alias.txt
+- alias.txt --> [Alias](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias)
 - apps.xml
 - behavior.xml
 - cmd.xml
