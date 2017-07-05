@@ -44,13 +44,13 @@ Use the command:
 Then, append this line to that file:  
 `alias name=alias value`
 
-For example:
+For example:  
 `j=call Jonathan Jerry Johnson`
 
 You can also define a no-named alias:
 `=alias value`  
 This is pretty useful when you don't want to waste time for an emergency, or something similar.  
 
-For example, this would be very useful in my country:  
+For example:  
 `=call 112`  
 (112 is the number of police).
