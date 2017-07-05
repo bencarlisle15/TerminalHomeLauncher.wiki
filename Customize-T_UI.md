@@ -58,10 +58,10 @@ Then **save**, go back to t-ui and use the command `restart`.
 
 
 # Options Index
-
+<br><br>
 ## behavior.xml
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+double_tap_closes | boolean | true | Lock the screen on db tap
+double_tap_cmd | String | "" | The command that will run when you db tap the screen
