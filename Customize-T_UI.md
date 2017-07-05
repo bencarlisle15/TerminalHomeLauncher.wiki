@@ -29,6 +29,8 @@ For example, this:
 `config -set input_color #123456`  
 will set input_color to #123456.
 
+Then use the command `restart` in order to apply your changes.
+
 ## File
 
 Use the command  
@@ -51,3 +53,5 @@ We want output_color to be green (#00ff00).
 
 So, change what's after "value=", and it will look like that:  
 `<output_color value="#00ff00">`
+
+Then **save**, go back t-ui and use the command `restart`.
