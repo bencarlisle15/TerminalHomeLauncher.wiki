@@ -87,7 +87,7 @@ clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
 default_search | Param | "-gg" | The param that will be used if you type `search apples` instead of `search -param apples` 
-time_format | String | "%m/%d/%y %H.%M" | Define the time format (check [Displaying Time](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Displaying-Time) to get further information)
+time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Displaying-Time) | "%m/%d/%y %H.%M" | Define the time format (check [Displaying Time](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Displaying-Time) to get further information)
 
 <br>
 
