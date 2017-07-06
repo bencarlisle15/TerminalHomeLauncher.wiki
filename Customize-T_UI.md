@@ -95,20 +95,20 @@ time_format | String | "%m/%d/%y %H.%M" | Define the time format (check [Display
 --- | --- | --- | ---
 enabled | boolean | true | If false, suggestions won't be shown
 transparent | boolean | false | If true, background will be transparent
-default_text_color | color | #000000 | The default text color
-default_bg_color | color | #ffffff | The default background color
-apps_text_color | color | "" | Apps suggestions text color
-apps_bg_color | color | #00897B | Apps suggestions background color
-alias_text_color | color | "" | Aliases suggestions text color
-alias_bg_color | color | #FF5722 | Aliases suggestions background color
-cmd_text_color | color | "" | Commands suggestions text color
-cmd_bg_color | color | #76FF03 | Commands suggestions background color
-song_text_color | color | "" | Songs suggestions text color
-song_bg_color | color | #EEFF41 | Songs suggestions background color
-contact_text_color | color | "" | Contacts suggestions text color
-contact_bg_color | color | #64FFDA | Contacts suggestions background color
-file_text_color | color | "" | Files suggestions text color
-file_bg_color | color | #03A9F4 | Files suggestions background color
+default_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | The default text color
+default_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffff | The default background color
+apps_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Apps suggestions text color
+apps_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00897B | Apps suggestions background color
+alias_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Aliases suggestions text color
+alias_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF5722 | Aliases suggestions background color
+cmd_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Commands suggestions text color
+cmd_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #76FF03 | Commands suggestions background color
+song_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Songs suggestions text color
+song_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #EEFF41 | Songs suggestions background color
+contact_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Contacts suggestions text color
+contact_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #64FFDA | Contacts suggestions background color
+file_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Files suggestions text color
+file_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Files suggestions background color
 
 <br>
 
@@ -116,14 +116,15 @@ file_bg_color | color | #03A9F4 | Files suggestions background color
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-input_color | color | #ff00ff00 | Input color
-output_color | color | #ffffffff | Output color
-bg_color | color | #ff000000 | Background color
-device_color | color | #ffff9800 | Device label color
-ram_color | color | #fff44336 | RAM label color
-toolbar_color | color | #ffff0000 | Toolbar icons color
-enter_color | color | #ffffffff | Enter icon color
-overlay_color | color | #80000000 | The overlay that overlaps to the background (only when system_wallpaper is true)
+input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff00ff00 | Input color
+output_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Output color
+bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | Background color
+device_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | Device label color
+ram_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | RAM label color
+toolbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff0000 | Toolbar icons color
+toolbar_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | Toolbar background color
+enter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Enter icon color
+overlay_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #80000000 | The overlay that overlaps to the background (only when system_wallpaper is true)
 
 <br>
 
