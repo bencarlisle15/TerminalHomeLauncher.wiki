@@ -26,7 +26,7 @@ or
 - An other Material Palette: [Link](https://www.materialui.co/colors)
 - Many other Colors: [Link](http://cloford.com/resources/colours/500col.htm)
 
-<br><br>
+<br>
 
 ## String
 
