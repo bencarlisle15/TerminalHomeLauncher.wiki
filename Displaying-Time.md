@@ -57,6 +57,6 @@ Output:
 10:34  
 
 `Date: %m-%d-%y%nTime: %H:%M`  
-Output:
-Date: 07/06/17
+Output:  
+Date: 07/06/17  
 Time: 10:34
