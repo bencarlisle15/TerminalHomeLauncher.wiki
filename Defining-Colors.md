@@ -1,5 +1,7 @@
 t-ui supports colors in hexadecimal representations ("\#aarrggbb") and several strings.
 
+<br>
+
 ## Hexadecimal
 
 `\#aarrggbb`  
