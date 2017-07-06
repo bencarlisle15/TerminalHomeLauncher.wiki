@@ -48,7 +48,7 @@ T-UI follows the common Linux time format guidelines, which you can find in the 
 
 ## Some examples
 
-`%m-%d-%y`  
+`%m/%d/%y`  
 Output:  
 `07/06/17`
 
@@ -58,5 +58,5 @@ Output:
 
 `Date: %m-%d-%y%nTime: %H:%M`  
 Output:  
-`Date: 07/06/17`  
+`Date: 07-06-17`  
 `Time: 10:34`
