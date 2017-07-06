@@ -4,9 +4,9 @@ t-ui supports colors in hexadecimal representations ("\#aarrggbb") and several s
 
 ## Hexadecimal
 
-`\#aarrggbb`  
+`#aarrggbb`  
 or  
-`\#rrggbb`
+`#rrggbb`
 
 - the character `#` is needed: if you don't include it, you will notice unexpected behaviors
 - `aa` represents the alpha channel, the transparency. It's optional, so you can exclude it if you don't need transparency. "00" means "completely transparent", "FF" means "fully opaque". So, "88" means "~50% transparent"
