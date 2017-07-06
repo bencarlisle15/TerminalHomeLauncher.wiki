@@ -77,6 +77,8 @@ donation_message | boolean | true | If true, t-ui will remind you that you can o
 show_alias_content | boolean | true | If true, when you use an alias you'll also be able to know what command has been executed
 show_launch_history | boolean | true | If false, t-ui won't show the apps that you launch
 show_alias_suggestions | boolean | true | If true, t-ui will suggest aliases
+clear_after_cmds | int | 20 | Auto-clear after n commands (if -1, this feature will be disabled)
+clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
 
 <br>
 
