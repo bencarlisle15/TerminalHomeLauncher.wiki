@@ -85,7 +85,7 @@ show_alias_suggestions | boolean | true | If true, t-ui will suggest aliases
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
 default_search | Param | "-gg" | The param that will be used if you type `search apples` instead of `search -param apples` 
-time_format | String | "%m/%d/%y %H.%M" | Define the time format
+time_format | String | "%m/%d/%y %H.%M" | Define the time format (check [Displaying Time](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Displaying-Time) to get further information)
 
 <br>
 
