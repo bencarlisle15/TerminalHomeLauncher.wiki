@@ -20,6 +20,12 @@ or
 - ![#3F51B5](https://placehold.it/15/3F51B5/000000?text=+) `#3F51B5`
 - ![#E040FB](https://placehold.it/15/E040FB/000000?text=+) `#E040FB`
 
+### Nice Sites:
+
+- Official Google Material Palette: [Link](https://material.io/guidelines/style/color.html)
+- An other Material Palette: [Link](https://www.materialui.co/colors)
+- Many other Colors: [Link](http://cloford.com/resources/colours/500col.htm)
+
 ## String
 
 You can use those string that represents simplified colors, which worked without problem: 
