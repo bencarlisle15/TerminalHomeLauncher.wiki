@@ -1,4 +1,4 @@
-t-ui supports colors in hexadecimal representations ("\#aarrggbb") and several string representations.
+t-ui supports colors in hexadecimal representations ("\#aarrggbb") and several strings.
 
 ## Hexadecimal
 
