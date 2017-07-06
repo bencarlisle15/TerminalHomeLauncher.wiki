@@ -38,5 +38,5 @@ You can use those string that represents simplified colors, which worked without
 - teal
 
 ```json
-   #123456
+   #990000
 ```
