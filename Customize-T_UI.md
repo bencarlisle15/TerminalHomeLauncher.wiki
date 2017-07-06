@@ -7,7 +7,7 @@ That folder contains many files that tell t-ui how to work and decorate itself.
 - suggestions.xml -> color codes for text and background of suggestions
 - theme.xml -> color codes of ui elements (input color, bg color, output, ...)
 - toolbar.xml -> options for toolbar
-- ui.xml -> enable/disable ui element, define some behaviors
+- ui.xml -> enable/disable ui elements, define some behaviors
 
 # How
 
