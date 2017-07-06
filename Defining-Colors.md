@@ -25,8 +25,8 @@ You can use those string that represents simplified colors, which worked without
 - ![#CCCCCC](https://placehold.it/15/CCCCCC/000000?text=+) lightgray
 - ![#444444](https://placehold.it/15/444444/000000?text=+) darkgray
 - ![#888888](https://placehold.it/15/888888/000000?text=+) grey
-- ![#00FFFF](https://placehold.it/15/00FFFF/000000?text=+) lightgrey
-- ![#00FFFF](https://placehold.it/15/00FFFF/000000?text=+) darkgrey
+- ![#CCCCCC](https://placehold.it/15/CCCCCC/000000?text=+) lightgrey
+- ![#444444](https://placehold.it/15/00FFFF/444444?text=+) darkgrey
 - ![#00FFFF](https://placehold.it/15/00FFFF/000000?text=+) aqua
 - ![#FF00FF](https://placehold.it/15/FF00FF/000000?text=+) fuchsia
 - ![#00FF00](https://placehold.it/15/00FF00/000000?text=+) lime
