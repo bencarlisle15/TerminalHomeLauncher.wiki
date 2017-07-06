@@ -27,7 +27,7 @@ You can use those string that represents simplified colors, which worked without
 - grey
 - lightgrey
 - darkgrey
-- aqua
+- aqua FF00FFFF
 - fuchsia
 - lime
 - maroon
@@ -41,4 +41,4 @@ You can use those string that represents simplified colors, which worked without
    #990000
 ```
 
-- ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `#f03c15`
+- ![#FF00FFFF](https://placehold.it/15/FF00FFFF/000000?text=+) aqua
