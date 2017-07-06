@@ -3,7 +3,7 @@ t-ui supports colors in hexadecimal representations ("\#aarrggbb") and several s
 ## Hexadecimal
 
 `\#aarrggbb`  
-or
+or  
 `\#rrggbb`
 
 - the character `#` is needed: if you don't include it, you will notice unexpected behaviors
