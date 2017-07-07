@@ -1,6 +1,6 @@
 ## What is an alias?
 
-An alias is way to tell t-ui to interpret a set of characters as a complex command.  
+An alias is a way to tell t-ui to interpret a set of characters as a complex command.  
 
 ## Why should this be interesting?
 
