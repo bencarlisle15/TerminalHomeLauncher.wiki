@@ -73,6 +73,7 @@ songs_folder | String | "" | The folder that contains your music files
 songs_from_mediastore | boolean | true | If true, t-ui will get tracks from the system Mediastore 
 tui_notification | boolean | false | If true, there will always be a notification in your status bar, telling you that t-ui is running
 auto_show_keyboard | boolean | true | If true, your keyboard will be shown everytime you go back to t-ui
+auto_scroll | boolean | true | If true, the terminal will be automatically scrolled down when the keyboard is open
 donation_message | boolean | true | If true, t-ui will remind you that you can offer me a coffee with a small donation 
 show_alias_content | boolean | true | If true, when you use an alias you'll also be able to know what command has been executed
 show_launch_history | boolean | true | If false, t-ui won't show the apps that you launch
