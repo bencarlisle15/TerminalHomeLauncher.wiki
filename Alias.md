@@ -27,7 +27,7 @@ You can use the command "alias -add" to append a new alias to your alias.txt. It
 
 
 There are only several negative aspects:
-- you won't be able to create a "no named alias" (an alias with an empty name, that will be triggered when you hit enter and the input field is empty)
+- you won't be able to create a "no named alias" (an alias which has an empty name, that will be triggered when you hit enter and the input field is empty)
 - you won't be able to create an alias whose name contains one or more spaces
 
 The syntax is the following:  
