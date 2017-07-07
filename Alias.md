@@ -47,7 +47,7 @@ Then, append this line to that file:
 For example:  
 `j=call Jonathan Jerry Johnson`
 
-You can also define a no-named alias:
+You can also define a no-named alias:  
 `=alias value`  
 This is pretty useful when you don't want to waste time for an emergency, or something similar.  
 
