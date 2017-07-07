@@ -32,7 +32,7 @@ or
 
 ## String
 
-You can use those string that represents simplified colors, which worked without problem: 
+You can use those strings that represent simplified colors:
 - ![#FF0000](https://placehold.it/15/FF0000/000000?text=+) `red`
 - ![#0000FF](https://placehold.it/15/0000FF/000000?text=+) `blue`
 - ![#00FF00](https://placehold.it/15/00FF00/000000?text=+) `green`
