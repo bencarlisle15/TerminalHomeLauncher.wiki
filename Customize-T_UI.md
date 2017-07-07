@@ -79,6 +79,7 @@ show_launch_history | boolean | true | If false, t-ui won't show the apps that y
 show_alias_suggestions | boolean | true | If true, t-ui will suggest aliases
 clear_after_cmds | int | 20 | Auto-clear after n commands (if -1, this feature will be disabled)
 clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
+max_lines | int | 100 | Set maximum lines to be shown in terminal (if -1, this feature will be disabled)
 
 <br>
 
