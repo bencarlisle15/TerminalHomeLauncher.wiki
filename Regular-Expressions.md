@@ -32,7 +32,8 @@ This regex **doesn't match** the text.
 
 ## Square brackets []
 
-Square brackets are used whenever you want to establish an "OR" relation between what's inside them.  
+Square brackets are used whenever you want to establish an "OR" relation between what's inside them.
+
 For example  
 `[ab]`  
 matches "a" and "b".
