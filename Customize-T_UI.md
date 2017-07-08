@@ -80,7 +80,8 @@ show_launch_history | boolean | true | If false, t-ui won't show the apps that y
 show_alias_suggestions | boolean | true | If true, t-ui will suggest aliases
 clear_after_cmds | int | 20 | Auto-clear after n commands (if -1, this feature will be disabled)
 clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
-max_lines | int | 100 | Set maximum lines to be shown in terminal (if -1, this feature will be disabled)
+max_lines | int | 100 | Set maximum lines to be shown in terminal (if -1, this feature is be disabled)
+time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Displaying-Time) | "%m/%d/%y %H.%M" | Define the time format (check [Displaying Time](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Displaying-Time) to get further information)
 
 <br>
 
@@ -89,7 +90,6 @@ max_lines | int | 100 | Set maximum lines to be shown in terminal (if -1, this f
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
 default_search | Param | "-gg" | The param that will be used if you type `search apples` instead of `search -param apples` 
-time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Displaying-Time) | "%m/%d/%y %H.%M" | Define the time format (check [Displaying Time](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Displaying-Time) to get further information)
 
 <br>
 
@@ -129,6 +129,10 @@ toolbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/De
 toolbar_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | Toolbar background color
 enter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Enter icon color
 overlay_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #80000000 | The overlay that overlaps to the background (only when system_wallpaper is true)
+battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Battery label color when the battery level is high
+battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FFEB3B | Battery label color when the battery level is medium
+battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF5722 | Battery label color when the battery level is low
+time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Time label color
 
 <br>
 
@@ -153,8 +157,11 @@ show_enter_button | boolean | true | hide/show the enter button
 system_font | boolean | false | If false, t-ui font will be used for all texts (Lucida Console)
 font_size | int | 15 | An integer that will be used to scale ui
 input_bottom | boolean | true | If false, input field will be placed on top of the screen
-show_ram | boolean | true | If true, there will be a small label on top of the screen containing your current free RAM
+show_ram | boolean | true | If true, there will be a label on top of the screen containing your current free RAM
 show_device_name | boolean | true | If true, your device name will be shown in a small label on top of the screen
+show_battery | boolean | true | If true, there will be a small label containing the current battery percentage on top of the screen
+enable_battery_status | boolean | If true, battery color will change when your battery level reach different percentages [battery_color high, battery_color_medium, battery_color_low](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml). If false, only **battery_color_high** is used
+show_time | boolean | true | If true, there will be a small label containing the current time on top of the screen (with the format that you specified in [time_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)
 username | String | user | Your username
 deviceName | String | "" | Your device name
 system_wallpaper | boolean | false | If true, your system wallpaper will be used as background
