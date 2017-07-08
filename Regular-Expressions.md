@@ -1,4 +1,4 @@
-# What is a regular expression
+## What is a regular expression
 
 A regular expression (or "regex") is a sequence of characters that is used to match a longer list of characters. 
 
@@ -37,6 +37,11 @@ For example
 `[ab]`  
 matches "a" and "b".
 
-So, this regex:
+This regex:  
 `file[01234]`  
-will match "file0", "file1", "file2", "file3" and "file4".
+will match 
+- file0
+- file1
+- file2
+- file3
+- file4
