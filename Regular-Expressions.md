@@ -59,6 +59,14 @@ A quantifier is a symbol that tells how much times you want to match a specific 
 {n} | exactly n times | `hel{2}o` | "hello" 
 {n,m} | n to m times | `hel{0,3}o` | "heo" or "helo" or "hello" or "helllo"
 
+## Dot (.)
+
+Dot means **any** character!
+
+For example, this regex:  
+`.{4}` 
+will match **any** word long exactly 4 characters.
+
 ## Great sites
 
 - [Rubular](http://rubular.com/) -> a regex tester
