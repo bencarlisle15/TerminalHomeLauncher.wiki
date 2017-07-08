@@ -1,32 +1,31 @@
 ## What is an alias?
 
-An alias is a way to tell t-ui to interpret a set of characters as a complex command.  
+An alias allows you to make new shortcuts and synonyms for commonly used commands.
 
-## Why should this be interesting?
+## Why should I be interested in this?
 
-I usually try to ping google.com in order to check my internet connection speed:  
-`ping -c 10 google.com`
+For example, if you usually try to ping google.com in order to check your internet connection speed, it
+is really bothering to type every single time this command:  
+  
+`ping -c 10 google.com`  
+  
+To avoid this you can set up the alias pg that will tell t-ui to launch the above long command for you.  
 
-
-But it's really bothering to type everytime that long command.  
-So I create an alias like "pg" (Ping Google):  
 `pg=ping -c 10 google.com`
 
-
-Now, anytime I want to check my internet speed I can simply type "pg", instead of that long command.
+Now, anytime you want to check your internet speed you can simply type "pg".
 
 ## Nice! How do I create one?
 
 There are two ways:
-- using a command
-- editing alias.txt
+- using the t-ui command "alias"
+- editing the file alias.txt
 
-### 1. command
+### 1. Using the command
 
-You can use the command "alias -add" to append a new alias to your alias.txt. It's simple and fast, and you won't need to bother looking for the file, saving, checking syntax, etc.
+You can use the command "alias -add" to append a new alias to your alias.txt file. It's simple and fast, and you won't need to bother looking for the file, saving, checking syntax, etc.
 
-
-There are only several negative aspects:
+Be aware that this method has some limitations:
 - you won't be able to create a "no named alias" (an alias which has an empty name, that will be triggered when you hit enter and the input field is empty)
 - you won't be able to create an alias whose name contains one or more spaces
 
@@ -36,21 +35,20 @@ The syntax is the following:
 For example:  
 `alias -add news search -g news`
 
-### 2. file
+### 2. Editing the text file
 
-Use the command:  
+Open the text file using:
 `alias -file`  
 
 Then, append this line to that file:  
 `alias name=alias value`
 
 For example:  
-`j=call Jonathan Jerry Johnson`
+`j=call John Doe`
 
-You can also define a no-named alias:  
+You can also define a no-named alias by adding this line:  
 `=alias value`  
 This is pretty useful when you don't want to waste time for an emergency, or something similar.  
 
 For example:  
-`=call 112`  
-(112 is the number of police).
+`=call 911`  
