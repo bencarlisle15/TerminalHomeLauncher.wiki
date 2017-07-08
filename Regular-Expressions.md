@@ -47,6 +47,18 @@ will match
 - file3
 - file4
 
+## Quantifiers
+
+A quantifier is a symbol that tells how much times you want to match a specific character.
+
+**Symbol** | **Times** | **Example** | **Example match**
+--- | --- | --- | ---
+? | 0-1 times | `hello?` | "hell" or "hello"
++ | >= 1 times | `hello+` | "hello" or "helloo" or "hellooo" or ...
+* | >= 0 times | `hello*`| "hell" or "hello" or "helloo" or ...
+{n} | exactly n times | `hel{2}o` | "hello" 
+{n,m} | n to m times | `hel{0,3}o` | "heo" or "helo" or "hello" or "helllo"
+
 ## Great sites
 
 - [Rubular](http://rubular.com/) -> a regex tester
