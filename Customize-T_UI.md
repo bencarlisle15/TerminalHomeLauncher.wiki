@@ -161,7 +161,7 @@ input_bottom | boolean | true | If false, input field will be placed on top of t
 show_ram | boolean | true | If true, there will be a label on top of the screen containing your current free RAM
 show_device_name | boolean | true | If true, your device name will be shown in a small label on top of the screen
 show_battery | boolean | true | If true, there will be a small label containing the current battery percentage on top of the screen
-enable_battery_status | boolean | If true, battery color will change when your battery level reach different percentages [battery_color high, battery_color_medium, battery_color_low](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml). If false, only **battery_color_high** is used
+enable_battery_status | boolean | true | If true, battery color will change when your battery level reach different percentages [battery_color high, battery_color_medium, battery_color_low](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml). If false, only **battery_color_high** is used
 show_time | boolean | true | If true, there will be a small label containing the current time on top of the screen (with the format that you specified in [time_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)
 username | String | user | Your username
 deviceName | String | "" | Your device name
