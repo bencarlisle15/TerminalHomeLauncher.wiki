@@ -2,41 +2,42 @@ t-ui customization files are located in the t-ui folder (check [T_UI Folder](htt
 
 That folder contains many files that tell t-ui how to work and decorate itself.  
 
-- behavior.xml -> many options that define the behavior of t-ui in many situations
-- cmd.xml -> options for the behavior of some commands
-- suggestions.xml -> color codes for text and background of suggestions
-- theme.xml -> color codes of ui elements (input, bg, output, ...)
+- behavior.xml -> define the behavior of t-ui in many situations
+- cmd.xml -> behavior of some commands
+- suggestions.xml -> color of text and background of suggestions
+- theme.xml -> color of ui elements (input, bg, output, ...)
 - toolbar.xml -> options for toolbar
 - ui.xml -> enable/disable ui elements, define some behaviors
 
-# How
+**Note that colors are defined in the configuration files in hexadecimal format. Refer to Defining Colors if you are not familiar with this format.**
+
+# How to
 
 There are two ways:
-- command
-- file
+- using the t-ui command-line
+- editing the file
 
 **IMPORTANT:**
-When you change a value you need to restart t-ui in order to get your value applied. Use the command
-`restart`
+When you change a value you need to restart t-ui in order to get your value applied. To do so use the command
+`restart`.
 
-## Command
+## Command-line approach
 
 Use the command  
-`config -set`  
-to change the value of a field.
+`config -set optionName value`  
+The autocompletion will give you a list of available options to change.
 
 For example, this:  
 `config -set input_color #123456`  
 will set input_color to #123456.
 
-Then use the command `restart` in order to apply your changes.
+Don’t forget to use the command `restart` in order to apply your changes.
 
-## File
+## File approach
 
 Use the command  
 `config -open file.xml`  
-but replace "file.xml" with one of suggestions.xml, behavior.xml, ui.xml, ...  
-This will open the corresponding file.
+The autocompletion will give you a list of available files to open.
 
 Then, look for the line that starts with `<optionName` (where "optionName" is the option that you want to change) and replace the value of the attribute "value".
 
