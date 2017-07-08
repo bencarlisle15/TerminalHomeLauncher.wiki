@@ -46,3 +46,9 @@ will match
 - file2
 - file3
 - file4
+
+## Great sites
+
+- [Rubular](http://rubular.com/) -> a regex tester
+- [Regex Primer: Part 1](http://www.agillo.net/regex-primer-part-1/) -> this is the tutorial which I followed when I was learning regular expressions
+- [Regex Primer: Part 2](http://www.agillo.net/regex-primer-part-2/) -> as above, but the second part
