@@ -27,9 +27,7 @@ The next time you start t-ui, you will be asked if you want to grant notificatio
 
 ## Set a filter
 
-You can set a filter over notifications. 
-
-For example, this command:  
+This command:  
 `notifications -title [df]og`  
 will set a filter which excludes every notifications whoes title matches this [Regular Expression](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions).
 
