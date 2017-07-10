@@ -29,7 +29,7 @@ The next time you start t-ui, you will be asked if you want to grant notificatio
 
 This command:  
 `notifications -title [df]og`  
-will set a filter which excludes every notifications whoes title matches this [Regular Expression](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions).
+will set a filter which excludes every notifications whose title matches this [Regular Expression](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions).
 
 So, every notifications which contains the word "dog" or the word "fog" in its title won't be shown.
 
