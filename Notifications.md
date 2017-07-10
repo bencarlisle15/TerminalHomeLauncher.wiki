@@ -9,4 +9,4 @@ t-ui allows you to see notifications directly inside the launcher, alongside you
 
 Then **save**, go back to t-ui and use the command `restart`.
 
-The next time you start t-ui, you will be asked if you want to grant notifications access to t-ui.
+The next time you start t-ui, you will be asked if you want to grant notifications access.
