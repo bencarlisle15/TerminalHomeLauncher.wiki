@@ -33,7 +33,7 @@ will set a filter with id "1" which excludes every notifications whose title mat
 
 So, every notifications which contains the word "dog" or the word "fog" in its title won't be shown.
 
-"id" can be any integer value, and it needed to create filter groups.
+"id" can be any integer value, it's needed to create filter groups.
 
 **Tip**: have a look at the [Regular Expressions](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions).
 
@@ -57,9 +57,11 @@ For example, let's take this notification:
 - Text: Hey man, I love t-ui!
 
 1. We set a a filter on title with id 2:  
-`notifications -title_filter 2 Jo.*` -> this excludes every notification whose title begins with "Jo"  
-2. We set a filter on text with id 2:
-`notifications -text_filter 2 ?` -> this excludes every notification whose text contains a "?"
+`notifications -title_filter 2 Jo.*`  
+this excludes every notification whose title begins with "Jo"  
+2. We set a filter on text with id 2:  
+`notifications -text_filter 2 ?`  
+this excludes every notification whose text contains a "?"
 
 Now, we created a filter group. You can see that you only need to set the same id to two or more filters in order to get a group.
 
