@@ -9,7 +9,7 @@ or
 `#rrggbb`
 
 - the character `#` is needed: if you don't include it, you will notice unexpected behaviors
-- `aa` represents the alpha channel, the transparency. It's optional, so you can exclude it if you don't need transparency. "00" means "completely transparent", "FF" means "fully opaque". So, "88" means "~50% transparent"
+- `aa` represents the alpha channel, the transparency. It's optional, so you can exclude it if you don't need transparency. "FF" means "completely transparent", "00" means "fully opaque". So, "80" means "~50% transparent"
 - `rr` represents the red color
 - `gg` represents the green color
 - `bb` represents the blue color
@@ -21,6 +21,14 @@ or
 - ![#607D8B](https://placehold.it/15/607D8B/000000?text=+) `#607D8B`
 - ![#3F51B5](https://placehold.it/15/3F51B5/000000?text=+) `#3F51B5`
 - ![#E040FB](https://placehold.it/15/E040FB/000000?text=+) `#E040FB`
+
+### Fully transparent color:
+
+- `#FF000000` (but every color with alpha "FF" is ok)
+
+### Fully opaque color
+
+- `#00rrggbb` (replace rrggbb with whatever you want)
 
 ### Nice Sites:
 
