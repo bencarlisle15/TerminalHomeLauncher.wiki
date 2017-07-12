@@ -1,16 +1,50 @@
 ## RAM
 
+You can set your preferred time format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml) for further information).
+
+Values:
+1. available RAM -> `%av`
+2. total RAM -> `%tot`
+
+You have to choose a unit (TeraByte, GigaByte, MegaByte, KiloByte, Byte). You can also get the percentage of available RAM.
+
+In order to apply a unit, append its **acronym** (*tb*, *gb*, *mb*, *kb*, *b*) at the value that you want to get.  
+For example:  
+`%av**gb**`  
+means "Available RAM in GigaBytes".
+
+You can get the **percentage** appending the "percentage" (%) mark:  
+`%av**%**`
+
+### Some examples
+
+- `Available RAM: %avtb TB of %tottb TB (%av%%)` -> `Available RAM 0.05 TB of 0.1 TB (50%)`
+- `%avgb GB / %totmb MB`-> `0.7 GB / 1024 MB`
+
 ## Storage
+
+You can set your preferred storage format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml) for further information).
+
+Values:
+- available internal storage -> `%iav`
+- total internal storage -> `%itot`
+- available external storage -> `%eav`
+- total external storage -> `%etot`
+
+As you can read in [Displaying RAM](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#ram), you have to append the unit after the value.
+
+### Some examples
+
+- `Ìnternal: %iavmb MB of %itotmb MB (%iav%%)` -> `Internal: 500 MB of 1024 MB (49%)`
+- `External: %eavgb GB of %etottb TB` -> `External: 0.1 GB of 0.001 TB`
 
 ## Battery
 
 ## Time
 
-You can set your preferred time format in cmd.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI) for further information).
+You can set your preferred time format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml) for further information).
 
 T-UI follows the common Linux time format guidelines, which you can find in the following table.
-
-## Time Format
 
 **Format** | **Description**
 --- | --- |
@@ -54,7 +88,7 @@ T-UI follows the common Linux time format guidelines, which you can find in the 
 %y | last two digits of year (00..99)
 %Y | year
 
-## Some examples
+### Some examples
 
 `%m/%d/%y`  
 Output:  
