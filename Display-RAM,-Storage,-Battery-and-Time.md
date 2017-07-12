@@ -1,20 +1,20 @@
 ## RAM
 
-You can set your preferred time format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml) for further information).
+You can set your preferred time format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
 
 Values:
 1. available RAM -> `%av`
 2. total RAM -> `%tot`
 
-You have to choose a unit (TeraByte, GigaByte, MegaByte, KiloByte, Byte). You can also get the percentage of available RAM.
+You have to choose a unit (*TeraByte*, *GigaByte*, *MegaByte*, *KiloByte*, *Byte*). You can also get the *percentage* of available RAM.
 
 In order to apply a unit, append its **acronym** (*tb*, *gb*, *mb*, *kb*, *b*) at the value that you want to get.  
 For example:  
-`%av**gb**`  
+`%avgb`  
 means "Available RAM in GigaBytes".
 
-You can get the **percentage** appending the "percentage" (%) mark:  
-`%av**%**`
+You can get the **percentage** appending the "percentage" (*%*) mark:  
+`%av%`
 
 ### Some examples
 
@@ -23,7 +23,7 @@ You can get the **percentage** appending the "percentage" (%) mark:
 
 ## Storage
 
-You can set your preferred storage format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml) for further information).
+You can set your preferred storage format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
 
 Values:
 - available internal storage -> `%iav`
@@ -40,9 +40,18 @@ As you can read in [Displaying RAM](https://github.com/Andre1299/TUI-ConsoleLaun
 
 ## Battery
 
+You can set your preferred battery format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+
+Values:
+- Battery percentage: `%v`
+
+### Example:
+
+- `Battery: %v%` -> `Battery: 90%`
+
 ## Time
 
-You can set your preferred time format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml) for further information).
+You can set your preferred time format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
 
 T-UI follows the common Linux time format guidelines, which you can find in the following table.
 
@@ -102,3 +111,14 @@ Output:
 Output:  
 `Date: 07-06-17`  
 `Time: 10:34`
+
+## Going newline
+
+All of the formats in this page support the newline (*%n*).
+
+### Example
+
+- `Battery:%n%v%`
+<br>
+Battery:  
+90%
