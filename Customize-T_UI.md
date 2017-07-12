@@ -83,9 +83,9 @@ clear_after_cmds | int | 20 | Auto-clear after n commands (if -1, this feature w
 clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
 max_lines | int | 100 | Set maximum lines to be shown in terminal (if -1, this feature is be disabled)
 time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#time) | "%m/%d/%y %H.%M" | Define the time format (see also [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#time))
-ram_format | [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#ram)| "Available RAM: %avgb Gb of %totgb (%av%%)" | Define the RAM format
-battery_format | 
-storage_format
+ram_format | [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#ram)| "Available RAM: %avgb Gb of %totgb (%av%%)" | Define the RAM format (see also [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#ram))
+battery_format | [Battery format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#battery) | "%v %" | Define the battery format (see also [Battery format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#battery))
+storage_format | [Storage format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#storage) | "Internal Storage: %iavmb Mb of %itotmb Mb (%iav%%)" | Define the storage format (see also [Storage format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#storage))
 
 <br>
 
