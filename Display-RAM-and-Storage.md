@@ -1,1 +1,3 @@
-ooo
+# RAM
+
+# Storage
