@@ -120,5 +120,5 @@ All of the formats in this page support the newline (*%n*).
 
 - `Battery:%n%v%`
 <br>
-Battery:  
+Battery:<br>
 90%
