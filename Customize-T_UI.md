@@ -198,6 +198,6 @@ default_app_n5 | app | "null" | The fifth default-suggested app
 <br>
 
 **Important**: default_app_n... can assume those values:
-- "most_used" --> t-ui will manage this slot: the most used apps on your device will be placed there
-- "null" --> this slot will be disabled
+- "*most_used*" --> t-ui will manage this slot: the most used apps on your device will be placed there
+- "*null*" --> this slot will be disabled
 - "*any package*" --> this slot will always contains this app
