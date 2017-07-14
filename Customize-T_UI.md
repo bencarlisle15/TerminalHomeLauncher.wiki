@@ -195,6 +195,7 @@ default_app_n2 | app | "most_used" | The second default-suggested app
 default_app_n3 | app | "com.android.vending" | The third default-suggested app
 default_app_n4 | app | "null" | The fourth default-suggested app
 default_app_n5 | app | "null" | The fifth default-suggested app
+<br>
 
 **Important**: default_app_n... can assume those values:
 - "most_used" --> t-ui will manage this slot: the most used apps on your device will be placed there
