@@ -78,3 +78,28 @@ You can apply a filter (or a group of filters) to a single app with this command
 
 For example, this will apply the above filter group only to WhatsApp (and not, for example, to gmail):  
 `notifications -apply_filter 2 WhatsApp`
+
+## Format notifications
+
+You can customize the format used to show notifications. Check the file "notifications.xml".
+
+Values:
+- sender app package: `%pkg`
+- sender app name: `%app`
+- notification title: `%ttl`
+- notification text: `%txt`
+- time/date: `%t`
+- newline: `%n`
+
+### Some example
+
+`[%t] --> {%pkg}%n%ttl --- %txt`
+
+[09.43.50] --> {com.whatsapp.android}  
+Johnatan --- Hey, do you like t-ui?
+
+
+`%pkg (%t) --> %ttl%n%txt`
+
+com.whatsapp.android (09.43.50) --> Johnatan  
+Hey do you like t-ui?
