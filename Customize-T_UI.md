@@ -172,3 +172,31 @@ username | String | user | Your username
 deviceName | String | "" | Your device name
 system_wallpaper | boolean | false | If true, your system wallpaper will be used as background
 fullscreen | boolean | false | If true, t-ui will run in fullscreen mode
+
+<br>
+
+## notifications.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+show_notifications | boolean | false | If true, t-ui will show notifications that appears in status bar
+default_app_state | boolean | true | If true, t-ui will show notifications from all apps, unless they are 	explicitly excluded. If false, t-ui won't show a notification from a specific app unless it was 	explicitly included
+default_color | [Color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "#00FF00" | The default color of notifications
+notification_format | [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) | "[%t] %pkg: %ttl --- %txt" | See [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) for more details
+
+<br>
+
+## apps.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+default_app_n1 | app | "most_used" | The first default-suggested app
+default_app_n2 | app | "most_used" | The second default-suggested app
+default_app_n3 | app | "com.android.vending" | The third default-suggested app
+default_app_n4 | app | "null" | The fourth default-suggested app
+default_app_n5 | app | "null" | The fifth default-suggested app
+
+**Important**: default_app_n... can assume those values:
+- "most_used" --> t-ui will manage this slot: the most used apps on your device will be placed there
+- "null" --> this slot will be disabled
+- "*any package*" --> this slot will always contains this app
