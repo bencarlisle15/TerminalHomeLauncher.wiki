@@ -157,7 +157,6 @@ enabled | boolean | true | If false, toolbar is hidden
 --- | --- | --- | ---
 show_username_ssninfo | boolean | true | If true, your username will be shown in session info
 show_ssninfo | boolean | true | If true, when your input field is empty there will be a short line with the current path and (optionally) username
-linux_like | boolean | true | Switch between t-ui session info and linux session info
 show_path_ssninfo | boolean | true | If true, session info will contain path
 show_devicename_ssninfo | boolean | true | If true, your device name will be shown in session info
 show_enter_button | boolean | true | hide/show the enter button
