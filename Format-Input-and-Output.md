@@ -9,5 +9,6 @@ Values:
 ### Some examples
 
 - `[%t] %p %i` -> [09.12.54] $ echo t-ui!
-- `%t%n%p %i` -> 09.12.54  
-                 $ echo t-ui!
+- `%t%n%p %i`  
+09.12.54  
+$ echo t-ui!
