@@ -12,3 +12,14 @@ Values:
 - `%t%n%p %i`  
 09.12.54  
 $ echo t-ui!
+
+## Format output
+
+Values:
+- output text: `%o`
+- time/date: `%t¡` (check [time_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
+- newline: `%n`
+
+### Example
+
+- `[%t] %o` -> [09.12.54] t-ui!
