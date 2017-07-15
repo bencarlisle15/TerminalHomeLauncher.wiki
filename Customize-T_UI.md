@@ -87,7 +87,7 @@ ram_format | [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/
 battery_format | [Battery format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#battery) | "%v %" | Define the battery format (see also [Battery format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#battery))
 storage_format | [Storage format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#storage) | "Internal Storage: %iavmb Mb of %itotmb Mb (%iav%%)" | Define the storage format (see also [Storage format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#storage))
 input_format | [Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input-and-Output) | "[%t] %p %i" | Define the input format (check [input format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input-and-Output))
-output_format | [Output format]([Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input-and-Output) | "%o" | Define the output format (check [output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input-and-Output))
+output_format | [Output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input-and-Output) | "%o" | Define the output format (check [output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input-and-Output))
 
 <br>
 
