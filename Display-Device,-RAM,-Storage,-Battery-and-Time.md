@@ -14,6 +14,7 @@ You can set your preferred RAM format in behavior.xml (see [Customize T_UI](http
 Values:
 1. available RAM -> `%av`
 2. total RAM -> `%tot`
+3. newline -> `%n`
 
 You have to choose a unit (*TeraByte*, *GigaByte*, *MegaByte*, *KiloByte*, *Byte*). You can also get the *percentage* of available RAM.
 
@@ -39,6 +40,7 @@ Values:
 - total internal storage -> `%itot`
 - available external storage -> `%eav`
 - total external storage -> `%etot`
+- newline -> `%n`
 
 As you can read in [Displaying RAM](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#ram), you have to append the unit after the value.
 
@@ -53,6 +55,7 @@ You can set your preferred battery format in behavior.xml (see [Customize T_UI](
 
 Values:
 - Battery percentage: `%v`
+- newline -> `%n`
 
 ### Example:
 
