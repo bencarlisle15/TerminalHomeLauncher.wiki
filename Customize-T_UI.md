@@ -173,6 +173,13 @@ username | String | user | Your username
 deviceName | String | "" | Your device name
 system_wallpaper | boolean | false | If true, your system wallpaper will be used as background
 fullscreen | boolean | false | If true, t-ui will run in fullscreen mode
+device_index | int | 0 | This is used to order the labels on top of the screen
+ram_index | int | 1 | This is used to order the labels on top of the screen
+battery_index | int | 2 | This is used to order the labels on top of the screen
+time_index | int | 3 | This is used to order the labels on top of the screen
+storage_index | int | 4 | This is used to order the labels on top of the screen
+input_prefix | String | "$ " | The prefix placed before every input
+input_root_prefix | String | "#" | The prefix placed before a root command ("su ...")
 
 <br>
 
