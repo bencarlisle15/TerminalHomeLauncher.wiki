@@ -5,7 +5,7 @@ t-ui allows you to see notifications directly inside the launcher, alongside you
 Use the command  
 `config -set show_notifications true`
 
-Restart t-ui with the command
+Restart t-ui with the command  
 `restart`
 
 The next time you start t-ui, you will be asked if you want to grant notifications access.
