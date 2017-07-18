@@ -8,7 +8,7 @@ Use the command
 Restart t-ui with the command  
 `restart`
 
-The next time you start t-ui, you will be asked if you want to grant notifications access.
+Then, grant the notifications access to t-ui.
 
 ## Include an application
 
