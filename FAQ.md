@@ -27,3 +27,4 @@ If you want to use a command (like `ping`, `cat` or `echo`) just type in the inp
     - If t-ui is disabled, enable it.
     - If t-ui is enabled, disable it. Then re-enable.  
 Then restart t-ui and check if notifications appear.
+4. if nothing works, delete your file "notifications.xml" (`rm t-ui/notifications.xml`) and restart t-ui
