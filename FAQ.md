@@ -25,5 +25,5 @@ If you want to use a command (like `ping`, `cat` or `echo`) just type in the inp
 2. use the command `$ config -get default_app_state`. If you get "true" it's good
 3. use the command `$ notifications -access`. You will reach the "Notification access" system page. 
     - If t-ui is disabled, enable it.
-    - If t-ui is enabled, disable it. Then re-enable.
-    Then restart t-ui and check if notifications appear.
+    - If t-ui is enabled, disable it. Then re-enable.  
+Then restart t-ui and check if notifications appear.
