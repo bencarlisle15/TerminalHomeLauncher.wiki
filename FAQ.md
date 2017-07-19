@@ -2,6 +2,11 @@
 
 `$ tui -rm`
 
+## How can I reset t-ui?
+
+`$ tui -reset`  
+This will reset **everything** (settings + aliases)
+
 ## Can I use T-UI as a normal app?
 
 No, T-UI is a launcher.  
