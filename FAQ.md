@@ -12,6 +12,10 @@ This will reset **everything** (settings + aliases)
 No, T-UI is a launcher.  
 If you want a terminal, I really suggest [Android Terminal Emulator](https://play.google.com/store/apps/details?id=jackpal.androidterm&hl=it).
 
+## How can I turn off suggestions?
+
+`config -set show_suggestions false`
+
 ## How can I use shellcommands?
 
 `$ shellcommands` is a command that let's you know what executables commands are in your `/system/bin` folder, and nothing more than this.
