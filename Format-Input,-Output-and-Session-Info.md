@@ -25,3 +25,13 @@ Values:
 - `[%t] %o` -> [09.12.54] t-ui!
 
 ## Format session info
+
+Values:
+- username: `%u`
+- device: `%d`
+- path: `%p`
+
+### Example
+
+- `%u@%d:%p` -> andre@bullhead:~
+- `%d --> %u : %p` -> bullhead --> andre : /storage/emulated/0/Downloads
