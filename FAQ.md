@@ -9,8 +9,7 @@ This will reset **everything** (settings + aliases)
 
 ## Can I use T-UI as a normal app?
 
-No, T-UI is a launcher.  
-If you want a terminal, I really suggest [Android Terminal Emulator](https://play.google.com/store/apps/details?id=jackpal.androidterm&hl=it).
+No, T-UI is a launcher.
 
 ## How can I turn off suggestions?
 
