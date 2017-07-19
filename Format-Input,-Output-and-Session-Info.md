@@ -23,3 +23,5 @@ Values:
 ### Example
 
 - `[%t] %o` -> [09.12.54] t-ui!
+
+## Format session info
