@@ -9,7 +9,7 @@ or
 `#rrggbb`
 
 - the character `#` is needed: if you don't include it, you will notice unexpected behaviors
-- `aa` represents the alpha channel, the transparency. It's optional, so you can exclude it if you don't need transparency. "FF" means "completely transparent", "00" means "fully opaque". So, "80" means "~50% transparent"
+- `aa` represents the alpha channel, the transparency. It's optional, so you can exclude it if you don't need transparency. "00" means "completely transparent", "FF" means "fully opaque". So, "80" means "~50% transparent"
 - `rr` represents the red color
 - `gg` represents the green color
 - `bb` represents the blue color
@@ -24,11 +24,11 @@ or
 
 ### Fully transparent color:
 
-- `#FF000000` (but every color with alpha "FF" is ok)
+- `#00000000` (but every color with alpha "00" is ok)
 
 ### Fully opaque color
 
-- `#00rrggbb` (replace rrggbb with whatever you want)
+- `#FFrrggbb` (replace `rrggbb` with the desired color)
 
 ### Nice Sites:
 
