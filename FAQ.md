@@ -21,12 +21,6 @@ No, T-UI is a launcher.
 
 If you want to use a command (like `ping`, `cat` or `echo`) just type in the input field and press enter.
 
-### Example
-
-- `$ ping -c 5 google.com`
-- `$ echo t-ui!`
-- `$ cat Downloads/packages.txt`
-
 ## My notifications don't appear in t-ui
 
 1. use the command `$ config -get show_notifications`. If you get "true" it's good
