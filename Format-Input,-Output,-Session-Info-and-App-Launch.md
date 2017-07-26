@@ -35,3 +35,16 @@ Values:
 
 - `%u@%d:%p` -> andre@bullhead:~
 - `%d --> %u : %p` -> bullhead --> andre : /storage/emulated/0/Downloads
+
+## Format app launch
+
+Values:
+- activity name: `%a`
+- package name: `%p`
+- application name: `%n`
+- time/date: `%t`
+
+### Example
+
+- `--> %a` : --> ohi.andre.consolelauncher.LauncherActivity
+- `Launching: %n (%p)` : Launching: T-UI (ohi.andre.consolelauncher)
