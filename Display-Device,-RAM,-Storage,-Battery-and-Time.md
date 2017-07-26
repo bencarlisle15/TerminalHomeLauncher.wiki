@@ -124,6 +124,10 @@ Output:
 `Date: 07-06-17`  
 `Time: 10:34`
 
+## Multiple time formats
+
+Since t-ui beta 6.0e you can define more than one time format. To do so, check 
+
 ## Going newline
 
 All of the formats in this page support the newline (*%n*).
