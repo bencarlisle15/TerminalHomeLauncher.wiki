@@ -41,7 +41,7 @@ Values:
 Values:
 - activity name: `%a`
 - package name: `%p`
-- application name: `%n`
+- application name: `%l`
 - time/date: `%t`
 - newline: `%n`
 
