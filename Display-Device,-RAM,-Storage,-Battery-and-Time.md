@@ -126,7 +126,17 @@ Output:
 
 ## Multiple time formats
 
-Since t-ui beta 6.0e you can define more than one time format. To do so, check 
+Since t-ui beta 6.0e you can define more than one time format. Check the option "time_format_separator" [behaviors.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml). By default, its value is "**@**".
+
+In order to have more than one time format, edit your time_format option in this way:
+
+`config -set time_format Short Date: %F@Long Date: %c`
+
+To apply a chosen time format to a format which supports the **%t** option, append the index of the desired format to **%t** (the **first** index is **0**, **not 1**).
+
+### Example
+
+- `config -set input_format [%t1] %p %i` [Long Date: Jul 26, 2017, 12:49:36 PM] $ echo t-ui!
 
 ## Going newline
 
