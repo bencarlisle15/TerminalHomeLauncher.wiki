@@ -34,3 +34,7 @@ Then restart t-ui and check if notifications appear.
 ## The output of the apps command isn't shown entirely
 
 `config -set max_lines -1`
+
+## My keyboard is showing a boring notification everytime I open it
+
+Have a look at this discussion: https://plus.google.com/103210966338929211778/posts/Y5jpy9EN393
