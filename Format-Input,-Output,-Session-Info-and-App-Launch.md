@@ -17,7 +17,6 @@ $ echo t-ui!
 
 Values:
 - output text: `%o`
-- time/date: `%t` (check [time_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
 - newline: `%n`
 
 ### Example
