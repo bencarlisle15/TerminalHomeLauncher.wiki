@@ -8,7 +8,7 @@ Values:
 
 ### Some examples
 
-- `[%t] %p %i` -> [09.12.54] $ echo t-ui!
+- `[%t] %p %i` [09.12.54] $ echo t-ui!
 - `%t%n%p %i`  
 09.12.54  
 $ echo t-ui!
@@ -22,7 +22,7 @@ Values:
 
 ### Example
 
-- `[%t] %o` -> [09.12.54] t-ui!
+- `[%t] %o` [09.12.54] t-ui!
 
 ## Format session info
 
@@ -33,8 +33,8 @@ Values:
 
 ### Example
 
-- `%u@%d:%p` -> andre@bullhead:~
-- `%d --> %u : %p` -> bullhead --> andre : /storage/emulated/0/Downloads
+- `%u@%d:%p` andre@bullhead:~
+- `%d --> %u : %p` bullhead --> andre : /storage/emulated/0/Downloads
 
 ## Format app launch
 
@@ -46,5 +46,5 @@ Values:
 
 ### Example
 
-- `--> %a` : --> ohi.andre.consolelauncher.LauncherActivity
-- `Launching: %n (%p)` : Launching: T-UI (ohi.andre.consolelauncher)
+- `--> %a` --> ohi.andre.consolelauncher.LauncherActivity
+- `Launching: %n (%p)` Launching: T-UI (ohi.andre.consolelauncher)
