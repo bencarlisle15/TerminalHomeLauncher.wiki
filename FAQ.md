@@ -37,4 +37,4 @@ Then restart t-ui and check if notifications appear.
 
 ## My keyboard is showing a boring notification everytime I open it
 
-Have a look at this discussion: https://plus.google.com/103210966338929211778/posts/Y5jpy9EN393
+Have a look at this discussion: [Google+](https://plus.google.com/103210966338929211778/posts/Y5jpy9EN393)
