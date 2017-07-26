@@ -43,6 +43,7 @@ Values:
 - package name: `%p`
 - application name: `%n`
 - time/date: `%t`
+- newline: `%n`
 
 ### Example
 
