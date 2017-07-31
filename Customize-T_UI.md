@@ -92,6 +92,8 @@ input_format | [Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/w
 output_format | [Output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input,-Output,-Session-Info-and-App-Launch#format-output) | "%o" | Define the output format (check [output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input,-Output,-Session-Info-and-App-Launch#format-output))
 session_info_format | [Session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input,-Output,-Session-Info-and-App-Launch#format-session-info) | "%u@%d:%p" | Define the session info format (check [session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input,-Output,-Session-Info-and-App-Launch#format-session-info))
 enable_app_launch | boolean | true | If false, you won't be able to launch apps from t-ui, unless you use "apps -frc"
+app_launch_format | [App-Launch Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input,-Output,-Session-Info-and-App-Launch#format-app-launch) | "--> %a" | Define app launch format (check [app-launch format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input,-Output,-Session-Info-and-App-Launch#format-app-launch))
+time_format_separator | String | "@" | Define the separator between multiple time formats (check [multiple time formats](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-Device,-RAM,-Storage,-Battery-and-Time#multiple-time-formats))
 
 <br>
 
