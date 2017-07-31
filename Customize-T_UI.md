@@ -78,7 +78,6 @@ auto_scroll | boolean | true | If true, the terminal will be automatically scrol
 donation_message | boolean | true | If true, t-ui will remind you that you can offer me a coffee with a small donation 
 show_alias_content | boolean | true | If true, when you use an alias you'll also be able to know what command has been executed
 show_launch_history | boolean | true | If false, t-ui won't show the apps that you launch
-show_alias_suggestions | boolean | true | If true, t-ui will suggest aliases
 clear_after_cmds | int | 20 | Auto-clear after n commands (if -1, this feature will be disabled)
 clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
 max_lines | int | 100 | Set maximum lines to be shown in terminal (if -1, this feature is be disabled)
@@ -125,6 +124,8 @@ contact_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wi
 contact_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #64FFDA | Contacts suggestions background color
 file_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Files suggestions text color
 file_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Files suggestions background color
+suggest_alias_default | boolean | true | If true, alias will be shown next to your default apps
+click_to_launch | boolean | true | If true, some suggestions will be executed as soon as you click them
 
 <br>
 
