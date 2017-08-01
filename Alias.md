@@ -30,7 +30,7 @@ Be aware that this method has some limitations:
 - you won't be able to create an alias whose name contains one or more spaces
 
 The syntax is the following:  
-`alias -add aliasname alias value`
+`alias -add [aliasName] [alias value]`
 
 For example:  
 `alias -add news search -g news`
@@ -44,7 +44,7 @@ Then, append this line to that file:
 `alias name=alias value`
 
 For example:  
-`j=call John Doe`
+`j=call John Foo`
 
 You can also define a no-named alias by adding this line:  
 `=alias value`  
@@ -57,4 +57,13 @@ For example:
 
 Have a look at *alias_param_marker* and *alias_param_separator* ([behavior.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
 
-To create a parameterized alias
+To create a parameterized alias, use the usual command  
+`alias -add`  
+but **insert** your **marker** where you want to place a param.
+
+For example, if your *alias_param_marker* is "%" (default)  
+`alias -add myAlias echo Hey %, this is a %!`
+
+To use this alias, you will need to type the **name** of your alias, **plus your params separated** by your *alias_param_separator* ("," by default).  
+`myAlias user,param  
+Hey user, this is a param!`
