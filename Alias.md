@@ -53,5 +53,8 @@ This is pretty useful when you don't want to waste time for an emergency, or som
 For example:  
 `=call 911`
 
-## Parametrized aliases
+## Parameterized aliases
 
+Have a look at *alias_param_marker* and *alias_param_separator* ([behavior.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+
+To create a parameterized alias
