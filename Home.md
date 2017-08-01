@@ -20,7 +20,7 @@ My email: andreuzzi.francesco@gmail.com
 - **[Format Input/Output](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input-and-Output)**
 
 
-### Tutorials
+### How-To
 
 - **[Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors)**
 - **[Regular Expressions](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions)**
