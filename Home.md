@@ -7,8 +7,6 @@ My email: andreuzzi.francesco@gmail.com
 
 # Tutorial
 
-<br>
-
 ### Features
 
 - **[Alias](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias)**
