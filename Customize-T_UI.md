@@ -187,6 +187,10 @@ time_index | int | 3 | This is used to order the labels on top of the screen
 storage_index | int | 4 | This is used to order the labels on top of the screen
 input_prefix | String | "$ " | The prefix placed before every input
 input_root_prefix | String | "#" | The prefix placed before a root command ("su ...")
+right_margin_mm | int | 0 | Right margin (in millimeters)
+left_margin_mm | int | 0 | Left margin (in millimeters)
+top_margin_mm | int | 0 | Top margin (in millimeters)
+bottom_margin_mm | int | 0 | Bottom margin (in millimeters)
 
 <br>
 
