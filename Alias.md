@@ -65,5 +65,7 @@ For example, if your *alias_param_marker* is "%" (default)
 `alias -add myAlias echo Hey %, this is a %!`
 
 To use this alias, you will need to type the **name** of your alias, **plus your params separated** by your *alias_param_separator* ("," by default).  
-`myAlias user,param  
-Hey user, this is a param!`
+`myAlias user,param`  
+
+Output:  
+`Hey user, this is a param!`
