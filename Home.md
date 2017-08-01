@@ -25,5 +25,6 @@ My email: andreuzzi.francesco@gmail.com
 - **[Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors)**
 - **[Regular Expressions](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions)**
 - **[T-UI Folder](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/T_UI-Folder)**
+- **[Root Commands](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Root-commands)**
 
 ### **[FAQ](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/FAQ)**
