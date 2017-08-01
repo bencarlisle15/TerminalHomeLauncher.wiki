@@ -12,11 +12,11 @@ These commands are very comfortable if used with as [Aliases](https://github.com
 
 `su -c svc "data enable/disable"`
 
-### Enable airplane mode
+## Enable airplane mode
 
 `su -c "settings put global airplane_mode_on 1 && su -c am broadcast -a android.intent.action.AIRPLANE_MODE"`
 
-### Disable airplane mode
+## Disable airplane mode
 
 `su -c "settings put global airplane_mode_on 0 && su -c am broadcast -a android.intent.action.AIRPLANE_MODE"`
 
