@@ -52,3 +52,47 @@ These commands are very comfortable if used with as [Aliases](https://github.com
 
 `su -c "am broadcast -a net.dinglisch.android.tasker.ACTION_TASK --es task_name 'Task name'"`  
 (I'm using two type of quotes here: single to delimit the task name, double to delimit the entire command)
+
+## Shutdown
+
+`su -c "svc power shutdown"`
+
+## Reboot
+
+`su -c "svc power reboot"`
+
+## Reboot recovery
+
+`su -c "svc power reboot recovery"`
+
+## Enable auto-rotate
+
+`su -c "settings put system accelerometer_rotation 1"`
+
+## Disable auto-rotate
+
+`su -c "settings put system accelerometer_rotation 0"`
+
+## Set rotation to 0°
+
+`su -c "settings put system user_rotation 0"`
+
+## Set rotation to 90°
+
+`su -c "settings put system user_rotation 1"`
+
+## Set rotation to 180°
+
+`su -c "settings put system user_rotation 2"`
+
+## Set rotation to 270°
+
+`su -c "settings put system user_rotation 3"`
+
+## Enable battery saver
+
+`su -c "settings put global low_power 1"`
+
+## Disable battery saver
+
+`su -c "settings put global low_power 0"`
