@@ -36,5 +36,5 @@
 
 `apps -default_app [index] [appName]`
 
-**index**: the index of the chosen default app (1 <= index <= 5)
+**index**: the index of the chosen default app (1 <= index <= 5)  
 **appName**: the name of the chosen app, or "most_used", or "null"
