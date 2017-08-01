@@ -2,12 +2,13 @@ Welcome to the wiki!
 
 **Work in progress**
 
-## Menu
+<br><br>
 
 ### Features
 
 - **[Alias](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias)**
 - **[Notifications](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications)**
+- **[Apps](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Apps)
 
 ### Customization
 
