@@ -51,4 +51,7 @@ You can also define a no-named alias by adding this line:
 This is pretty useful when you don't want to waste time for an emergency, or something similar.  
 
 For example:  
-`=call 911`  
+`=call 911`
+
+## Parametrized aliases
+
