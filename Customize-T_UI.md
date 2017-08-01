@@ -212,15 +212,4 @@ default_app_n4 | app | "null" | The fourth default-suggested app
 default_app_n5 | app | "null" | The fifth default-suggested app
 <br>
 
-**Important**: default_app_n... can have those values:
-- "*most_used*" --> t-ui will manage this slot: the most used apps on your device will be placed there
-- "*null*" --> this slot will be disabled
-- "*package name*" --> this slot will always contains the selected app.
-
-### apps -default_app
-
-You can set a default_app quickly with the command  
-`apps -default_app n appName`
-
-*n* is the index of the default app (1 <= n <= 5).  
-*appName* is the name of the app that you want to set as default app, or *most_used* or *null*.
+**Check** also [Set default-apps](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Apps#set-default-apps).
