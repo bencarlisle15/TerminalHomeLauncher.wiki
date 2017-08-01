@@ -1,6 +1,7 @@
-Welcome to the wiki!
+This is the **wiki**/**tutorial** of **T-UI** (Linux CLI Launcher).  
+I'm **still working** on this, feel free to write me an e-mail if I forget something.
 
-**Work in progress**
+My email: andreuzzi.francesco@gmail.com
 
 <br>
 
