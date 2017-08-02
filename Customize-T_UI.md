@@ -95,6 +95,8 @@ app_launch_format | [App-Launch Format](https://github.com/Andre1299/TUI-Console
 time_format_separator | String | "@" | Define the separator between multiple time formats (check [multiple time formats](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-Device,-RAM,-Storage,-Battery-and-Time#multiple-time-formats))
 alias_param_marker | String | "%" | Define the marker that will be replaced with a provided param (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
 alias_param_separator | String | "," | Define the separator between a group of params (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
+alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content) | "%a --> [%v]" | Define the format used to show your alias contents (check [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content))
+multiple_cmd_separator | String | ";" | The separator between two or more commands in a single input
 
 <br>
 
