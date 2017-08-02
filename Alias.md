@@ -69,3 +69,19 @@ To use this alias, you will need to type the **name** of your alias, **plus your
 
 Output:  
 `Hey user, this is a param!`
+
+## Format alias content
+
+Have a look at *alias_content_format* ([behavior.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+
+Values:
+- `%a` -> alias name
+- `%v` -> alias value
+- `%n` -> newline
+
+### Example
+
+`%a --> [%v]`
+
+Output:  
+`p --> [Play Store]`
