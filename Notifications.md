@@ -48,17 +48,18 @@ So, every notifications which contains the word "dog" or the word "fog" in its t
 
 Filter groups are groups of filters that apply together when evaluating a notification.
 
-They are linked with an **AND** relation, which means that the notification is **not** shown only if every filter match on that notification.
+This is the boolean scheme:
+`(titleFilter1 OR titleFilter2 OR titleFilterN) AND (textFilter1 OR textFilter2 OR textFilterN)`
 
 For example, let's take this notification:
 - package: com.whatsapp.android
 - Title: Johnathan
 - Text: Hey man, I love t-ui!
 
-1. We set a a filter on title with id 2:  
+1. We set a a filter on title with id "2":  
 `notifications -title_filter 2 Jo.*`  
 this excludes every notification whose title begins with "Jo"  
-2. We set a filter on text with id 2:  
+2. We set a filter on text with id "2":  
 `notifications -text_filter 2 ?`  
 this excludes every notification whose text contains a "?"
 
@@ -66,8 +67,8 @@ Now, we created a filter group. You can see that you only need to set the same i
 
 Let's analyze the situation:
 1. The first filter matches: the title starts with "Jo" -> true
-2. The second filter doesn't matches: the text doesn't contain a question mark -> false
-3. true AND false -> false (this is a boolean evaluation)
+2. The second filter doesn't match: the text doesn't contain a question mark -> false
+3. true AND false -> false
 4. the notification is shown
 
 ### Apply to a single application
