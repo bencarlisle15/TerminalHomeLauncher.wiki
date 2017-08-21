@@ -1,6 +1,6 @@
 ## List
 
-`apps`
+`apps -ls`
 
 ## Hide
 
