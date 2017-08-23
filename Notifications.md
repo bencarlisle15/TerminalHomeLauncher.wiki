@@ -81,7 +81,7 @@ For example, this will apply the above filter group only to WhatsApp (and not, f
 
 ## Format notifications
 
-You can customize the format used to show notifications. Check the file "notifications.xml".
+You can customize the format used to show notifications. Check the file [notifications.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#notificationsxml).
 
 Values:
 - sender app package: `%pkg`
