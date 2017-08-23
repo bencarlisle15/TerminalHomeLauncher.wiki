@@ -151,7 +151,8 @@ battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wi
 battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FFEB3B | Battery label color when the battery level is medium
 battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF5722 | Battery label color when the battery level is low
 time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Time label color
-storage_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #check | Storage label color
+storage_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #9C27B0 | Storage label color
+alias_content_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #1DE9B6 | Alias content color
 
 <br>
 
@@ -204,8 +205,8 @@ bottom_margin_mm | int | 0 | Bottom margin (in millimeters)
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
 show_notifications | boolean | false | If true, t-ui will show notifications that appears in status bar
-default_app_state | boolean | true | If true, t-ui will show notifications from all apps, unless they are 	explicitly excluded. If false, t-ui won't show a notification from a specific app unless it was 	explicitly included
-default_color | [Color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "#00FF00" | The default color of notifications
+app_notification_enabled_default | boolean | true | If true, t-ui will show notifications from all apps, unless they are explicitly excluded. If false, t-ui won't show a notification from a specific app unless it was 	explicitly included
+default_notification_color | [Color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "#00FF00" | The default color of notifications
 notification_format | [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) | "[%t] %pkg: %ttl --- %txt" | See [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) for more details
 
 <br>
