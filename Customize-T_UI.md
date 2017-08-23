@@ -153,6 +153,8 @@ battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wi
 time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Time label color
 storage_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #9C27B0 | Storage label color
 alias_content_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #1DE9B6 | Alias content color
+statusbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Status Bar color
+navigationbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Navigation Bar color
 
 <br>
 
@@ -197,6 +199,7 @@ right_margin_mm | int | 0 | Right margin (in millimeters)
 left_margin_mm | int | 0 | Left margin (in millimeters)
 top_margin_mm | int | 0 | Top margin (in millimeters)
 bottom_margin_mm | int | 0 | Bottom margin (in millimeters)
+ignore_bar_color | boolean | false | If true, statusbar_color and navigationbar_color ([theme.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml)) will be ignored
 
 <br>
 
