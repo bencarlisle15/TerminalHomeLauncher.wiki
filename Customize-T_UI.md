@@ -97,7 +97,6 @@ alias_param_marker | String | "%" | Define the marker that will be replaced with
 alias_param_separator | String | "," | Define the separator between a group of params (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
 alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content) | "%a --> [%v]" | Define the format used to show your alias contents (check [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content))
 multiple_cmd_separator | String | ";" | The separator between two or more commands in a single input
-suggest_alias_default | Boolean | true | If true, your aliases will be shown when the input field is empty
 
 <br>
 
@@ -129,7 +128,8 @@ contact_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wi
 contact_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #64FFDA | Contacts suggestions background color
 file_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Files suggestions text color
 file_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Files suggestions background color
-suggest_alias_default | boolean | true | If true, alias will be shown next to your default apps
+suggest_alias_default | boolean | true | If true, your alias will be shown when the input field is empty
+suggest_appgp_default | boolean | true | If true, your app groups will be shown when the input field is empty
 click_to_launch | boolean | true | If true, some suggestions will be executed as soon as you click them
 
 <br>
