@@ -46,7 +46,7 @@ So, every notifications which contains the word "dog" or the word "fog" in its t
 
 ### Filter groups
 
-Filter groups are groups of filters that apply together when evaluating a notification.
+Filter groups are filters **with the same ID** that evaluate **together** a notification.
 
 This is the boolean scheme:
 `(titleFilter1 OR titleFilter2 OR titleFilterN) AND (textFilter1 OR textFilter2 OR textFilterN)`
