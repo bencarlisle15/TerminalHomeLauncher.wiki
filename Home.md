@@ -16,8 +16,7 @@ My email: andreuzzi.francesco@gmail.com
 ### Customization
 
 - **[Customize T-UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI)**
-- **[Display RAM, Battery, Storage, Battery and Time](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-Device,-RAM,-Storage,-Battery-and-Time)**
-- **[Format Input/Output](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Format-Input-and-Output)**
+- **[UI format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format)**
 
 
 ### How-To
