@@ -49,6 +49,13 @@ Values:
 - `--> %a` --> ohi.andre.consolelauncher.LauncherActivity
 - `Launching: %n (%p)` Launching: T-UI (ohi.andre.consolelauncher)
 
+## Format app Installed/Uninstalled message
+
+Values:
+- package name: `%p`
+- app name: `%l`
+- newline: `%n`
+
 ## Device 
 
 You can set your preferred device format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
