@@ -159,6 +159,8 @@ storage_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/De
 alias_content_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #1DE9B6 | Alias content color
 statusbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Status Bar color (5.0+)
 navigationbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Navigation Bar color (5.0+)
+app_installed_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App installed message color
+app_uninstalled_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App uninstalled message color
 
 <br>
 
@@ -206,6 +208,7 @@ bottom_margin_mm | int | 0 | Bottom margin (in millimeters)
 ignore_bar_color | boolean | false | If true, statusbar_color and navigationbar_color ([theme.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml)) will be ignored
 show_app_installed | boolean | true | If true, you will receive a message when you install an app
 show_app_uninstalled | boolean | true | If true, you will receive a message when you uninstall an app
+transparent_bars | boolean | false | If true, your system bars will be transparent [4.4+]
 
 <br>
 
