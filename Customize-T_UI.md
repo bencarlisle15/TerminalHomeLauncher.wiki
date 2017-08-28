@@ -96,7 +96,11 @@ time_format_separator | String | "@" | Define the separator between multiple tim
 alias_param_marker | String | "%" | Define the marker that will be replaced with a provided param (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
 alias_param_separator | String | "," | Define the separator between a group of params (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
 alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content) | "%a --> [%v]" | Define the format used to show your alias contents (check [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content))
-multiple_cmd_separator | String | ";" | The separator between two or more commands in a single input
+multiple_cmd_separator | String | ";" | The separator between two or more commands in a single inputhome
+home_path | String | May change | The path to your home directory
+external_storage_path | String | May change | The path to your external storage (used to evaluate free/total space)
+app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | The format of the "app installed" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
+app_uninstalled_format | [App uninstalled format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | The format of the "app uninstalled" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
 
 <br>
 
@@ -200,6 +204,8 @@ left_margin_mm | int | 0 | Left margin (in millimeters)
 top_margin_mm | int | 0 | Top margin (in millimeters)
 bottom_margin_mm | int | 0 | Bottom margin (in millimeters)
 ignore_bar_color | boolean | false | If true, statusbar_color and navigationbar_color ([theme.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml)) will be ignored
+show_app_installed | boolean | true | If true, you will receive a message when you install an app
+show_app_uninstalled | boolean | true | If true, you will receive a message when you uninstall an app
 
 <br>
 
