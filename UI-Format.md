@@ -49,7 +49,7 @@ Values:
 - `--> %a` --> ohi.andre.consolelauncher.LauncherActivity
 - `Launching: %n (%p)` Launching: T-UI (ohi.andre.consolelauncher)
 
-## Format app Installed/Uninstalled message
+## Format app installed/uninstalled message
 
 Values:
 - package name: `%p`
