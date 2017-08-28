@@ -188,14 +188,3 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 ### Example
 
 - `config -set input_format [%t1] %p %i` [Long Date: Jul 26, 2017, 12:49:36 PM] $ echo t-ui!
-
-## Going newline
-
-All of the formats in this page support the newline (*%n*).
-
-### Example
-
-- `Battery:%n%v%`
-<br>
-Battery:<br>
-90%
