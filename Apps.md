@@ -65,11 +65,15 @@ This created an empty group with the given name (spaces are not allowed).
 
 ## Set the background color
 
-`apps -gp_bg_color [groupName] [#[color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors)]`
+`apps -gp_bg_color [groupName] [#color]`
 
+(check [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) for more details)
+ about colors
 ## Set the foreground color
 
-`apps -gp_fore_color [groupName] [#[color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors)]`
+`apps -gp_fore_color [groupName] [#color]`
+
+(check [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) for more details about colors)
 
 ## List your groups
 
