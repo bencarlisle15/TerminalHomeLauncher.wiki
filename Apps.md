@@ -39,6 +39,10 @@
 **index**: the index of the chosen default app (1 <= index <= 5)  
 **appName**: the name of the chosen app, or "most_used", or "null"
 
+## Reset launched_times
+
+`apps -reset [appName]`
+
 # App Groups
 
 App groups have been introduced in t-ui 6.3b (beta). They allow you to create set of apps which belong to the same categories (games, settings, etc...). 
