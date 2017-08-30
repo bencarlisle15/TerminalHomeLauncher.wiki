@@ -17,6 +17,7 @@ My email: andreuzzi.francesco@gmail.com
 
 - **[Customize T-UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI)**
 - **[UI format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format)**
+- **[Themes](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Themes)**
 
 
 ### How-To
