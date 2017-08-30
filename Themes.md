@@ -12,7 +12,7 @@ This command is **case sensitive**. It usually takes 2/3 seconds to execute, you
 
 This command will open the webpage where you can browse all existing themes (http://tui-launcher.surge.sh/).
 
-![](http://it.tinypic.com/r/2a5ni40/9)
+![](http://i65.tinypic.com/2a5ni40.jpg)
 
 ## Create a theme
 
