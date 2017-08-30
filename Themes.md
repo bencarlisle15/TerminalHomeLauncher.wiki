@@ -4,7 +4,7 @@ Themes have been introduced in the version 6.3d (beta). You can change the appea
 
 `theme -apply [themeName]`
 
-This command is **case sensitive**. It usually takes 2/3 seconds to execute, you will receive an OK message if the operation went good ("Done") or a negative message if something went bad.
+This command is **case sensitive**. It usually takes 2/3 seconds to execute, you will receive a positive message if the operation went good or a negative one if something went bad.
 
 ## View existing themes
 
