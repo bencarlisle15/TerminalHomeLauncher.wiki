@@ -99,8 +99,8 @@ alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-C
 multiple_cmd_separator | String | ";" | The separator between two or more commands in a single inputhome
 home_path | String | May change | The path to your home directory
 external_storage_path | String | May change | The path to your external storage (used to evaluate free/total space)
-app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | The format of the "app installed" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
-app_uninstalled_format | [App uninstalled format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | The format of the "app uninstalled" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
+app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | "App installed: %p" | The format of the "app installed" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
+app_uninstalled_format | [App uninstalled format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | "App uninstalled: %p" | The format of the "app uninstalled" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
 
 <br>
 
