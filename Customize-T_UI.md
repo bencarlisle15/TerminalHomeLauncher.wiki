@@ -161,7 +161,7 @@ statusbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/
 navigationbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Navigation Bar color (5.0+)
 app_installed_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App installed message color
 app_uninstalled_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App uninstalled message color
-hint_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #7C4DFF | Hint color
+hint_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Hint color
 
 <br>
 
