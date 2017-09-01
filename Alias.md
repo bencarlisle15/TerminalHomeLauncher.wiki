@@ -73,7 +73,8 @@ Output:
 ### Nice aliases
 
 One of my favourite aliases is this one:  
-`voc=http://learnersdictionary.com/definition/%`  
+`voc=http://learnersdictionary.com/definition/%`
+
 This easily let's me look for a word in an English vocabulary. I just need to type  
 `voc [word]`.
 
