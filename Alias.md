@@ -70,7 +70,7 @@ To use this alias, you will need to type the **name** of your alias, **plus your
 Output:  
 `Hey user, this is a param!`
 
-### Nice aliases
+### Nice parameterized aliases
 
 One of my favourite aliases is this one:  
 `voc=http://learnersdictionary.com/definition/%`
