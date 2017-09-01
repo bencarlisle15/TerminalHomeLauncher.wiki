@@ -70,6 +70,20 @@ To use this alias, you will need to type the **name** of your alias, **plus your
 Output:  
 `Hey user, this is a param!`
 
+### Nice aliases
+
+One of my favourite aliases is this one:
+
+`voc=http://learnersdictionary.com/definition/%`
+
+This easily let's me look for a word on an English vocabulary. I just need to type `voc *word*`.
+
+An other nice alias is this one:
+
+`bus=open /storage/emulated/0/Docs/Bus/Line-%.pdf`
+
+With this alias, I just need to type `bus *number*` to quickly open the corresponding bus plan.
+
 ## Format alias content
 
 Have a look at *alias_content_format* ([behavior.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
