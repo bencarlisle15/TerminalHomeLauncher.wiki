@@ -72,17 +72,19 @@ Output:
 
 ### Nice aliases
 
-One of my favourite aliases is this one:
+One of my favourite aliases is this one:  
+`voc=http://learnersdictionary.com/definition/%`  
+This easily let's me look for a word in an English vocabulary. I just need to type  
+`voc [word]`.
 
-`voc=http://learnersdictionary.com/definition/%`
+<br>
 
-This easily let's me look for a word on an English vocabulary. I just need to type `voc *word*`.
-
-An other nice alias is this one:
-
+An other nice alias is this one:  
 `bus=open /storage/emulated/0/Docs/Bus/Line-%.pdf`
 
-With this alias, I just need to type `bus *number*` to quickly open the corresponding bus plan.
+With this alias, I just need to type   
+`bus [number]`  
+to quickly open the corresponding bus plan.
 
 ## Format alias content
 
