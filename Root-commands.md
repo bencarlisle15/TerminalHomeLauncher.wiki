@@ -46,7 +46,7 @@ These commands are very comfortable if used with as [Aliases](https://github.com
 
 ## Media Player - Pause
 
-`su -c "input keyevent KEYCODE_MEDIA_PREVIOUS"`
+`su -c "input keyevent KEYCODE_MEDIA_PAUSE"`
 
 ## Trigger tasker task
 
