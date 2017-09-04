@@ -35,6 +35,8 @@ Then restart t-ui and check if notifications appear.
 
 `config -set max_lines -1`
 
-## My keyboard is showing a boring notification everytime I open it
+## How to disable the annoying keyboard notification
+
+![](https://i.imgur.com/VhUXARN.jpg)
 
 Have a look at this discussion: [Google+](https://plus.google.com/103210966338929211778/posts/Y5jpy9EN393)
