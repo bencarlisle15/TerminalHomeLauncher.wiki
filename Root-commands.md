@@ -6,11 +6,11 @@ These commands are very comfortable if used with as [Aliases](https://github.com
 
 ## Wifi
 
-`su -c svc "wifi enable/disable"`
+`su -c "svc wifi enable/disable"`
 
 ## Mobile data
 
-`su -c svc "data enable/disable"`
+`su -c "svc data enable/disable"`
 
 ## Enable airplane mode
 
