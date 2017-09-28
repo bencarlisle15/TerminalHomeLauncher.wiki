@@ -4,7 +4,7 @@ You can set a custom font renaming it to "font.extension":
 `AwesomeFont.ttf` -> `font.ttf`
 <br><br>
 Then move it to the "t-ui" folder with the command
-<br><br>
+<br>
 `config -apply pathToMyFont`
 <br><br>
 i.e. `config -apply Downloads/font.ttf`
