@@ -195,3 +195,26 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 ### Example
 
 - `config -set input_format [%t1] %p %i` [Long Date: Jul 26, 2017, 12:49:36 PM] $ echo t-ui!
+
+## Network
+
+Values:
+- `%w0` -> "1" if WiFi is on, "0" otherwise
+- `%w1` -> "on" if WiFi is on, "off" otherwise
+- `%w2` -> "ON" if WiFi is on, "OFF" otherwise
+- `%w3` -> "true" if WiFi is on, "false" otherwise
+- `%w4` -> "TRUE" if WiFi is on, "FALSE" otherwise
+- `%wn` -> the network name
+- `%ip4` -> your ipv4
+- `%ip6` -> your ipv6
+- `%d0` -> "1" if mobile data is on, "0" otherwise
+- `%d1` -> "on" if mobile data is on, "off" otherwise
+- `%d2` -> "ON" if mobile data is on, "OFF" otherwise
+- `%d3` -> "true" if mobile data is on, "false" otherwise
+- `%d4` -> "TRUE" if mobile data is on, "FALSE" otherwise
+- `%b0` -> "1" if bluetooth is on, "0" otherwise
+- `%b1` -> "on" if bluetooth is on, "off" otherwise
+- `%b2` -> "ON" if bluetooth is on, "OFF" otherwise
+- `%b3` -> "true" if bluetooth is on, "false" otherwise
+- `%b4` -> "TRUE" if bluetooth is on, "FALSE" otherwise
+- `%n` -> newline
