@@ -3,8 +3,8 @@ t-ui supports `.ttf` and `.otf` font extension.
 ## Setting a custom font:
 1. Rename your font to `font.extension`  
 i.e. `AwesomeFont.ttf` -> `font.ttf`
-2. Move it into the "t-ui" folder
-`config -apply Downloads/font.ttf`
+2. Move it into the "t-ui" folder  
+so `config -apply Downloads/font.ttf`
 3. Done!
 
 
