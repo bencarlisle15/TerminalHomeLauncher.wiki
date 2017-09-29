@@ -222,7 +222,7 @@ Values:
 ### Optional values
 
 - WiFi: `%(*text on*:*text off*)`
-- Mobile data: `%[*text on*:*text off*]
+- Mobile data: `%[*text on*:*text off*]`
 - Bluetooth: `%{*text on*:*text off*}`
 
 For example:
