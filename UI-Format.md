@@ -218,3 +218,13 @@ Values:
 - `%b3` -> "true" if bluetooth is on, "false" otherwise
 - `%b4` -> "TRUE" if bluetooth is on, "FALSE" otherwise
 - `%n` -> newline
+
+### Optional values
+
+- WiFi: `%(*text on*:*text off*)`
+- Mobile data: `%[*text on*:*text off*]
+- Bluetooth: `%{*text on*:*text off*}`
+
+For example:
+<br>
+`My wifi is %(up:down)`
