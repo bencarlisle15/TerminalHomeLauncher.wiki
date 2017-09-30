@@ -221,10 +221,10 @@ Values:
 
 ### Optional values
 
-- WiFi: `%(text on:text off)`
-- Mobile data: `%[text on:text off]`
-- Bluetooth: `%{text on:text off}`
+- WiFi: `%(text on/text off)`
+- Mobile data: `%[text on/text off]`
+- Bluetooth: `%{text on/text off}`
 
 For example:
 <br>
-`My wifi is %(up:down)`
+`%(WiFi - %wn/%[Mobile Data: %d3/No Internet access])`
