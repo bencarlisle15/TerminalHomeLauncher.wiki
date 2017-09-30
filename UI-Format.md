@@ -117,7 +117,7 @@ Values:
 
 ### Optional values
 
-- Charging: `%(charging/not charging)
+- Charging: `%(charging/not charging)`
 
 ## Time
 
