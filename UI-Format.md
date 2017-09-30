@@ -115,9 +115,9 @@ Values:
 - Battery percentage: `%v`
 - newline -> `%n`
 
-### Example:
+## Optional values
 
-- `Battery: %v%` -> `Battery: 90%`
+- Charging: `%(charging/not charging)
 
 ## Time
 
