@@ -115,7 +115,7 @@ Values:
 - Battery percentage: `%v`
 - newline -> `%n`
 
-### Optional values
+### Optional battery values
 
 - Charging: `%(charging/not charging)`
 
@@ -219,7 +219,7 @@ Values:
 - `%b4` -> "TRUE" if bluetooth is on, "FALSE" otherwise
 - `%n` -> newline
 
-### Optional values
+### Optional network values
 
 - WiFi: `%(text on/text off)`
 - Mobile data: `%[text on/text off]`
