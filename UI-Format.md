@@ -1,4 +1,4 @@
-## Format input
+# Format input
 
 ### How to
 
