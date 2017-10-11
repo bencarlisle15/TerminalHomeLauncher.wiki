@@ -2,7 +2,7 @@
 
 ### How to
 
-$ config -set input_format [format]
+`$ config -set input_format [format]`
 
 ### Values
 - input text: `%i`
@@ -21,7 +21,7 @@ $ echo t-ui!
 
 ### How to
 
-$ config -set output_format [format]
+`$ config -set output_format [format]`
 
 ### Values
 - output text: `%o`
@@ -35,7 +35,7 @@ $ config -set output_format [format]
 
 ### How to
 
-$ config -set session_info_format [format]
+`$ config -set session_info_format [format]`
 
 ### Values
 - username: `%u`
@@ -51,7 +51,7 @@ $ config -set session_info_format [format]
 
 ### How to
 
-$ config -set app_launch_format [format]
+`$ config -set app_launch_format [format]`
 
 ### Values
 - activity name: `%a`
@@ -69,9 +69,9 @@ $ config -set app_launch_format [format]
 
 ### How to
 
-$ config -set app_installed_format [format]
+`$ config -set app_installed_format [format]`
 <br>
-$ config -set app_uninstalled_format [format]
+`$ config -set app_uninstalled_format [format]`
 
 ### Values
 - package name: `%p`
@@ -82,7 +82,7 @@ $ config -set app_uninstalled_format [format]
 
 ### How to
 
-$ config -set device_format [format]
+`$ config -set device_format [format]`
 
 ### Values
 1. device name -> `%d` (check also [device_name](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml))
@@ -93,7 +93,7 @@ $ config -set device_format [format]
 
 ### How to
 
-$ config -set ram_format [format]
+`$ config -set ram_format [format]`
 
 ### Values
 1. available RAM -> `%av`
@@ -119,7 +119,7 @@ You can get the **percentage** appending the "percentage" (*%*) mark:
 
 ### How to
 
-$ config -set storage_format [format]
+`$ config -set storage_format [format]`
 
 ### Values
 - available internal storage -> `%iav`
@@ -139,7 +139,7 @@ You can choose a unit as I explained in the RAM format section (some lines above
 
 ### How to
 
-$ config -set battery_format [format]
+`$ config -set battery_format [format]`
 
 ### Values
 - Battery percentage: `%v`
@@ -153,7 +153,7 @@ $ config -set battery_format [format]
 
 ### How to
 
-$ config -set time_format [format]
+`$ config -set time_format [format]`
 
 T-UI follows the common Linux time format guidelines, which you can find in the following table.
 
@@ -232,7 +232,7 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 
 ### How to
 
-$ config -set network_format [format]
+`$ config -set network_format [format]`
 
 ### Values
 - `%w0` -> "1" if WiFi is on, "0" otherwise
