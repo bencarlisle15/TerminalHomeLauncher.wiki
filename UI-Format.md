@@ -2,7 +2,7 @@
 
 ### How to
 
-config -set input_format [format]
+$ config -set input_format [format]
 
 ### Values
 - input text: `%i`
@@ -17,9 +17,13 @@ config -set input_format [format]
 09.12.54  
 $ echo t-ui!
 
-## Format output
+# Format output
 
-Values:
+### How to
+
+$ config -set output_format [format]
+
+### Values
 - output text: `%o`
 - newline: `%n`
 
@@ -27,9 +31,13 @@ Values:
 
 - `[%t] %o` [09.12.54] t-ui!
 
-## Format session info
+# Format session info
 
-Values:
+### How to
+
+$ config -set session_info_format [format]
+
+### Values
 - username: `%u`
 - device: `%d`
 - path: `%p`
@@ -39,9 +47,13 @@ Values:
 - `%u@%d:%p` andre@bullhead:~
 - `%d --> %u : %p` bullhead --> andre : /storage/emulated/0/Downloads
 
-## Format app launch
+# Format app launch
 
-Values:
+### How to
+
+$ config -set app_launch_format [format]
+
+### Values
 - activity name: `%a`
 - package name: `%p`
 - application name: `%l`
@@ -53,27 +65,37 @@ Values:
 - `--> %a` --> ohi.andre.consolelauncher.LauncherActivity
 - `Launching: %n (%p)` Launching: T-UI (ohi.andre.consolelauncher)
 
-## Format app installed/uninstalled message
+# Format app installed/uninstalled message
 
-Values:
+### How to
+
+$ config -set app_installed_format [format]
+<br>
+$ config -set app_uninstalled_format [format]
+
+### Values
 - package name: `%p`
 - app name: `%l`
 - newline: `%n`
 
-## Device 
+# Device 
 
-You can set your preferred device format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+### How to
 
-Values:
+$ config -set device_format [format]
+
+### Values
 1. device name -> `%d` (check also [device_name](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml))
 2. username -> `%u` (check also [username](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml))
 3. newline -> `%n`
 
-## RAM
+# RAM
 
-You can set your preferred RAM format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+### How to
 
-Values:
+$ config -set ram_format [format]
+
+### Values
 1. available RAM -> `%av`
 2. total RAM -> `%tot`
 3. newline -> `%n`
@@ -88,34 +110,38 @@ means "Available RAM in GigaBytes".
 You can get the **percentage** appending the "percentage" (*%*) mark:  
 `%av%`
 
-### Some examples
+### Example
 
 - `Available RAM: %avtb TB of %tottb TB (%av%%)` -> `Available RAM 0.05 TB of 0.1 TB (50%)`
 - `%avgb GB / %totmb MB`-> `0.7 GB / 1024 MB`
 
-## Storage
+# Storage
 
-You can set your preferred storage format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+### How to
 
-Values:
+$ config -set storage_format [format]
+
+### Values
 - available internal storage -> `%iav`
 - total internal storage -> `%itot`
 - available external storage -> `%eav`
 - total external storage -> `%etot`
 - newline -> `%n`
 
-As you can read in [Displaying RAM](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Display-RAM,-Storage,-Battery-and-Time#ram), you have to append the unit after the value.
+You can choose a unit as I explained in the RAM format section (some lines above).
 
-### Some examples
+### Example
 
 - `Ìnternal: %iavmb MB of %itotmb MB (%iav%%)` -> `Internal: 500 MB of 1024 MB (49%)`
 - `External: %eavgb GB of %etottb TB` -> `External: 0.1 GB of 0.001 TB`
 
-## Battery
+# Battery
 
-You can set your preferred battery format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+### How to
 
-Values:
+$ config -set battery_format [format]
+
+### Values
 - Battery percentage: `%v`
 - newline -> `%n`
 
@@ -123,9 +149,11 @@ Values:
 
 - Charging: `%(charging/not charging)`
 
-## Time
+# Time
 
-You can set your preferred time format in behavior.xml (see [Customize T_UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+### How to
+
+$ config -set time_format [format]
 
 T-UI follows the common Linux time format guidelines, which you can find in the following table.
 
@@ -171,7 +199,7 @@ T-UI follows the common Linux time format guidelines, which you can find in the 
 %y | last two digits of year (00..99)
 %Y | year
 
-### Some examples
+### Example
 
 `%m/%d/%y`  
 Output:  
@@ -188,7 +216,7 @@ Output:
 
 ## Multiple time formats
 
-Since t-ui beta 6.0e you can define more than one time format. Check the option "time_format_separator" [behaviors.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml). By default, its value is "**@**".
+You can define more than one time format. Check the option "time_format_separator" [behaviors.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml). By default, its value is "**@**".
 
 In order to have more than one time format, edit your time_format option in this way:
 
@@ -200,9 +228,13 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 
 - `config -set input_format [%t1] %p %i` [Long Date: Jul 26, 2017, 12:49:36 PM] $ echo t-ui!
 
-## Network
+# Network (actually not available)
 
-Values:
+### How to
+
+$ config -set network_format [format]
+
+### Values
 - `%w0` -> "1" if WiFi is on, "0" otherwise
 - `%w1` -> "on" if WiFi is on, "off" otherwise
 - `%w2` -> "ON" if WiFi is on, "OFF" otherwise
@@ -223,12 +255,12 @@ Values:
 - `%b4` -> "TRUE" if bluetooth is on, "FALSE" otherwise
 - `%n` -> newline
 
-### Optional network values
+## Optional network values
 
 - WiFi: `%(text on/text off)`
 - Mobile data: `%[text on/text off]`
 - Bluetooth: `%{text on/text off}`
 
-For example:
-<br>
+### Example:
+
 `%(WiFi - %wn/%[Mobile Data: %d3/No Internet access])`
