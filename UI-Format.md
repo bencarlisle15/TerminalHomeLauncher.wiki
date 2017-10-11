@@ -1,12 +1,16 @@
 ## Format input
 
-Values:
+### How to
+
+config -set input_format [format]
+
+### Values
 - input text: `%i`
 - prefix: `%p` (check [input_prefix](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml) and [input_root_prefix](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml))
 - time/date: `%t` (check [time_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
 - newline: `%n`
 
-### Some examples
+### Example
 
 - `[%t] %p %i` [09.12.54] $ echo t-ui!
 - `%t%n%p %i`  
