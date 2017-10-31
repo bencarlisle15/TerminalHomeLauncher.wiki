@@ -3,7 +3,7 @@ The system is pretty easy to understand, but you'll need to know what an RSS fee
 
 # Add an RSS feed
 
-`rss -add [ID] [update time in seconds] [URL]`
+`$ rss -add [ID] [update time in seconds] [URL]`
 
 - [ID] -> a unique number that you'll use in future to set up your RSS feed
 - [update time in seconds] -> the number of time that will pass between two RSS feed updates
@@ -11,31 +11,31 @@ The system is pretty easy to understand, but you'll need to know what an RSS fee
 
 # Remove an RSS feed
 
-`rss -rm [ID]`
+`$ rss -rm [ID]`
 
 # Print the content of an RSS feed
 
-`rss -l [ID]`
+`$ rss -l [ID]`
 
 # Update settings
 
 ### Temporary hide an RSS feed
 
-`rss -show [ID] [true/false]`
+`$ rss -show [ID] [true/false]`
 
 If the second argument is false, you won't receive updates from that feed anymore, but it will be updated silently.
 
 ### Change the update time
 
-`rss -update_time [ID] [update time in seconds]
+`$ rss -update_time [ID] [update time in seconds]
 
 ### Change the base feed color
 
-`rss -color [ID] [color]`
+`$ rss -color [ID] [color]`
 
 ## Change the feed format
 
-`rss -format [ID] [format]`
+`$ rss -format [ID] [format]`
 
 ### Format guidelines
 
