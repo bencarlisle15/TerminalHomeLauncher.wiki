@@ -17,6 +17,18 @@ The system is pretty easy to understand, but you'll need to know what an RSS fee
 
 `$ rss -l [ID]`
 
+# Include/exclude a new item
+
+If `include_rss_default` is **true**:
+
+`$ rss -exclude_if_matches [ID] [regex]`
+
+will create a filter which will exclude every item where [regex] can find a match.
+
+If `include_rss_default` is **false**:
+
+will create a filter which will include only those items where [regex] can find a match.
+
 # Update settings
 
 ### Temporary hide an RSS feed
@@ -49,3 +61,13 @@ For instance:
 `%[1000][teal]title --- %[50][#00ff00]description (%pubDate)`
 
 The tag `link` will show a direct link (if available) to the corresponding webpage.
+
+### Defining common formats
+
+You can define a format that you will be able to use many times inside differents RSS feeds.
+
+`rss -add_format [ID] [format]`
+
+Then, you'll just need to set the [format] value of an RSS feed to the ID that you just created:
+
+`rss -format [ID] [format_ID]`
