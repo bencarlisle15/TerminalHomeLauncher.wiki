@@ -145,7 +145,7 @@ You can choose a unit as I explained in the RAM format section (some lines above
 - Battery percentage: `%v`
 - newline -> `%n`
 
-### Optional battery values
+### Optional battery values (Beta only)
 
 - Charging: `%(charging/not charging)`
 
@@ -154,6 +154,10 @@ You can choose a unit as I explained in the RAM format section (some lines above
 ### How to
 
 `$ config -set time_format [format]`
+
+### Values
+
+**BETA ONLY**: check [here](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)
 
 T-UI follows the common Linux time format guidelines, which you can find in the following table.
 
@@ -228,7 +232,7 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 
 - `config -set input_format [%t1] %p %i` [Long Date: Jul 26, 2017, 12:49:36 PM] $ echo t-ui!
 
-# Network (actually not available)
+# Network (Beta only)
 
 ### How to
 
