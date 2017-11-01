@@ -89,12 +89,14 @@ To overcome the problem, replace every space inside your regex with a `\s` (= an
 
 # Troubleshooting
 
+## Problem 1
+
 `Invalid publication date tag: file.xml`
 
 This happens when the RSS feed that you're trying to read uses a non-standard `pubDate` tag.
 To fix this, you just need to open the RSS feed in your browser. Then check what's the name of the tag that tells the publication date of the item.
 
-For instance:
+For instance, this comes from **Reddit**:
 
     <entry>
     <author>
@@ -107,3 +109,9 @@ For instance:
     <updated>2017-11-01T02:15:27+00:00</updated>
     <title>Transforming werewolf costume</title>
     </entry>
+
+As you can see, in this case there isn't a `pubDate`. But you can note that the date is being held by the `updated` tag.
+
+So, to fix the problem:
+
+`rss -date_tag [ID] updated`
