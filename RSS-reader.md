@@ -31,7 +31,7 @@ will create a filter which will include only those items where [regex] can find 
 
 # Update settings
 
-### Temporary hide an RSS feed
+### Temporarily hide an RSS feed
 
 `$ rss -show [ID] [true/false]`
 
@@ -39,7 +39,7 @@ If the second argument is false, you won't receive updates from that feed anymor
 
 ### Change the update time
 
-`$ rss -update_time [ID] [update time in seconds]
+`$ rss -update_time [ID] [update time in seconds]`
 
 ### Change the base feed color
 
@@ -177,7 +177,7 @@ After a minute or two of deep thoughts, the resulting format appears to be:
 
 `YYYY-MMM-ddTHH:mm:ssXXX`
 
-But, wait. It's not fixed yet. The last `XXX` causes a problem, it looks like the Android version of the parser doesn't support it. So, replace `XXX` with `ZZZZZ` (I don't know why, it's a workaround I find after some hours spent on Google).
+But, wait. It's not fixed yet. The last `XXX` causes a problem, it looks like the Android version of the parser doesn't support it. So, replace `XXX` with `ZZZZZ` (I don't know why, it's a workaround I found after some hours spent on Google).
 
 The result is:
 
