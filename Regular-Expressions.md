@@ -47,6 +47,14 @@ will match
 - file3
 - file4
 
+You can also exclude something from your regex with the `^` operator.
+
+For instance, this regex:
+
+`[^\s]*`
+
+means: everything **except** spaces.
+
 ## Quantifiers
 
 A quantifier is a symbol that tells how much times you want to match a specific character.
@@ -67,8 +75,42 @@ For example, this regex:
 `.{4}` 
 will match **any** word long exactly 4 characters.
 
+## Matching spaces
+
+It's recommended to use the symbol `\s` instead of a plain space or a newline character to match blank spaces. This can help avoiding unexpected behaviors that may occur sometimes. 
+
+## Matching digits
+
+In order to match a digit you can use the symbol `\d` instead of `[0123456789]`.
+
+## Capturing groups
+
+A capturing group is a way to keep track of some information that you want to save and use later. This explanation may not tell you exactly how powerful they are, but trust me, they're powerful.
+
+Let's start with an example:
+
+`([^\s]*)`
+
+This regex creates a new group containing the first word of the passed string.
+
+i.e. if you pass the string `hello world`, group(1) will be `hello`.
+
+We can extend this concept multiple times.
+
+`([^\s]*)\s---\s(.*)`
+
+This regex means:
+1. match everything until the first space **and put it inside group(1)**
+2. match a single space
+3. match 3 dashes
+4. match a single space
+5. match everything from this point until the end **and put it inside group(2)**
+
+So, if we apply this regex on the string `hi --- how are you?`, group(1) will be `hi` and group(2) will be `how are you?`.
+
 ## Great sites
 
-- [Rubular](http://rubular.com/) -> a regex tester
+- [Regex101](https://regex101.com/) -> my favourite regex tester
+- [Rubular](http://rubular.com/) -> another regex tester
 - [Regex Primer: Part 1](http://www.agillo.net/regex-primer-part-1/) -> this is the tutorial which I followed when I was learning regular expressions
 - [Regex Primer: Part 2](http://www.agillo.net/regex-primer-part-2/) -> as above, but the second part
