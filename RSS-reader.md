@@ -87,6 +87,17 @@ You can ask **T-UI** to execute a given command when a new RSS item contains a s
 [regex] can't contain spaces. What is after an eventual space would be considered as part of [cmd].
 To overcome the problem, replace every space inside your regex with a `\s` (= any type of space in regexes [tab, newline, single space]) or change the cmd editing the file `rss.xml`.
 
+## Groups
+
+**Regexes** support a very nice feature called **capturing groups**.  You can find more details [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions#capturing-groups).
+
+Create a new command like this:
+
+`rss -add_command [ID] [IDs] (.*) echo %1`
+
+- `(.*)` -> this regex matches everything.
+- `echo %1` -> this is the command that will be ran when the regex find a match. `%1` means group(1), and so it will be replaced with the content of `(.*)`.
+
 # Troubleshooting
 
 ## Problem 1
