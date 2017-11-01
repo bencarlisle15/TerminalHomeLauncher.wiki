@@ -78,10 +78,10 @@ You can ask **T-UI** to execute a given command when a new RSS item contains a s
 
 `rss -add_command [command ID] [IDs (separated by commas)] [regex] [cmd]`
 
-`[command ID]` -> a unique number identifying this specific command
-`[IDs]` -> the IDs of the RSS feeds on which you will apply the following regex.
-`[regex]` -> if this finds one or more matches inside a new item, [cmd] will be executed
-`[cmd]` -> the command that will be executed
+- `[command ID]` -> a unique number identifying this specific command
+- `[IDs]` -> the IDs of the RSS feeds on which you will apply the following regex.
+- `[regex]` -> if this finds one or more matches inside a new item, [cmd] will be executed
+- `[cmd]` -> the command that will be executed
 
 **Important!**
 [regex] can't contain spaces. What is after an eventual space would be considered as part of [cmd].
