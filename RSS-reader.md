@@ -80,7 +80,7 @@ You can ask **T-UI** to execute a given command when a new RSS item contains a s
 
 - `[command ID]` -> a unique number identifying this specific command
 - `[IDs]` -> the IDs of the RSS feeds on which you will apply the following regex.
-- `[regex]` -> if this finds one or more matches inside a new item, [cmd] will be executed
+- `[regex]` -> if this finds one or more matches inside a new item, `[cmd]` will be executed
 - `[cmd]` -> the command that will be executed
 
 **Important!**
