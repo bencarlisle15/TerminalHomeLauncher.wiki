@@ -86,3 +86,24 @@ You can ask **T-UI** to execute a given command when a new RSS item contains a s
 **Important!**
 [regex] can't contain spaces. What is after an eventual space would be considered as part of [cmd].
 To overcome the problem, replace every space inside your regex with a `\s` (= any type of space in regexes [tab, newline, single space]) or change the cmd editing the file `rss.xml`.
+
+# Troubleshooting
+
+`Invalid publication date tag: file.xml`
+
+This happens when the RSS feed that you're trying to read uses a non-standard `pubDate` tag.
+To fix this, you just need to open the RSS feed in your browser. Then check what's the name of the tag that tells the publication date of the item.
+
+For instance:
+
+`<entry>
+<author>
+<name>/u/JavaReallySucks</name>
+<uri>https://www.reddit.com/user/JavaReallySucks</uri>
+</author><category term="gifs" label="r/gifs"/>
+<content type="html">&lt;table&gt; &lt;tr&gt;&lt;td&gt; &lt;a href=&quot;https://www.reddit.com/r/gifs/comments/7a0qs5/transforming_werewolf_costume/&quot;&gt; &lt;img src=&quot;https://b.thumbs.redditmedia.com/MZ84Smn7zPtz2diGcJNDCGIKb2on8N03QLoa_ohtULk.jpg&quot; alt=&quot;Transforming werewolf costume&quot; title=&quot;Transforming werewolf costume&quot; /&gt; &lt;/a&gt; &lt;/td&gt;&lt;td&gt; &amp;#32; submitted by &amp;#32; &lt;a href=&quot;https://www.reddit.com/user/JavaReallySucks&quot;&gt; /u/JavaReallySucks &lt;/a&gt; &amp;#32; to &amp;#32; &lt;a href=&quot;https://www.reddit.com/r/gifs/&quot;&gt; r/gifs &lt;/a&gt; &lt;br/&gt; &lt;span&gt;&lt;a href=&quot;https://i.imgur.com/MheQHbM.gifv&quot;&gt;[link]&lt;/a&gt;&lt;/span&gt; &amp;#32; &lt;span&gt;&lt;a href=&quot;https://www.reddit.com/r/gifs/comments/7a0qs5/transforming_werewolf_costume/&quot;&gt;[comments]&lt;/a&gt;&lt;/span&gt; &lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</content>
+<id>t3_7a0qs5</id>
+<link href="https://www.reddit.com/r/gifs/comments/7a0qs5/transforming_werewolf_costume/" />
+<updated>2017-11-01T02:15:27+00:00</updated>
+<title>Transforming werewolf costume</title>
+</entry>`
