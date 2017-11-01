@@ -5,9 +5,9 @@ The system is pretty easy to understand, but you'll need to know what an RSS fee
 
 `$ rss -add [ID] [update time in seconds] [URL]`
 
-- [ID] -> a unique number that you'll use in future to set up your RSS feed
-- [update time in seconds] -> the number of time that will pass between two RSS feed updates
-- [URL] -> the URL of your RSS feed
+- `[ID]` -> a unique number that you'll use in future to set up your RSS feed
+- `[update time in seconds]` -> the number of time that will pass between two RSS feed updates
+- `[URL]` -> the URL of your RSS feed
 
 # Remove an RSS feed
 
@@ -66,8 +66,23 @@ The tag `link` will show a direct link (if available) to the corresponding webpa
 
 You can define a format that you will be able to use many times inside differents RSS feeds.
 
-`rss -add_format [ID] [format]`
+`rss -add_format [ID] [format ID]`
 
 Then, you'll just need to set the [format] value of an RSS feed to the ID that you just created:
 
-`rss -format [ID] [format_ID]`
+`rss -format [ID] [format ID]`
+
+# RSS commands
+
+You can ask **T-UI** to execute a given command when a new RSS item contains a specified set of words.
+
+`rss -add_command [command ID] [IDs (separated by commas)] [regex] [cmd]`
+
+`[command ID]` -> a unique number identifying this specific command
+`[IDs]` -> the IDs of the RSS feeds on which you will apply the following regex.
+`[regex]` -> if this finds one or more matches inside a new item, [cmd] will be executed
+`[cmd]` -> the command that will be executed
+
+**Important!**
+[regex] can't contain spaces. What is after an eventual space would be considered as part of [cmd].
+To overcome the problem, replace every space inside your regex with a `\s` (= any type of space in regexes [tab, newline, single space]) or change the cmd editing the file `rss.xml`.
