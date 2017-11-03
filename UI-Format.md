@@ -157,7 +157,7 @@ You can choose a unit as I explained in the RAM format section (some lines above
 
 ### Values
 
-**BETA ONLY**: check [here](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)
+**BETA 6.4**: check [here](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)
 
 T-UI follows the common Linux time format guidelines, which you can find in the following table.
 
