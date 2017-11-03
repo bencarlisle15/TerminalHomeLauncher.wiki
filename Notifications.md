@@ -124,16 +124,16 @@ The great changes are coming now. Remember those bad "null" inside old notificat
 - `field` can be:
 
 **TITLE**
-- title -> this is the title of the notification
-- title.big -> this is the title of the notification when shown in expanded form
+- `title` -> this is the title of the notification
+- `title.big` -> this is the title of the notification when shown in expanded form
 
 **TEXT**
-- text -> this is the main text
-- subText -> an eventual third line of text (below `title` and `text`)
-- infoText -> an eventual small piece of additional text
-- summaryText -> this is a line of summary information intended to be shown alongside expanded notifications
-- bigText -> this is the eventual longer text shown in the big form (if it's a BigTextStyle notification)
-- textLines -> those are the lines of text (available only if the notification is an InboxStyle notification)
+- `text` -> this is the main text
+- `subText` -> an eventual third line of text (below `title` and `text`)
+- `infoText` -> an eventual small piece of additional text
+- `summaryText` -> this is a line of summary information intended to be shown alongside expanded notifications
+- `bigText` -> this is the eventual longer text shown in the big form (if it's a BigTextStyle notification)
+- `textLines` -> those are the lines of text (available only if the notification is an InboxStyle notification)
 
 ### Example
 
