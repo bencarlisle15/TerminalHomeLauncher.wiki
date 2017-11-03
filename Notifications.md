@@ -103,3 +103,38 @@ Johnatan --- Hey, do you like t-ui?
 
 com.whatsapp.android (09.43.50) --> Johnatan  
 Hey do you like t-ui?
+
+# Changes in t-ui beta 6.4
+
+- every **filter** will now be applied to every incoming notification
+- no more **text** and **title** filters. a filter will attempt to match the **whole** printed text (time, package/app name **included**)
+- incoming notifications will be queued inside a 5-sized list and managed later in a **sub-process**
+- formatting is slightly different (check below)
+
+## How to use the new format
+
+The values defining the application name, the package name, the time and the newline (`%app`, `%pkg`, `%t`, `%n`) remain the same.
+
+The great changes are coming now. Remember those bad "null" inside old notifications? Forget them.
+
+`%[length][color]field`
+
+- `length` is the maximum length of the string
+- `color`, as you can expect, is the color of the string
+- `field` can be:
+
+**TITLE**
+- title -> this is the title of the notification
+- title.big -> this is the title of the notification when shown in expanded form
+
+**TEXT**
+- text -> this is the main text
+- subText -> an eventual third line of text (below `title` and `text`)
+- infoText -> an eventual small piece of additional text
+- summaryText -> this is a line of summary information intended to be shown alongside expanded notifications
+- bigText -> this is the eventual longer text shown in the big form (if it's a BigTextStyle notification)
+- textLines -> those are the lines of text (available only if the notification is an InboxStyle notification)
+
+### Example
+
+`(%t) %pkg - %[40][#00ff00]title -- %[100][aqua]bigText`
