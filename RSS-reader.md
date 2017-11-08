@@ -156,7 +156,7 @@ So, to fix the problem:
 
 ## Problem 3
 
-`The time format couldn\'t be parsed`
+`The time format couldn't be parsed`
 
 Another time, this happens when an RSS feed doesn't follow the standard.
 
