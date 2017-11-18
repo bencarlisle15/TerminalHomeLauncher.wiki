@@ -252,7 +252,7 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 - `%d2` -> "ON" if mobile data is on, "OFF" otherwise
 - `%d3` -> "true" if mobile data is on, "false" otherwise
 - `%d4` -> "TRUE" if mobile data is on, "FALSE" otherwise
-- `%mt` -> the mobile network type, "4g", "3g", ...
+- `%dt` -> the mobile network type, "4g", "3g", ...
 - `%b0` -> "1" if bluetooth is on, "0" otherwise
 - `%b1` -> "on" if bluetooth is on, "off" otherwise
 - `%b2` -> "ON" if bluetooth is on, "OFF" otherwise
