@@ -145,6 +145,8 @@ This is a pretty useful feature to avoid the awful "null" text that appears when
 
 `%{value1:value2:no text}`
 
+T-UI will try to gather the corresponding text starting from the first element, and will stop immediately if it finds it.
+
 The last value will **always** be used as placeholder if the text is not found (unless there's only one value inside the curly brackets).
 
 ### Example
