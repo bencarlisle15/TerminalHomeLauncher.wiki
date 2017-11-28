@@ -138,3 +138,15 @@ The great changes are coming now. Remember those bad "null" inside old notificat
 ### Example
 
 `(%t) %pkg - %[40][#00ff00]title -- %[100][aqua]bigText`
+
+## Optional values
+
+This is a pretty useful feature to avoid the awful "null" text that appears when the notification doesn't contain the wanted text.
+
+`%{value1:value2:no text}`
+
+The last value will **always** be used as placeholder if the text is not found (unless there's only one value inside the curly brackets).
+
+### Example
+
+`%[40][#660099]{text:bigText:textLines:n/a}`
