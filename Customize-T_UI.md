@@ -8,6 +8,9 @@ That folder contains many files that tell t-ui how to work and decorate itself.
 - **theme.xml** -> color of ui elements (input, bg, output, ...)
 - **toolbar.xml** -> options for toolbar
 - **ui.xml** -> enable/disable ui elements, define some behaviors
+- **notifications.xml**
+- **apps.xml**
+- **rss.xml**
 
 **Note that colors are defined in the configuration files in hexadecimal format. Refer to [Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) if you are not familiar with this format.**
 
