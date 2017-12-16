@@ -91,6 +91,7 @@ input_format | [Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/w
 output_format | [Output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output) | "%o" | Define the output format (check [output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output))
 session_info_format | [Session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info) | "%u@%d:%p" | Define the session info format (check [session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info))
 enable_app_launch | boolean | true | If false, you won't be able to launch apps from t-ui, unless you use "apps -frc"
+network_info_format | [Network info format]()
 app_launch_format | [App-Launch Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch) | "--> %a" | Define app launch format (check [app-launch format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch))
 time_format_separator | String | "@" | Define the separator between multiple time formats (check [multiple time formats](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#multiple-time-formats))
 alias_param_marker | String | "%" | Define the marker that will be replaced with a provided param (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
@@ -101,6 +102,20 @@ home_path | String | May change | The path to your home directory
 external_storage_path | String | May change | The path to your external storage (used to evaluate free/total space)
 app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | "App installed: %p" | The format of the "app installed" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
 app_uninstalled_format | [App uninstalled format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | "App uninstalled: %p" | The format of the "app uninstalled" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
+enable_music | boolean | true | If false, t-ui won't try to load music from your device on startup
+max_optional_depth | int | 2 | A value which is used to tell how deep t-ui can go in a nested optional value
+network_info_update_ms | int | 3500 | The time between two network info updates
+tui_notification_title | String | "T-UI" | The title of the T-UI notification
+tui_notification_subtitle | String | "T-UI os running" | The subtitle of the T-UI notification
+tui_notification_click_cmd | String | "" | The command ran when the T-UI notification is clicked
+tui_notification_click_showhome | boolean | true | If false, the click on the T-UI notification won't bring you to your phone home
+tui_notification_lastcmds_size | int | 5 | The number of used commands that will appear inside the T-UI notification (<0 will disable the feature)
+tui_notification_lastcmds_updown | boolean | true | If true, the last used command will appear on top
+tui_notification_priority | int | 0 | The priority of the T-UI notification (-2 maximum priority, 2 minimum)
+long_click_vibration_duration | int | The duration (in milliseconds) of the vibration when you long click a notification or an RSS item (<0 will disable the feature)
+long_click_duration | int | The minimum duration of the long click on a notification or an RSS item
+click_commands | boolean | true | If true, you will be able to use a command again clicking on it
+long_click_commands | boolean | true | If true, you will be able to put a used command in the input field long-clicking it
 
 <br>
 
