@@ -157,7 +157,7 @@ You can choose a unit as I explained in the RAM format section (some lines above
 
 ### Values
 
-**Letter** | **Date or Time Component** | **Presentation** | **Examples**
+**Letter** | **Date or Time Component** | **Presentation** | **Examples**  
 G | Era designator | Text | AD  
 y | Year | Year | 1996; 96  
 Y | Week year | Year | 2009; 09  
