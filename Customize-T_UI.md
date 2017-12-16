@@ -235,6 +235,8 @@ show_notifications | boolean | false | If true, t-ui will show notifications tha
 app_notification_enabled_default | boolean | true | If true, t-ui will show notifications from all apps, unless they are explicitly excluded. If false, t-ui won't show a notification from a specific app unless it was 	explicitly included
 default_notification_color | [Color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "#00FF00" | The default color of notifications
 notification_format | [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) | "[%t] %pkg: %ttl --- %txt" | See [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) for more details
+click_notification | boolean | true | If true, T-UI will perform the operation associated with the original notification
+long_click_notification | boolean | true | If true, you will be able to perform some quick operations long-clicking a notification
 
 <br>
 
@@ -250,3 +252,18 @@ default_app_n5 | app | "null" | The fifth default-suggested app
 <br>
 
 **Check** also [Set default-apps](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Apps#set-default-apps).
+
+## rss.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+rss_default_color | [Color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #f44336 | The default color
+rss_default_format | [RSS format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#format-guidelines) | "%[50][green]title ### %[100][teal]description (%pubDate)" | The default format
+include_rss_default | boolean | true | If true, a filter will exclude an item if it matches. If false, a filter will include an item if it matches
+rss_hidden_tags | String | "img" | A list of excluded tags (separated by comma)
+rss_time_format | String | "%t0" | The time format used by RSS items
+show_rss_download | boolean | true | If true, you will see a message when T-UI downloads a feed
+rss_download_format | [Download message format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#download-message-format) | "RSS: %id --- Downloaded %sb bytes" | The message shown when an RSS feed is downloaded
+rss_download_message_color | [Color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | aqua | The color of the download message
+click_rss | boolean | true | If true, you will be able to click on an RSS item to open the corresponding webpage
+<br>
