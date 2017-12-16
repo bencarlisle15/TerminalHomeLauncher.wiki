@@ -1,7 +1,7 @@
 **T-UI** beta 6.4 introduced a great new feature: RSS reader.
 The system is pretty easy to understand, but you'll need to know what an RSS feed is, and also how XML works.
 
-# Add an RSS feed
+## Add an RSS feed
 
 `$ rss -add [ID] [update time in seconds] [URL]`
 
@@ -9,15 +9,15 @@ The system is pretty easy to understand, but you'll need to know what an RSS fee
 - `[update time in seconds]` -> the number of time that will pass between two RSS feed updates
 - `[URL]` -> the URL of your RSS feed
 
-# Remove an RSS feed
+## Remove an RSS feed
 
 `$ rss -rm [ID]`
 
-# Print the content of an RSS feed
+## Print the content of an RSS feed
 
 `$ rss -l [ID]`
 
-# Include/exclude a new item
+## Include/exclude a new item
 
 If `include_rss_default` is **true**:
 
@@ -29,7 +29,7 @@ If `include_rss_default` is **false**:
 
 will create a filter which will include only those items where [regex] can find a match.
 
-# Update settings
+## Update settings
 
 ### Temporarily hide an RSS feed
 
