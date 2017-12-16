@@ -9,7 +9,7 @@ That folder contains many files that tell t-ui how to work and decorate itself.
 - [**toolbar.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#toolbarxml) -> options for toolbar
 - [**ui.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml) -> enable/disable ui elements, define some behaviors
 - [**notifications.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#notificationsxml)
-- [**apps.xml**]https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#appsxml
+- [**apps.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#appsxml)
 - [**rss.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#rssxml)
 
 **Note that colors are defined in the configuration files in hexadecimal format. Refer to [Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) if you are not familiar with this format.**
