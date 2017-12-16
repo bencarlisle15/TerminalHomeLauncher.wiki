@@ -157,63 +157,41 @@ You can choose a unit as I explained in the RAM format section (some lines above
 
 ### Values
 
-**BETA 6.4**: check [here](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)
-
-T-UI follows the common Linux time format guidelines, which you can find in the following table.
-
-**Format** | **Description**
---- | --- |
-%a | abbreviated weekday name (e.g., Sun)
-%A | full weekday name (e.g., Sunday)
-%b | abbreviated month name (e.g., Jan)
-%B | full month name (e.g., January)
-%c | date and time (e.g., Thu Mar 3 23:05:25 2005)
-%C | century; like %Y, except omit last two digits (e.g., 21)
-%d | day of month (e.g, 01)
-%D | date; same as %m/%d/%y
-%e | day of month, space padded; same as %_d
-%F | full date; same as %Y-%m-%d
-%g | last two digits of year of ISO week number (see %G)
-%G | year of ISO week number (see %V); normally useful only with %V
-%h | same as %b
-%H | hour (00..23)
-%I | hour (01..12)
-%j | day of year (001..366)
-%k | hour ( 0..23)
-%l | hour ( 1..12)
-%m | month (01..12)
-%M | minute (00..59)
-%n | a newline
-%N | nanoseconds (000000000..999999999)
-%p | equivalent of either AM or PM; blank if not known
-%P | like %p, but lower case
-%r | 12-hour clock time (e.g., 11:11:04 PM)
-%R | 24-hour hour and minute; same as %H:%M
-%s | seconds since 1970-01-01 00:00:00 UTC
-%S | second (00..60)
-%t | a tab
-%T | time; same as %H:%M:%S
-%u | day of week (1..7); 1 is Monday
-%U | week number of year, with Sunday as first day of week (00..53)
-%V | ISO week number, with Monday as first day of week (01..53)
-%w | day of week (0..6); 0 is Sunday
-%W | week number of year, with Monday as first day of week (00..53)
-%x | date representation (e.g., 12/31/99)
-%X | time representation (e.g., 23:13:48)
-%y | last two digits of year (00..99)
-%Y | year
+**Letter** | **Date or Time Component** | **Presentation** | **Examples**
+G | Era designator | Text | AD
+y | Year | Year | 1996; 96
+Y | Week year | Year | 2009; 09
+M | Month in year | Month | July; Jul; 07
+w | Week in year | Number | 27
+W | Week in month | Number | 2
+D | Day in year | Number | 189
+d | Day in month | Number | 10
+F | Day of week in month | Number | 2
+E | Day name in week | Text | Tuesday; Tue
+u | Day number of week (1 = Monday, ..., 7 = Sunday) | Number | 1
+a | Am/pm marker | Text | PM
+H | Hour in day (0-23) | Number | 0
+k | Hour in day (1-24) | Number | 24
+K | Hour in am/pm (0-11) | Number | 0
+h | Hour in am/pm (1-12) | Number | 12
+m | Minute in hour | Number | 30
+s | Second in minute | Number | 55
+S | Millisecond | Number | 978
+z | Time zone | General time zone | Pacific Standard Time; PST; GMT-08:00
+Z | Time zone | RFC 822 time zone | -0800
+X | Time zone | ISO 8601 time zone | -08; -0800; -08:00
 
 ### Example
 
-`%m/%d/%y`  
+`dd/MM/yyyy`  
 Output:  
 `07/06/17`
 
-`%H:%M`  
+`HH:mm`  
 Output:  
 `10:34`
 
-`Date: %m-%d-%y%nTime: %H:%M`  
+`Date: MM-dd-yyyy%nTime: HH:mm`  
 Output:  
 `Date: 07-06-17`  
 `Time: 10:34`
