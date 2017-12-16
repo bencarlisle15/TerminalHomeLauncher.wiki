@@ -2,7 +2,7 @@ t-ui customization files are located in the t-ui folder (check [T_UI Folder](htt
 
 That folder contains many files that tell t-ui how to work and decorate itself.  
 
-- **behavior.xml** -> define the behavior of t-ui in many situations
+- [**behavior.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml) -> define the behavior of t-ui in many situations
 - **cmd.xml** -> behavior of some commands
 - **suggestions.xml** -> color of text and background of suggestions
 - **theme.xml** -> color of ui elements (input, bg, output, ...)
