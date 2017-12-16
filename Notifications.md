@@ -24,6 +24,67 @@ Then, grant the notifications access to t-ui.
 
 **Tip**: Have a look at [Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors)
 
+## Add a filter
+
+This command:  
+`notifications -add_filter 1 [df]og`  
+will set a filter with id "1" which excludes every notifications whose title matches the [regex](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions) `[df]og`.
+
+So, every notifications which contains the word "dog" or the word "fog" won't be shown.
+
+"id" can be any integer value, it's needed to identify the filter and delete it if you want to.
+
+# Changes in t-ui beta 6.4
+
+- every **filter** will now be applied to every incoming notification
+- no more **text** and **title** filters. a filter will attempt to match the **whole** printed text (time, package/app name **included**)
+- incoming notifications will be queued inside a 5-sized list and managed later in a **sub-process** (this should improve performance)
+- formatting is slightly different (check below)
+
+## How to use the new format
+
+The values defining the application name, the package name, the time and the newline (`%app`, `%pkg`, `%t`, `%n`) remain the same.
+
+The great changes are coming now. Remember those bad "null" inside old notifications? Forget them.
+
+`%[length][color]field`
+
+- `length` is the maximum length of the string
+- `color`, as you can expect, is the color of the string
+- `field` can be:
+
+**TITLE**
+- `title` -> this is the title of the notification
+- `title.big` -> this is the title of the notification when shown in expanded form
+
+**TEXT**
+- `text` -> this is the main text
+- `subText` -> an eventual third line of text (below `title` and `text`)
+- `infoText` -> an eventual small piece of additional text
+- `summaryText` -> this is a line of summary information intended to be shown alongside expanded notifications
+- `bigText` -> this is the eventual longer text shown in the big form (if it's a BigTextStyle notification)
+- `textLines` -> those are the lines of text (available only if the notification is an InboxStyle notification)
+
+### Example
+
+`(%t) %pkg - %[40][#00ff00]title -- %[100][aqua]bigText`
+
+## Optional values
+
+This is a pretty useful feature to avoid the awful "null" text that appears when the notification doesn't contain the wanted text.
+
+`%{value1:value2:no text}`
+
+T-UI will try to gather the corresponding text starting from the first element, and will stop immediately if it finds it.
+
+The last value will **always** be used as placeholder if the text is not found (unless there's only one value inside the curly brackets).
+
+### Example
+
+`%[40][#660099]{text:bigText:textLines:n/a}`
+
+# Before T-UI 6.4
+
 ## Set a filter
 
 This command:  
@@ -103,52 +164,3 @@ Johnatan --- Hey, do you like t-ui?
 
 com.whatsapp.android (09.43.50) --> Johnatan  
 Hey do you like t-ui?
-
-# Changes in t-ui beta 6.4
-
-- every **filter** will now be applied to every incoming notification
-- no more **text** and **title** filters. a filter will attempt to match the **whole** printed text (time, package/app name **included**)
-- incoming notifications will be queued inside a 5-sized list and managed later in a **sub-process**
-- formatting is slightly different (check below)
-
-## How to use the new format
-
-The values defining the application name, the package name, the time and the newline (`%app`, `%pkg`, `%t`, `%n`) remain the same.
-
-The great changes are coming now. Remember those bad "null" inside old notifications? Forget them.
-
-`%[length][color]field`
-
-- `length` is the maximum length of the string
-- `color`, as you can expect, is the color of the string
-- `field` can be:
-
-**TITLE**
-- `title` -> this is the title of the notification
-- `title.big` -> this is the title of the notification when shown in expanded form
-
-**TEXT**
-- `text` -> this is the main text
-- `subText` -> an eventual third line of text (below `title` and `text`)
-- `infoText` -> an eventual small piece of additional text
-- `summaryText` -> this is a line of summary information intended to be shown alongside expanded notifications
-- `bigText` -> this is the eventual longer text shown in the big form (if it's a BigTextStyle notification)
-- `textLines` -> those are the lines of text (available only if the notification is an InboxStyle notification)
-
-### Example
-
-`(%t) %pkg - %[40][#00ff00]title -- %[100][aqua]bigText`
-
-## Optional values
-
-This is a pretty useful feature to avoid the awful "null" text that appears when the notification doesn't contain the wanted text.
-
-`%{value1:value2:no text}`
-
-T-UI will try to gather the corresponding text starting from the first element, and will stop immediately if it finds it.
-
-The last value will **always** be used as placeholder if the text is not found (unless there's only one value inside the curly brackets).
-
-### Example
-
-`%[40][#660099]{text:bigText:textLines:n/a}`
