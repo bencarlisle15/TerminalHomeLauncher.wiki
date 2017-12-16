@@ -72,6 +72,13 @@ Then, you'll just need to set the [format] value of an RSS feed to the ID that y
 
 `$ rss -format [ID] [format ID]`
 
+## Download message format
+
+Values:
+- `%id` -> the ID associated with the RSS feed
+- `%url` -> the URL of the RSS feed
+- `%gb`/`%mb`/`%kb`/`%b` -> the downloads size in gbytes, mbytes, kbytes or bytes
+
 # RSS commands
 
 You can ask **T-UI** to execute a given command when a new RSS item contains a specified set of words.
