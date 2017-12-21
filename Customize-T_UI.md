@@ -181,6 +181,7 @@ navigationbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/w
 app_installed_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App installed message color
 app_uninstalled_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App uninstalled message color
 hint_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Hint color
+mark_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #CDDC39 | The background color that will be used as marker
 
 <br>
 
