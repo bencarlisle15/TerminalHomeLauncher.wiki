@@ -153,6 +153,7 @@ file_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/De
 suggest_alias_default | boolean | true | If true, your alias will be shown when the input field is empty
 suggest_appgp_default | boolean | true | If true, your app groups will be shown when the input field is empty
 click_to_launch | boolean | true | If true, some suggestions will be executed as soon as you click them
+suggestions_size | int | 12 | The text size of the suggestions
 
 <br>
 
