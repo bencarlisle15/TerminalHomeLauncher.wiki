@@ -83,7 +83,7 @@ show_alias_content | boolean | true | If true, when you use an alias you'll also
 show_launch_history | boolean | true | If false, t-ui won't show the apps that you launch
 clear_after_cmds | int | 20 | Auto-clear after n commands (if -1, this feature will be disabled)
 clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
-max_lines | int | 100 | Set maximum lines to be shown in terminal (if -1, this feature is be disabled)
+max_lines | int | 100 | Set maximum lines that will be shown in the terminal (if -1, this feature is be disabled)
 time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time) | "%m/%d/%y %H.%M" | Define the time format (see also [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time))
 time_format_separator | String | "@" | This is the separator between your different time formats (see also [Multiple time formats](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#multiple-time-formats))
 ram_format | [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#ram)| "Available RAM: %avgb Gb of %totgb (%av%%)" | Define the RAM format (see also [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#ram))
