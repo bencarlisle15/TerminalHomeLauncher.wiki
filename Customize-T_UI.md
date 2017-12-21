@@ -134,8 +134,8 @@ default_search | Param | "-gg" | The param that will be used if you type `search
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-enabled | boolean | true | If false, suggestions won't be shown
-transparent | boolean | false | If true, background will be transparent
+show_suggestions | boolean | true | If false, suggestions won't be shown
+transparent_suggestions | boolean | false | If true, the background will be transparent
 default_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | The default text color
 default_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffff | The default background color
 apps_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "" | Apps suggestions text color
