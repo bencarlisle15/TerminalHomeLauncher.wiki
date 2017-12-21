@@ -94,7 +94,7 @@ input_format | [Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/w
 output_format | [Output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output) | "%o" | Define the output format (check [output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output))
 session_info_format | [Session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info) | "%u@%d:%p" | Define the session info format (check [session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info))
 enable_app_launch | boolean | true | If false, you won't be able to launch apps from t-ui, unless you use "apps -frc"
-network_info_format | [Network info format]()
+network_info_format | [Network info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network) | "%(WiFi - %wn/%[Mobile Data: %d3/No Internet access])" | Define the network format
 app_launch_format | [App-Launch Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch) | "--> %a" | Define app launch format (check [app-launch format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch))
 time_format_separator | String | "@" | Define the separator between multiple time formats (check [multiple time formats](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#multiple-time-formats))
 alias_param_marker | String | "%" | Define the marker that will be replaced with a provided param (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
