@@ -189,7 +189,7 @@ mark_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defin
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-enabled | boolean | true | If false, toolbar is hidden
+show_toolbar | boolean | true | If false, the toolbar is hidden
 
 <br>
 
