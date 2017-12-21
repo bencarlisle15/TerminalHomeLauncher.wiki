@@ -100,7 +100,7 @@ time_format_separator | String | "@" | Define the separator between multiple tim
 alias_param_marker | String | "%" | Define the marker that will be replaced with a provided param (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
 alias_param_separator | String | "," | Define the separator between a group of params (check [Parameterized aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#parameterized-aliases))
 alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content) | "%a --> [%v]" | Define the format used to show your alias contents (check [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content))
-multiple_cmd_separator | String | ";" | The separator between two or more commands in a single inputhome
+multiple_cmd_separator | String | ";" | The separator between two or more commands in a single input
 home_path | String | May change | The path to your home directory
 external_storage_path | String | May change | The path to your external storage (used to evaluate free/total space)
 app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | "App installed: %p" | The format of the "app installed" message (check [this](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message))
