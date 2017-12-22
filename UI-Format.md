@@ -1,3 +1,17 @@
+# Index
+
+- [Input](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-input)
+- [Output](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output)
+- [App launch](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch)
+- [Session Info](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info)
+- [App Installed/Uninstalled](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message)
+- [Time](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time)
+- [Device](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#device)
+- [RAM](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#ram)
+- [Battery](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#battery)
+- [Storage](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#storage)
+- [Network](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network)
+
 # Format input
 
 ### How to
