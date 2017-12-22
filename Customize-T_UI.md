@@ -202,7 +202,7 @@ show_ssninfo | boolean | true | If true, when your input field is empty there wi
 show_path_ssninfo | boolean | true | If true, session info will contain path
 show_devicename_ssninfo | boolean | true | If true, your device name will be shown in session info
 show_enter_button | boolean | true | Hide/show the enter button
-system_font | boolean | false | If false, t-ui font will be used for all texts (Lucida Console)
+system_font | boolean | false | If false, the default t-ui font ("Lucida Console") will be used for all texts
 font_size | int | 15 | An integer that will be used to scale ui
 input_bottom | boolean | true | If false, input field will be placed on top of the screen
 show_ram | boolean | true | If true, there will be a label on top of the screen containing your current free RAM (see also [ram_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
