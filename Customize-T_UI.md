@@ -198,19 +198,20 @@ show_toolbar | boolean | true | If false, the toolbar is hidden
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
 show_username_ssninfo | boolean | true | If true, your username will be shown in the session info
-show_ssninfo | boolean | true | If true, when your input field is empty there will be a short line containing some information about the current session
+show_session_info | boolean | true | If true, when your input field is empty there will be a short line containing some information about the current session
 show_path_ssninfo | boolean | true | If true, session info will contain path
 show_devicename_ssninfo | boolean | true | If true, your device name will be shown in session info
 show_enter_button | boolean | true | Hide/show the enter button
 system_font | boolean | false | If false, the default t-ui font ("Lucida Console") will be used for all texts
 font_size | int | 15 | An integer that will be used to scale ui
-input_bottom | boolean | true | If false, input field will be placed on top of the screen
-show_ram | boolean | true | If true, there will be a label on top of the screen containing your current free RAM (see also [ram_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
-show_device_name | boolean | true | If true, your device name will be shown in a small label on top of the screen
-show_battery | boolean | true | If true, there will be a small label containing the current battery percentage on top of the screen (see also [battery_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
+input_bottom | boolean | true | If false, the input field will be placed on top of the screen
+show_ram | boolean | true | If false, the RAM label will be hidden (see also [ram_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
+show_device_name | boolean | true | If false, the device label will be hidden
+show_battery | boolean | true | If false, the battery label will be hidden (see also [battery_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
 enable_battery_status | boolean | true | If true, battery color will change when your battery level reach different percentages [battery_color high, battery_color_medium, battery_color_low](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml). If false, only **battery_color_high** is used
-show_time | boolean | true | If true, there will be a small label containing the current time on top of the screen (see also [time_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
-show_storage | boolean | true | If true, there will be a small label containing informations about your internal/external storage (see also [storage_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
+show_time | boolean | true | If false, the time label will be hidden (see also [time_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
+show_storage_info | boolean | true | If false, the storage label will be hidden (see also [storage_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
+show_network_info | boolean | true | If false, the network info label will be hidden (see also [network_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network))
 username | String | user | Your username
 deviceName | String | "" | Your device name
 system_wallpaper | boolean | false | If true, your system wallpaper will be used as background
@@ -222,13 +223,20 @@ time_index | int | 3 | This is used to order the labels on top of the screen
 storage_index | int | 4 | This is used to order the labels on top of the screen
 input_prefix | String | "$ " | The prefix placed before every input
 input_root_prefix | String | "#" | The prefix placed before a root command ("su ...")
-right_margin_mm | int | 0 | Right margin (in millimeters)
-left_margin_mm | int | 0 | Left margin (in millimeters)
-top_margin_mm | int | 0 | Top margin (in millimeters)
-bottom_margin_mm | int | 0 | Bottom margin (in millimeters)
+right_margin_mm | int | 0 | The right margin (in millimeters)
+left_margin_mm | int | 0 | The left margin (in millimeters)
+top_margin_mm | int | 0 | The top margin (in millimeters)
+bottom_margin_mm | int | 0 | The bottom margin (in millimeters)
 ignore_bar_color | boolean | false | If true, statusbar_color and navigationbar_color ([theme.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml)) will be ignored
 show_app_installed | boolean | true | If true, you will receive a message when you install an app
 show_app_uninstalled | boolean | true | If true, you will receive a message when you uninstall an app
+ram_size | int | 13 | The ram label font size
+battery_size | int | 13 | The battery label font size
+device_size | int | 13 | The device label font size
+time_size | int | 13 | The time label font size
+storage_size | int | 13 | The storage label font size
+network_size | int | 13 | The network label font size
+input_output_size | int | 15 | The input/output font size
 
 <br>
 
