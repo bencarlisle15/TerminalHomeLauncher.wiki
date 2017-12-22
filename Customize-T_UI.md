@@ -197,11 +197,11 @@ show_toolbar | boolean | true | If false, the toolbar is hidden
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-show_username_ssninfo | boolean | true | If true, your username will be shown in session info
-show_ssninfo | boolean | true | If true, when your input field is empty there will be a short line with the current path and (optionally) username
+show_username_ssninfo | boolean | true | If true, your username will be shown in the session info
+show_ssninfo | boolean | true | If true, when your input field is empty there will be a short line containing some information about the current session
 show_path_ssninfo | boolean | true | If true, session info will contain path
 show_devicename_ssninfo | boolean | true | If true, your device name will be shown in session info
-show_enter_button | boolean | true | hide/show the enter button
+show_enter_button | boolean | true | Hide/show the enter button
 system_font | boolean | false | If false, t-ui font will be used for all texts (Lucida Console)
 font_size | int | 15 | An integer that will be used to scale ui
 input_bottom | boolean | true | If false, input field will be placed on top of the screen
