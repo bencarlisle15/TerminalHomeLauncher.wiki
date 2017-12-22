@@ -12,7 +12,7 @@
 - [Storage](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#storage)
 - [Network](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network)
 
-# Format input
+## Format input
 
 ### How to
 
@@ -31,7 +31,7 @@
 09.12.54  
 $ echo t-ui!
 
-# Format output
+## Format output
 
 ### How to
 
@@ -45,7 +45,7 @@ $ echo t-ui!
 
 - `[%t] %o` [09.12.54] t-ui!
 
-# Format session info
+## Format session info
 
 ### How to
 
@@ -61,7 +61,7 @@ $ echo t-ui!
 - `%u@%d:%p` andre@bullhead:~
 - `%d --> %u : %p` bullhead --> andre : /storage/emulated/0/Downloads
 
-# Format app launch
+## Format app launch
 
 ### How to
 
@@ -79,7 +79,7 @@ $ echo t-ui!
 - `--> %a` --> ohi.andre.consolelauncher.LauncherActivity
 - `Launching: %n (%p)` Launching: T-UI (ohi.andre.consolelauncher)
 
-# Format app installed/uninstalled message
+## Format app installed/uninstalled message
 
 ### How to
 
@@ -92,7 +92,7 @@ $ echo t-ui!
 - app name: `%l`
 - newline: `%n`
 
-# Device 
+## Device 
 
 ### How to
 
@@ -103,7 +103,7 @@ $ echo t-ui!
 2. username -> `%u` (check also [username](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml))
 3. newline -> `%n`
 
-# RAM
+## RAM
 
 ### How to
 
@@ -129,7 +129,7 @@ You can get the **percentage** appending the "percentage" (*%*) mark:
 - `Available RAM: %avtb TB of %tottb TB (%av%%)` -> `Available RAM 0.05 TB of 0.1 TB (50%)`
 - `%avgb GB / %totmb MB`-> `0.7 GB / 1024 MB`
 
-# Storage
+## Storage
 
 ### How to
 
@@ -149,7 +149,7 @@ You can choose a unit as I explained in the RAM format section (some lines above
 - `Ìnternal: %iavmb MB of %itotmb MB (%iav%%)` -> `Internal: 500 MB of 1024 MB (49%)`
 - `External: %eavgb GB of %etottb TB` -> `External: 0.1 GB of 0.001 TB`
 
-# Battery
+## Battery
 
 ### How to
 
@@ -163,7 +163,7 @@ You can choose a unit as I explained in the RAM format section (some lines above
 
 - Charging: `%(charging/not charging)`
 
-# Time
+## Time
 
 ### How to
 
@@ -211,7 +211,7 @@ Output:
 `Date: 07-06-17`  
 `Time: 10:34`
 
-## Multiple time formats
+### Multiple time formats
 
 You can define more than one time format. Check the option "time_format_separator" [behaviors.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml). By default, its value is "**@**".
 
@@ -225,7 +225,7 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 
 - `config -set input_format [%t1] %p %i` [Long Date: Jul 26, 2017, 12:49:36 PM] $ echo t-ui!
 
-# Network
+## Network
 
 ### How to
 
@@ -253,7 +253,7 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 - `%b4` -> "TRUE" if bluetooth is on, "FALSE" otherwise
 - `%n` -> newline
 
-## Optional network values
+### Optional network values
 
 - WiFi: `%(text on/text off)`
 - Mobile data: `%[text on/text off]`
