@@ -237,6 +237,12 @@ time_size | int | 13 | The time label font size
 storage_size | int | 13 | The storage label font size
 network_size | int | 13 | The network label font size
 input_output_size | int | 15 | The input/output font size
+status_line0_alignment | int | -1 | The alignment of the first status line (<0 = left, =0 = center, >0 = right)
+status_line1_alignment | int | -1 | The alignment of the second status line (<0 = left, =0 = center, >0 = right)
+status_line2_alignment | int | -1 | The alignment of the third status line (<0 = left, =0 = center, >0 = right)
+status_line3_alignment | int | -1 | The alignment of the fourth status line (<0 = left, =0 = center, >0 = right)
+status_line4_alignment | int | -1 | The alignment of the fifth status line (<0 = left, =0 = center, >0 = right)
+status_line5_alignment | int | -1 | The alignment of the sixth status line (<0 = left, =0 = center, >0 = right)
 
 <br>
 
