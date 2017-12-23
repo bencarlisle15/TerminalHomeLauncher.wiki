@@ -250,11 +250,11 @@ status_line5_alignment | int | -1 | The alignment of the sixth status line (<0 =
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-show_notifications | boolean | false | If true, t-ui will show notifications that appears in status bar
+show_notifications | boolean | false | If true, t-ui will show every incoming notification
 app_notification_enabled_default | boolean | true | If true, t-ui will show notifications from all apps, unless they are explicitly excluded. If false, t-ui won't show a notification from a specific app unless it was 	explicitly included
 default_notification_color | [Color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | "#00FF00" | The default color of notifications
 notification_format | [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) | "[%t] %pkg: %ttl --- %txt" | See [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) for more details
-click_notification | boolean | true | If true, T-UI will perform the operation associated with the original notification
+click_notification | boolean | true | If true, T-UI will perform the operation associated with the original notification when you click it
 long_click_notification | boolean | true | If true, you will be able to perform some quick operations long-clicking a notification
 
 <br>
@@ -284,5 +284,5 @@ rss_time_format | String | "%t0" | The time format used by RSS items
 show_rss_download | boolean | true | If true, you will see a message when T-UI downloads a feed
 rss_download_format | [Download message format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#download-message-format) | "RSS: %id --- Downloaded %sb bytes" | The message shown when an RSS feed is downloaded
 rss_download_message_color | [Color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | aqua | The color of the download message
-click_rss | boolean | true | If true, you will be able to click on an RSS item to open the corresponding webpage
+click_rss | boolean | true | If true, you will be able to click on an RSS item to open the associated webpage
 <br>
