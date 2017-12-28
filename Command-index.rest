@@ -1,40 +1,40 @@
 **Name** | **Params** | **Description**
 --- | --- | ---
-airplane | -add, -rm, -ls, -file |
-alias | n/a |
+airplane | -add, -rm, -ls, -file | Toggle airplane mode
+alias | -add, -rm, -ls, -file | -add [aliasName] [alias content] -> add a new alias</br>-rm [aliasName] -> remove an existing alias</br>-ls -> list your aliases</br>-file -> open alias.xml
 apps | -ls, -lsh, -show, -hide, -l, -ps, -st, -default_app, -frc, -file, -reset, -mkgp, -rmgp, -gpcolor, -addtogp, -rmfromgp, -lsgp | 
-beep | 
-bluetooth | 
-calc | 
-call | 
-clear | 
-cntcts | 
-config | 
-ctrlc | 
-data | 
-devutils | 
-donate |
-exit | 
-flash | 
-help | 
-location | 
-music | 
-notifications | 
-open | 
-rate | 
-refresh | 
-regex | 
-restart | 
-rss | 
-search | 
-share | 
-shellcommands | 
-sms | 
-status | 
-time | 
-tui | 
-tuixt | 
-tutorial | 
-uninstall | 
-vibrate | 
-wifi | 
+beep | n/a |
+bluetooth | n/a |
+calc | n/a |
+call | n/a |
+clear | n/a |
+cntcts | -ls, -add, -rm, -edit, -l | 
+config | -set, -append, -file, -get, -reset, -info, -apply, -tutorial |
+ctrlc | n/a |
+data | n/a |
+devutils | -notify, -check_notifications | 
+donate | n/a |
+exit | n/a |
+flash | n/a |
+help | n/a |
+location | n/a |
+music | -next, -previous, -ls, -play, -stop, -select, -info, -seekto, 
+notifications | -inc, -exc, -color, -format, -add_filter, -add_format, -rm_filter, -rm_format, -file, -access, -tutorial | 
+open | n/a |
+rate | n/a |
+refresh | n/a |
+regex | -add, -rm, -get, -test | 
+restart | n/a |
+rss | -add, -rm, -ls, -l, -show, -update_time, -format, -color, -wifi_only, -last_check, -entry_tag, -date_tag, -add_command, -rm_command, -frc, -info, -include_if_matches, -exclude_if_matches, -add_format, -rm_format, -file | 
+search | -ps, -gg, -yt, -u, -dd | 
+share | n/a |
+shellcommands | n/a |
+sms | n/a |
+status | n/a |
+time | n/a |
+tui | -rm, -about, -telegram, -googlep, -twitter, -reset, -folder | 
+tuixt | n/a |
+tutorial | n/a |
+uninstall | n/a |
+vibrate | n/a |
+wifi | n/a |
