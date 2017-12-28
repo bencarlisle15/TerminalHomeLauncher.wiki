@@ -1,7 +1,40 @@
-**Name** : description  
-         --- > arg1 : description  
-         --- > arg2 : description  
-         --- > arg3 : description  
-         --- > arg4 : description  
-         --- > arg5 : description  
-         --- > arg6 : description  
+**Name** | **Params** | **Description**
+--- | --- | ---
+airplane | -add, -rm, -ls, -file |
+alias | n/a |
+apps | -ls, -lsh, -show, -hide, -l, -ps, -st, -default_app, -frc, -file, -reset, -mkgp, -rmgp, -gpcolor, -addtogp, -rmfromgp, -lsgp | 
+beep | 
+bluetooth | 
+calc | 
+call | 
+clear | 
+cntcts | 
+config | 
+ctrlc | 
+data | 
+devutils | 
+donate |
+exit | 
+flash | 
+help | 
+location | 
+music | 
+notifications | 
+open | 
+rate | 
+refresh | 
+regex | 
+restart | 
+rss | 
+search | 
+share | 
+shellcommands | 
+sms | 
+status | 
+time | 
+tui | 
+tuixt | 
+tutorial | 
+uninstall | 
+vibrate | 
+wifi | 
