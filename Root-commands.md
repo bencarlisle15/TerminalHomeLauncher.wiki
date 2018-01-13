@@ -20,6 +20,12 @@ These commands are very comfortable if used with as [Aliases](https://github.com
 
 `su -c "settings put global airplane_mode_on 0 && su -c am broadcast -a android.intent.action.AIRPLANE_MODE"`
 
+## Enable bluetooth
+`su -c "service call bluetooth_manager 6"`
+
+## Disable bluetooth
+`su -c "service call bluetooth_manager 8"`
+
 ## Reset battery stats
 
 `su -c "dumpsys batterystats --reset"`
