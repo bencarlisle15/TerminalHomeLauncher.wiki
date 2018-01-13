@@ -1,6 +1,6 @@
 This is a small collection of useful **root** commands. "**root**" means that you can't use them if your phone is not rooted, so don't try one if you don't know what I'm speaking about.
 
-These commands are very comfortable if used with as [Aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias).
+These commands are very comfortable if saved as [Aliases](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias).
 
 <br>
 
