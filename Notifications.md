@@ -34,7 +34,7 @@ So, every notifications which contains the word "dog" or the word "fog" won't be
 
 "id" can be any integer value, it's needed to identify the filter and delete it if you want to.
 
-# Changes in t-ui beta 6.4
+# T-UI 6.4+
 
 - every **filter** will now be applied to every incoming notification
 - no more **text** and **title** filters. a filter will attempt to match the **whole** printed text (time, package/app name **included**)
