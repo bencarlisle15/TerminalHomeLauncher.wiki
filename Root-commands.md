@@ -102,3 +102,27 @@ These commands are very comfortable if saved as [Aliases](https://github.com/And
 ## Disable battery saver
 
 `su -c "settings put global low_power 0"`
+
+## Show android log
+
+`su -c am start -n 'com.android.settings/.Settings\$NotificationStationActivity'`
+
+## Open "My apps" page on Google Play Store
+
+`su -c am start -a 'com.google.android.finsky.VIEW_MY_DOWNLOADS' -n 'com.android.vending/com.google.android.finsky.activities.MainActivity'`
+
+## Hide status bar and nav bar (full immersive mode)
+
+`su -c settings put global policy_control immersive.full=*`
+
+## Show status bar and navigation bar (disable immersive mode)
+
+`su -c settings put global policy_control null*`
+
+## Hide status bar
+
+`su -c settings put global policy_control immersive.status=*`
+
+## Hide navigation bar
+
+`su -c settings put global`
