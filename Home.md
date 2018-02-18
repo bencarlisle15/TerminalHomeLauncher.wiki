@@ -14,6 +14,11 @@ My email: andreuzzi.francesco@gmail.com
 - **[Apps](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Apps)**
 - **[RSS Reader](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader)**
 
+### Beta features
+
+- **[Reply](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Reply)**
+- **[Notes](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notes)**
+
 ### Customization
 
 - **[Customize T-UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI)**
