@@ -1,6 +1,6 @@
 ---------**WARNING**---------<br>
 Themes are disabled at the moment. I'm working with a web developer to bring back the feature. Sorry for the problem.<br>
----------**WARNING**---------<br><br>
+-----------------------------<br><br>
 
 Themes have been introduced in the version 6.3d (beta). You can change the appearance of your launcher with a simple and short command, using themes provided by t-ui users.
 
