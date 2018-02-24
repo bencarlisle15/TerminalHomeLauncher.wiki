@@ -7,8 +7,8 @@ Notes has been introduced in t-ui beta 6.5.
 ## Remove a note
 
 **Two ways**:
-1. Line: `$ notes -rm 2` -> remove the note at the second line
-2. Starting with `$ notes -rm hel` -> remove the first note starting with "hel" (case insensitive)
+1. By line: `$ notes -rm 2` -> remove the note at the second line
+2. By starting string: `$ notes -rm hel` -> remove the first note starting with "hel" (case insensitive)
 
 Note that t-ui will identify every integer (non-floating point number) as a line index.
 
