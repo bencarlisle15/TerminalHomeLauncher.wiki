@@ -33,7 +33,7 @@ Example:<br>
 
 ## Notes special characters
 
-- `%c` -> is locked
+- `%l` -> is locked
 - `%c` -> notes count
 - `%r` -> row index (<`%c`)
 - `%t` -> creation time
