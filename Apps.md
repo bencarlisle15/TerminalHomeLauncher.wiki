@@ -14,11 +14,11 @@
 
 `apps -l [appName]`
 
-## Show the Play Store page
+## Open the Play Store page
 
 `apps -ps [appName]`
 
-## Show the Settings page
+## Open the Settings page
 
 `apps -st [appName]`
 
@@ -28,7 +28,7 @@
 
 (You can launch both visible and hidden apps with this option)
 
-## Show apps.xml
+## Open apps.xml
 
 `apps -file`
 
