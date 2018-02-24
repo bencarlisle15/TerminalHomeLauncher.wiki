@@ -56,3 +56,14 @@ You can save links as normal notes, and click on them later.
 
 Example:<br>
 `notes -add http://www.google.com`
+
+## Sorting
+
+- 0: Time (up->down)
+- 1: time (down->up)
+- 2: alphabetical (up->down) 
+- 3: alphabetical (down->up)
+- 4: locked before
+- 5: unlocked before
+
+`config -set notes_sorting [n]`
