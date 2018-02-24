@@ -39,7 +39,7 @@ Example:<br>
 - `%t` -> creation time
 
 Example:<br>
-`notes -add [%t] Note %r/%c : Buy eggs and milk`
+`notes -add [%t] Note %r/%c : Buy eggs and milk` -> `[Sat 02/24/18 11:42] Note 2/4 : Buy eggs and milk`
 
 ## Coloured notes
 
