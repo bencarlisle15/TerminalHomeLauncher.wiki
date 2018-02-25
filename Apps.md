@@ -45,9 +45,9 @@
 
 # App Groups
 
-App groups have been introduced in t-ui 6.3b (beta). They allow you to create set of apps which belong to the same categories (games, settings, etc...). 
+App groups have been introduced in t-ui 6.3b (beta). They allow you to create sets of apps which belong to the same categories (games, settings, etc...). 
 
-Moreover, you can set custom background and foreground color, in order to make your suggestions more explicative and clear.
+Moreover, you can set a custom background and foreground color, in order to make your suggestions more explicative and clear.
 
 ## Create a group
 
@@ -66,6 +66,21 @@ This created an empty group with the given name (spaces are not allowed).
 ## Remove an app
 
 `apps -rmfromgp [groupName] [appName]`
+
+## Sorting
+
+Since t-ui beta 6.5 you can **sort** your app groups changing the entry: `app_groups_sorting`.
+
+Values:
+- **0** = time up->down
+- **1** = time down->up
+- **2** = alphabetical up->down
+- **3** = alphabetical down->up
+- **4** = most used up->down
+- **5** = most used down->up
+
+Example:<br>
+`$ config -set app_groups_sorting 3`
 
 ## Set the background color
 
