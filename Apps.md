@@ -71,7 +71,7 @@ This created an empty group with the given name (spaces are not allowed).
 
 Since t-ui beta 6.5 you can **sort** your app groups changing the entry: `app_groups_sorting`.
 
-Values:
+### Values:
 - **0** = time up->down
 - **1** = time down->up
 - **2** = alphabetical up->down
