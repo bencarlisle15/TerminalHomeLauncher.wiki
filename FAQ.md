@@ -40,3 +40,8 @@ Then restart t-ui and check if notifications appear.
 <img src="https://i.imgur.com/VhUXARN.jpg" width="400">
 
 Have a look at this discussion: [Google+](https://plus.google.com/103210966338929211778/posts/Y5jpy9EN393)
+
+## I'm not able to see my external storage capacity
+
+You will probably need to set the path to your external sd card:<br>
+`config -set external_storage_path path/to/your/sdcard`
