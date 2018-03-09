@@ -10,7 +10,7 @@ so `config -apply Downloads/font.ttf`
 3. Done!
 
 
-If your font doesn't appear, check if the option `system_wallpaper` is true or false (it must be **false**).
+If your font doesn't appear, check if the option `system_font` is true or false (it must be **false**).
 
 ## Font sites
 - [fontspace.com](http://www.fontspace.com/category/android)
