@@ -37,9 +37,7 @@ Then restart t-ui and check if notifications appear.
 
 ## How to disable the annoying keyboard notification
 
-<img src="https://i.imgur.com/VhUXARN.jpg" width="400">
-
-Have a look at this discussion: [Google+](https://plus.google.com/103210966338929211778/posts/Y5jpy9EN393)
+Long click on it and click "exclude this notification".
 
 ## I'm not able to see my external storage capacity
 
