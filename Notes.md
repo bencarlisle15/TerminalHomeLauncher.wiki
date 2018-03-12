@@ -16,7 +16,7 @@ Note that t-ui will identify every integer (non-floating point number) as a line
 
 This is useful to prevent a note to be cleared by the cmd `$ notes -clear`. The behavior is the same as `notes -rm`.
 
-## Footer/Headers
+## Footer/Header
 
 You can use optional pattern in header/footer:<br>
 `%(At least one note/No notes)`
