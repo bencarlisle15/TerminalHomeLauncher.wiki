@@ -119,6 +119,11 @@ long_click_vibration_duration | int | 100 | The duration (in milliseconds) of th
 long_click_duration | int | 700 | The minimum duration of the long click on a notification or an RSS item
 click_commands | boolean | true | If true, you will be able to use a command again clicking on it
 long_click_commands | boolean | true | If true, you will be able to put a used command in the input field long-clicking it
+append_quote_before_file | boolean | false | If true, t-ui will automatically append a quote before a file inserted clicking on a suggestion
+optional_values_separator | String | "/" | The separator between two optional values (doesn't affect notification optional values)
+notes_sorting | int | 0 | 0 = time up->down; 1 = time down->up; 2 = alphabetical up->down; 3 = alphabetical down->up; 4 = locked before; 5 = unlocked before
+notes_allow_link | boolean | true | If false, adding links to notes will be disallowed (may slightly increase performance)
+orientation | int | 2 | 0 = landscape, 1 = portrait, 2 = sensor
 
 <br>
 
@@ -154,6 +159,14 @@ suggest_alias_default | boolean | true | If true, your alias will be shown when 
 suggest_appgp_default | boolean | true | If true, your app groups will be shown when the input field is empty
 click_to_launch | boolean | true | If true, some suggestions will be executed as soon as you click them
 suggestions_size | int | 12 | The text size of the suggestions
+double_space_click_first_suggestion | boolean | true | If true, t-ui will simulate a click on the current first suggestion if you double-click the space bar
+noinput_suggestions_order | String | "0(5)1(5)2(5)3(3)" | The order and the number of suggestions that appears on-screen when the input field is empty. 0=apps, 1=alias, 2=cmds, 3=app groups. Put between round brackets the maximum number of suggestions of the leading type
+suggestions_order | String | "0(5)1(5)2(5)3(3)" | The order and the number of suggestions that appears on-screen. 0=apps, 1=alias, 2=cmds, 3=app groups. Put between round brackets the maximum number of suggestions of the leading type
+noinput_min_command_priority | int | 5 | The minimum priority of a command shown when the input field is empty
+file_suggestions_minrate | int | -1 | The minimum rate of a file suggestion
+app_suggestions_minrate | int | -1 | The minimum rate of an app suggestion
+contact_suggestions_minrate | int | -1 | The minimum rate of a contact suggestion
+song_suggestions_minrate | int | -1 | The minimum rate of a song suggestion
 
 <br>
 
@@ -182,6 +195,9 @@ app_installed_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/w
 app_uninstalled_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App uninstalled message color
 hint_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Hint color
 mark_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #CDDC39 | The background color that will be used as marker
+notes_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #8BC34A | The default color of your notes
+notes_locked_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #3D5AFE | The color of your locked notes
+link_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #0000EE | The color of the links
 
 <br>
 
@@ -243,6 +259,9 @@ status_line2_alignment | int | -1 | The alignment of the third status line (<0 =
 status_line3_alignment | int | -1 | The alignment of the fourth status line (<0 = left, =0 = center, >0 = right)
 status_line4_alignment | int | -1 | The alignment of the fifth status line (<0 = left, =0 = center, >0 = right)
 status_line5_alignment | int | -1 | The alignment of the sixth status line (<0 = left, =0 = center, >0 = right)
+notes_header | String | "%( --- Notes : %c ---%n/No notes)" | The header above your notes
+notes_footer | String | "%(%n --- ----- ---/)" | The footer below your notes
+notes_divider | String | "%n" | The divider between two notes
 
 <br>
 
@@ -256,6 +275,9 @@ default_notification_color | [Color](https://github.com/Andre1299/TUI-ConsoleLau
 notification_format | [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) | "[%t] %pkg: %ttl --- %txt" | See [Notification format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#format-notifications) for more details
 click_notification | boolean | true | If true, T-UI will perform the operation associated with the original notification when you click it
 long_click_notification | boolean | true | If true, you will be able to perform some quick operations long-clicking a notification
+notification_popup_exclude_app | boolean | true | If false, the "Exclude app" option won't be shown in the long click popup menu
+notification_popup_exclude_notification | boolean | true | If false, the "Exclude notification" option won't be shown in the long click popup menu
+notification_popup_reply | boolean | true | If false, the "Reply to the last notification" option won't be shown in the long click popup menu
 
 <br>
 
@@ -268,6 +290,7 @@ default_app_n2 | app | "most_used" | The second default-suggested app
 default_app_n3 | app | "com.android.vending" | The third default-suggested app
 default_app_n4 | app | "null" | The fourth default-suggested app
 default_app_n5 | app | "null" | The fifth default-suggested app
+app_groups_sorting | int | 2 | 0 = time up->down; 1 = time down->up; 2 = alphabetical up->down; 3 = alphabetical down->up; 4 = most used up->down; 5 = most used down->up
 <br>
 
 **Check** also [Set default-apps](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Apps#set-default-apps).
