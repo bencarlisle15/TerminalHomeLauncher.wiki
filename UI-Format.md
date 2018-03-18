@@ -200,7 +200,7 @@ X | Time zone | ISO 8601 time zone | -08; -0800; -08:00
 
 `dd/MM/yyyy`  
 Output:  
-`07/06/17`
+`07/06/2017`
 
 `HH:mm`  
 Output:  
