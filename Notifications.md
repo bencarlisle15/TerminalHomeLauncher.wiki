@@ -1,4 +1,6 @@
-t-ui allows you to see notifications directly inside the launcher, alongside your commands.
+## ---------- WARNING ----------
+**Notifications** are not supported on Android < **4.4**<br>
+You may be lucky, or you may not.
 
 ## Activation
 
