@@ -23,6 +23,10 @@ If you want to use a command (like `ping`, `cat` or `echo`) just type in the inp
 
 ## My notifications don't appear in t-ui
 
+### ---------- WARNING ----------
+**Notifications** are not supported on Android < **4.4**<br>
+You may be lucky, or you may not.
+
 1. use the command `$ config -get show_notifications`. If you get "true" it's good
 2. use the command `$ config -get default_app_state`. If you get "true" it's good
 3. use the command `$ notifications -access`. You will reach the "Notification access" system page. 
