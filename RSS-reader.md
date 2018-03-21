@@ -77,7 +77,7 @@ Then, you'll just need to set the [format] value of an RSS feed to the ID that y
 Values:
 - `%id` -> the ID associated with the RSS feed
 - `%url` -> the URL of the RSS feed
-- `%gb`/`%mb`/`%kb`/`%b` -> the downloads size in gbytes, mbytes, kbytes or bytes
+- `%sgb`/`%smb`/`%skb`/`%sb` -> the downloads size in gbytes, mbytes, kbytes or bytes
 
 # RSS commands
 
