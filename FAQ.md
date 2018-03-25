@@ -24,7 +24,7 @@ If you want to use a command (like `ping`, `cat` or `echo`) just type in the inp
 ## My notifications don't appear in t-ui
 
 ### ---------- WARNING ----------
-**Notifications** are not supported on Android < **4.4**<br>
+**Notifications** are supported only on Android >= **4.3**<br>
 You may be lucky, or you may not.
 
 1. use the command `$ config -get show_notifications`. If you get "true" it's good
@@ -34,6 +34,7 @@ You may be lucky, or you may not.
     - If t-ui is enabled, disable it. Then re-enable.  
 Then restart t-ui and check if notifications appear.
 4. if nothing works, delete your file "notifications.xml" (`rm t-ui/notifications.xml`) and restart t-ui
+5. **reboot** your device if none of the former steps work
 
 ## The output of the apps command isn't shown entirely
 
