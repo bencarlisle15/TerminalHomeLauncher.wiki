@@ -29,5 +29,6 @@ My email: andreuzzi.francesco@gmail.com
 - **[Regular Expressions](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions)**
 - **[T-UI Folder](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/T_UI-Folder)**
 - **[Root Commands](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Root-commands)**
+- **[Format Bug report](https://github.com/Andre1299/TUI-ConsoleLauncher/blob/master/README.md#how-to-format-a-bug-report)**
 
 ### **[FAQ](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/FAQ)**
