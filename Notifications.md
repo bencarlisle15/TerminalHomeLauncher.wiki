@@ -1,5 +1,5 @@
 ## ---------- WARNING ----------
-**Notifications** are not supported on Android < **4.4**<br>
+**Notifications** are supported only on Android >= **4.3**<br>
 You may be lucky, or you may not.
 
 ## Activation
