@@ -54,6 +54,7 @@ role = button
 You can select an infinite amount of nodes, but **everyone** will be of the **same kind**. Decide carefully what kind of nodes you need.
 ## 3. Create a new XPath expression
 ## 4. Test!
+Remember: [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.html)
 ## 5. Add the XPath expression to t-ui
 `htmlextract -addxpath [ID] [expression]`<br><br>
 For instance:<br>
