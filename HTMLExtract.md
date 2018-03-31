@@ -17,5 +17,3 @@ Values:
 - `%t(attributeName)` -> the value of the attribute `attributeName` of the matched node
 - `%v` -> the value of the matched nodes
 - `%a(format)(separator)` -> prints every attribute of the matched nodes
-* `%an` -> attribute name
-* `%av` -> attribute value
