@@ -58,7 +58,7 @@ Remember: [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.htm
 ## 5. Add the XPath expression to t-ui
 `htmlextract -addxpath [ID] [expression]`<br><br>
 For instance:<br>
-`htmlextract -addxpath 1 //a[@class="myClass"]`
+`htmlextract -addxpath 1 //a[@class="foo"]`
 ## 6. Add a new format to t-ui
 `htmlextract -addformat [ID] [format]`<br><br>
 For instance:<br>
@@ -66,6 +66,6 @@ For instance:<br>
 ## 7. Use it!
 `htmlextract -use [XPath ID] [optional: Format ID] [webpage]`
 For instance:<br>
-`htmlextract -use 1 5 https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract`
+`htmlextract -use 1 5 https://website.com/page.html`
 <br><br>
 Notice that `[Format ID]` is optional. This means that if you omit it, t-ui will use the value of `htmlextract_default_format` instead.
