@@ -46,3 +46,15 @@ href = https://github.com/Andre1299/TUI-ConsoleLauncher/subscription
 class = myClass
 role = button
 ```
+
+# Steps
+
+## 1. Find a webpage
+## 2. Decide the node kind
+You can select an infinite amount of nodes, but **everyone** will be of the **same kind**. Decide carefully what kind of nodes you need.
+## 3. Create a new XPath expression
+## 4. Test!
+## 5. Add the XPath expression to t-ui
+`htmlextract -addxpath [ID] [expression]`<br><br>
+For instance:<br>
+`htmlextract -addxpath 1 //a[@class="myClass]`
