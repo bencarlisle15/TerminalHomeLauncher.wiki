@@ -10,8 +10,8 @@ This feature let's you **extract** text from **HTML** pages and display it insid
 - **Tester**: [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.html)
 
 ## Format
-<br>
 Values:
+
 - `%n` -> newline
 - `%t` -> tag name (of the matched nodes)
 - `%t(attributeName)` -> the value of the attribute `attributeName` of the matched node
