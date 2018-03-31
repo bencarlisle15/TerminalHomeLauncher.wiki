@@ -30,7 +30,7 @@ Matched node:<br>
 Format:
 `#[%t(href)]`
 <br><br>
-Output:
+Output:<br>
 [https://github.com/Andre1299/TUI-ConsoleLauncher/subscription](https://github.com/Andre1299/TUI-ConsoleLauncher/subscription)
 
 **Example 2**
@@ -38,7 +38,7 @@ Output:
 Format:
 `%t -> %v%n%a(%an = %av)(%n)`
 <br><br>
-Output:
+Output:<br>
 `a -> This is a link
 href = https://github.com/Andre1299/TUI-ConsoleLauncher/subscription
 class = myClass
