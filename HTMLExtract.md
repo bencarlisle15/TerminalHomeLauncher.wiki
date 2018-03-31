@@ -13,9 +13,33 @@ This feature let's you **extract** text from **HTML** pages and display it insid
 Values:
 
 - `%n` -> newline
-- `%t` -> tag name (of the matched nodes)
+- `%t` -> tag name
 - `%t(attributeName)` -> the value of the attribute `attributeName` of the matched node
 - `%a(format)(separator)` -> prints every attribute of the matched nodes
    * `%an` -> attribute name
    * `%av` -> attribute value
-- `%v` -> the value of the matched nodes
+- `%v` -> tag value
+
+### Example
+
+Matched node:<br>
+`<a href="https://github.com/Andre1299/TUI-ConsoleLauncher/subscription" class="myClass" role="button">This is a link</a>`
+
+**Example 1**
+
+Format:
+`#[%t(href)]`
+<br><br>
+Output:
+[https://github.com/Andre1299/TUI-ConsoleLauncher/subscription](https://github.com/Andre1299/TUI-ConsoleLauncher/subscription)
+
+**Example 2**
+
+Format:
+`%t -> %v%n%a(%an = %av)(%n)`
+<br><br>
+Output:
+`a -> This is a link
+href = https://github.com/Andre1299/TUI-ConsoleLauncher/subscription
+class = myClass
+role = button`
