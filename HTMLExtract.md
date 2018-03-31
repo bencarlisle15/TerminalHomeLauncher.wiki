@@ -62,7 +62,7 @@ For instance:<br>
 `htmlextract -addformat [ID] [format]<br><br>
 For instance:<br>
 `htmlextract -addformat 5 #[%t(href)]`
-## Use it!
+## 7. Use it!
 `htmlextract -use [XPath ID] [optional: Format ID] [webpage]`
 For instance:<br>
 `htmlextract -use 1 5 https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract`
