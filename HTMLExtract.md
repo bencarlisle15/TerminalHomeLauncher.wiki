@@ -39,7 +39,9 @@ Format:<br>
 `%t -> %v%n%a(%an = %av)(%n)`
 <br><br>
 Output:<br>
-`a -> This is a link
+```
+a -> This is a link
 href = https://github.com/Andre1299/TUI-ConsoleLauncher/subscription
 class = myClass
-role = button`
+role = button
+```
