@@ -27,7 +27,7 @@ Matched node:<br>
 
 **Example 1**
 
-Format:
+Format:<br>
 `#[%t(href)]`
 <br><br>
 Output:<br>
@@ -35,7 +35,7 @@ Output:<br>
 
 **Example 2**
 
-Format:
+Format:<br>
 `%t -> %v%n%a(%an = %av)(%n)`
 <br><br>
 Output:<br>
