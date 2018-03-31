@@ -59,7 +59,7 @@ You can select an infinite amount of nodes, but **everyone** will be of the **sa
 For instance:<br>
 `htmlextract -addxpath 1 //a[@class="myClass"]`
 ## 6. Add a new format to t-ui
-`htmlextract -addformat [ID] [format]<br><br>
+`htmlextract -addformat [ID] [format]`<br><br>
 For instance:<br>
 `htmlextract -addformat 5 #[%t(href)]`
 ## 7. Use it!
