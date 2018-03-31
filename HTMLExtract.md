@@ -57,4 +57,14 @@ You can select an infinite amount of nodes, but **everyone** will be of the **sa
 ## 5. Add the XPath expression to t-ui
 `htmlextract -addxpath [ID] [expression]`<br><br>
 For instance:<br>
-`htmlextract -addxpath 1 //a[@class="myClass]`
+`htmlextract -addxpath 1 //a[@class="myClass"]`
+## 6. Add a new format to t-ui
+`htmlextract -addformat [ID] [format]<br><br>
+For instance:<br>
+`htmlextract -addformat 5 #[%t(href)]`
+## Use it!
+`htmlextract -use [XPath ID] [optional: Format ID] [webpage]`
+For instance:<br>
+`htmlextract -use 1 5 https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract`
+<br><br>
+Notice that `[Format ID]` is optional. This means that if you omit it, t-ui will use the value of `htmlextract_default_format` instead.
