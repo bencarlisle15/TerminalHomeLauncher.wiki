@@ -64,7 +64,7 @@ For instance:<br>
 For instance:<br>
 `htmlextract -addformat 5 #[%t(href)]`
 ## 7. Use it!
-`htmlextract -query [XPath ID] [optional: Format ID] [webpage]`
+`htmlextract -query [XPath ID] [optional: Format ID] [webpage]`<br>
 For instance:<br>
 `htmlextract -query 1 5 https://website.com/page.html`
 <br><br>
