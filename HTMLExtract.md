@@ -7,4 +7,4 @@ This feature let's you **extract** text from **HTML** pages and display it insid
 
 - **Tutorial**: [**w3schools**](https://www.w3schools.com/xml/xpath_intro.asp)<br>
 - **Examples**: [**w3schools**](https://www.w3schools.com/xml/xpath_examples.asp)<br>
-- **Tester** (use to test your xpath expressions): [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.html)
+- **Tester**: [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.html)
