@@ -20,6 +20,9 @@ Values:
    * `%av` -> attribute value
 - `%v` -> tag value
 
+- `#[URL]` -> link
+- `#rrggbb[text]` -> color the text
+
 ### Example
 
 Matched node:<br>
