@@ -2,14 +2,14 @@ Introduced in t-ui beta 6.5.5.
 
 This feature let's you **extract** text from **HTML** pages and display it inside t-ui.
 
-## XPath
+# XPath
 **XPath** is a language used to find particular nodes and tags in HTML/XML documents. It's very easy to understand, and very powerful.
 
 - **Tutorial**: [**w3schools**](https://www.w3schools.com/xml/xpath_intro.asp)<br>
 - **Examples**: [**w3schools**](https://www.w3schools.com/xml/xpath_examples.asp)<br>
 - **Tester**: [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.html)
 
-## Format
+# Format
 Values:
 
 - `%n` -> newline
@@ -23,21 +23,19 @@ Values:
 - `#[URL]` -> link
 - `#rrggbb[text]` -> color the text
 
-### Example
+## Example
 
 Matched node:<br>
 `<a href="https://github.com/Andre1299/TUI-ConsoleLauncher/subscription" class="myClass" role="button">This is a link</a>`
 
-**Example 1**
-
+### Example 1
 Format:<br>
 `#[%t(href)]`
 <br><br>
 Output:<br>
 [https://github.com/Andre1299/TUI-ConsoleLauncher/subscription](https://github.com/Andre1299/TUI-ConsoleLauncher/subscription)
 
-**Example 2**
-
+### Example 2
 Format:<br>
 `%t -> %v%n%a(%an = %av)(%n)`
 <br><br>
