@@ -14,7 +14,7 @@ This command is **case sensitive**. It usually takes 2/3 seconds to execute, you
 
 `theme -view`
 
-This command will open the webpage where you can browse all existing themes (http://tui-launcher.surge.sh/).
+This command will open the webpage where you can browse all existing themes (https://tui.tarunshankerpandey.com).
 
 ![](http://i65.tinypic.com/2a5ni40.jpg)
 
@@ -22,7 +22,7 @@ This command will open the webpage where you can browse all existing themes (htt
 
 `theme -create`
 
-This command will open the webpage where you can create a custom theme (http://tui-launcher.surge.sh/create)
+This command will open the webpage where you can create a custom theme.
 
 ![](http://i63.tinypic.com/2en6g4j.jpg)
 
