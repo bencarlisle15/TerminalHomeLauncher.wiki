@@ -58,19 +58,18 @@ role = button
 ## 1. Find a webpage
 ## 2. Decide the node kind
 You can select an infinite amount of nodes, but **everyone** will be of the **same kind**. Decide carefully what kind of nodes you need.
-## 3. Create a new XPath expression
+## 3. Create a new XPath/JsonPath expression
 ## 4. Test!
-Remember: [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.html)
-## 5. Add the XPath expression to t-ui
-`htmlextract -addxpath [ID] [expression]`<br><br>
+## 5. Add the expression to t-ui
+`htmlextract -add [json OR xpath] [ID] [expression]`<br><br>
 For instance:<br>
-`htmlextract -addxpath 1 //a[@class="foo"]`
-## 6. Add a new format to t-ui
-`htmlextract -addformat [ID] [format]`<br><br>
+`htmlextract -add xpath 1 //a[@class="foo"]`
+## 6. Add a new format to t-ui (you can also use the default one)
+`htmlextract -add format [ID] [expression]`<br><br>
 For instance:<br>
-`htmlextract -addformat 5 #[%t(href)]`
+`htmlextract -add format 5 #[%t(href)]`
 ## 7. Use it!
-`htmlextract -query [XPath ID] [optional: Format ID] [webpage]`<br>
+`htmlextract -query [ID] [optional: Format ID] [webpage]`<br>
 For instance:<br>
 `htmlextract -query 1 5 https://website.com/page.html`
 <br><br>
