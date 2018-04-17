@@ -1,4 +1,4 @@
-Introduced in t-ui beta 6.5.5.
+Introduced in t-ui beta 6.6
 
 This feature let's you **extract** text from **HTML** pages and display it inside t-ui.
 
@@ -8,6 +8,12 @@ This feature let's you **extract** text from **HTML** pages and display it insid
 - **Tutorial**: [**w3schools**](https://www.w3schools.com/xml/xpath_intro.asp)<br>
 - **Examples**: [**w3schools**](https://www.w3schools.com/xml/xpath_examples.asp)<br>
 - **Tester**: [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.html)
+
+# JsonPath
+**JsonPath** has the same features of the language described above, but it works with Json.
+
+- **Tutorial**: [**http://goessner.net/**](http://goessner.net/articles/JsonPath/)<br>
+- **Tester**: [**jsonpath.com**](http://jsonpath.com/)
 
 # Format
 Values:
