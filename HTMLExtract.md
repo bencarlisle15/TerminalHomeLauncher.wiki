@@ -9,8 +9,8 @@ This feature let's you **extract** text from **HTML** pages and display it insid
 - **Examples**: [**w3schools**](https://www.w3schools.com/xml/xpath_examples.asp)<br>
 - **Tester**: [**freeformatter.com**](https://www.freeformatter.com/xpath-tester.html)
 
-# JsonPath
-**JsonPath** has the same features of the language described above, but it works with Json.
+# JSONPath
+**JSONPath** has the same features of the language described above, but it works with Json.
 
 - **Tutorial**: [**http://goessner.net/**](http://goessner.net/articles/JsonPath/)<br>
 - **Tester**: [**jsonpath.com**](http://jsonpath.com/)
