@@ -37,6 +37,10 @@ Values:
 - `#rrggbb[text]` -> color the text
 - `#[replaceThis:with][replaceAlsoThis:withThis]...` -> replace the text in front of the group
 
+Note that the **replace format** works only with the **very next** word or set of world in front of it. For instance<br>
+`#[replace:with]%t%v`<br>
+will affect **only** `%t`.
+
 ## Example
 
 Matched node:<br>
