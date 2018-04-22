@@ -37,10 +37,12 @@ Values:
 - `#rrggbb[text]` -> color the text
 - `#[replaceThis:with][replaceAlsoThis:withThis]...` -> replace the text in front of the group
 
-<br><br>
+### The replace group
 Note that the **replace format** works only with the **very next** word or set of world in front of it. For instance<br><br>
 `#[replace:with]%t%v`<br><br>
 will affect **only** `%t`.
+
+Moreover, color and links **aren't** allowed inside the replace group. You'll have to put them outside.
 
 ## Example
 
