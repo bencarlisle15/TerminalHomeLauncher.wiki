@@ -15,6 +15,13 @@ This feature let's you **extract** text from **HTML** pages and display it insid
 - **Tutorial**: [**http://goessner.net/**](http://goessner.net/articles/JsonPath/)<br>
 - **Tester**: [**jsonpath.com**](http://jsonpath.com/)
 
+### Warning
+
+This JSONPath<br>
+`$.[bid,ask,last]`<br>
+**won't** work unless you use it like that<br>
+`$.['bid','ask','last']`
+
 # Format
 Values:
 
@@ -28,6 +35,7 @@ Values:
 
 - `#[URL]` -> link
 - `#rrggbb[text]` -> color the text
+- `#[replaceThis:with][replaceAlsoThis:withThis]...` -> replace the text in front of the group
 
 ## Example
 
@@ -48,6 +56,18 @@ Format:<br>
 Output:<br>
 ```
 a -> This is a link
+href = https://github.com/Andre1299/TUI-ConsoleLauncher/subscription
+class = myClass
+role = button
+```
+
+### Example 3
+Format:<br>
+`#[a:linkTag]%t -> #[is:is not][link:plain text]%v%n%a(%an = %av)(%n)`
+<br><br>
+Output:<br>
+```
+linkTag -> This is not a plain text
 href = https://github.com/Andre1299/TUI-ConsoleLauncher/subscription
 class = myClass
 role = button
