@@ -11,6 +11,7 @@
 - [**Battery**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#battery)
 - [**Storage**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#storage)
 - [**Network**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network)
+- [**Unlock counter**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#unlock-counter)
 
 ## Format input
 
@@ -262,3 +263,14 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 ### Example:
 
 `%(WiFi - %wn/%[Mobile Data: %d3/No Internet access])`
+
+## Unlock counter
+
+### How to
+
+`$ config -set unlock_counter_format [format]`
+
+### Values
+- `%c` -> unlock times
+- `%t[n]` -> last unlock time (using the [specified](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#multiple-time-formats) time format)
+- `%n` -> newline
