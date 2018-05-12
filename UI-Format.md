@@ -280,4 +280,4 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 
 `Unlocked %c times (%a10/)"`
 <br><br>
-`Unlocked 10 times (5/10`
+`Unlocked 10 times (5/10)`
