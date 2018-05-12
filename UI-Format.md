@@ -274,3 +274,4 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 - `%c` -> unlock times
 - `%t[n]` -> last unlock time (using the [specified](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#multiple-time-formats) time format)
 - `%n` -> newline
+- `%a[n]` -> the advancement inside the cycle. Replace `[n]` with the desired denominator
