@@ -280,12 +280,12 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 
 ### Example
 
-`Unlocked %c times (%a10/)"`
-<br><br>
+`Unlocked %c times (%a10/)`
+<br>
 `Unlocked 10 times (5/10)`
-<br><br><br>
-`Last unlocks:%n%t1(Unlock n. %i -> %w)3"`
 <br><br>
+`Last unlocks:%n%t1(Unlock n. %i -> %w)3"`
+<br>
 ```Last unlocks:
 Unlock n. 1 -> 11.24.04
 Unlock n. 2 -> 11.20.10
