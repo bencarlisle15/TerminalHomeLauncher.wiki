@@ -12,7 +12,7 @@ t-ui 6.7 introduced the new weather feature.
 
 # Troubleshooting
 
-`The weather API is busy. Trying again at...`
+## The weather API is busy. Trying again at...
 <br><br>
 This happens because t-ui uses a **free** API to gather info about the weather in your area (I can't afford a paid service). But there's a limit, **60** requests **per minute**. So, if the maximum amount of requests have already been reached, you'll have to wait **a minute**, and so on, until you find a free slot.
 
@@ -24,6 +24,17 @@ This happens because t-ui uses a **free** API to gather info about the weather i
 4. Copy the **first** key, the **alphanumeric** sequence below the **Key** header
 5. Open t-ui, type `$ weather -set_key ` and paste your key
 6. Restart t-ui
+
+## Couldn't get your location
+
+This happens because t-ui wasn't able to get your coords (your GPS sensor may be off or unavailable).
+
+### Fix
+
+`config -set weather_location [cityID OR coords]`<br><br>
+
+- `[coords]` -> latitude and longitude with a comma between (34,90)
+- `[cityID]` -> your city ID, which you can find [here](http://bulk.openweathermap.org/sample/city.list.json.gz)
 
 # Format
 
