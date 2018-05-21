@@ -272,7 +272,9 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 
 ### Values
 - `%c` -> unlock times
-- `%t[n]` -> last unlock time (using the [specified](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#multiple-time-formats) time format)
+- `%t(text)n` -> the n last unlock times
+* `%i` -> the unlock time index
+* `%w` -> the time 
 - `%n` -> newline
 - `%a[n][divider]` -> the advancement inside the cycle. Replace `[n]` with the desired denominator, and `[divider]` with the desired divider
 
@@ -281,3 +283,11 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 `Unlocked %c times (%a10/)"`
 <br><br>
 `Unlocked 10 times (5/10)`
+<br><br><br>
+`Last unlocks:%n%t1(Unlock n. %i -> %w)3"`
+<br><br>
+```Last unlocks:
+Unlock n. 1 -> 11.24.04
+Unlock n. 2 -> 11.20.10
+Unlock n. 3 -> 10.45.58
+```
