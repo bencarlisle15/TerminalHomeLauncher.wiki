@@ -16,7 +16,7 @@ My email: andreuzzi.francesco@gmail.com
 - **[Reply](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Reply)**
 - **[Notes](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notes)**
 - **[Weather](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Weather)**
-- **HTMLExtract](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract)**
+- **[HTMLExtract](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract)**
 
 ### Customization
 
