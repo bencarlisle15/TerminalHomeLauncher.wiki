@@ -24,3 +24,15 @@ This happens because t-ui uses a **free** API to gather info about the weather i
 4. Copy the **first** key, the **alphanumeric** sequence below the **Key** header
 5. Open t-ui, type `$ weather -set_key ` and paste your key
 6. Restart t-ui
+
+# Format
+
+The current weather is stored with **JSON**. You can see an **example** [here](http://samples.openweathermap.org/data/2.5/weather?q=London,uk&appid=b6907d289e10d714a6e88b30761fae22).
+<br><br>
+You can gather the information that you want inside t-ui with this format:<br>
+`%[name]`<br>
+For instance, if you want to know only the humidity level, you will change your format to:
+`%humidity` or better `Humidity: %humidity%`<br>
+The second example will appear like this:
+`Humidity: 56%`
+
