@@ -270,7 +270,15 @@ To apply a chosen time format to a format which supports the **%t** option, appe
 
 `$ config -set unlock_counter_format [format]`
 
-### Example
+### Values
+- `%c` -> unlock times
+- `%t(text)n` -> the n last unlock times
+- `%i` -> the unlock time index
+- `%w` -> the time 
+- `%n` -> newline
+- `%a[n][divider]` -> the advancement inside the cycle. Replace `[n]` with the desired denominator, and `[divider]` with the desired divider
+
+### Example 
 
 `Unlocked %c times (%a10/)`
 <br>
