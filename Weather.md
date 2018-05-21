@@ -31,7 +31,7 @@ This happens because t-ui wasn't able to get your coords (your GPS sensor may be
 
 ### Fix
 
-`config -set weather_location [cityID OR coords]`<br><br>
+`config -set weather_location [cityID OR coords]`<br>
 
 - `[coords]` -> latitude and longitude with a comma between (34,90)
 - `[cityID]` -> your city ID, which you can find [here](http://bulk.openweathermap.org/sample/city.list.json.gz)
