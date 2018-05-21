@@ -13,7 +13,7 @@ t-ui 6.7 introduced the new weather feature.
 # Troubleshooting
 
 ## The weather API is busy. Trying again at...
-<br><br>
+
 This happens because t-ui uses a **free** API to gather info about the weather in your area (I can't afford a paid service). But there's a limit, **60** requests **per minute**. So, if the maximum amount of requests have already been reached, you'll have to wait **a minute**, and so on, until you find a free slot.
 
 ### How can I avoid this?
