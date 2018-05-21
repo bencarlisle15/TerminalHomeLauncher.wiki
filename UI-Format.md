@@ -276,7 +276,7 @@ To apply a chosen time format to a format which supports the **%t** option, appe
   * `%i` -> the unlock time index
   * `%w` -> the time 
 - `%n` -> newline
-- `%a[n][divider]` -> the advancement inside the cycle. Replace `[n]` with the desired denominator, and `[divider]` with the desired divider
+- `%a[n][divider]` -> the advancement inside the cycle. Replace `[n]` with the desired denominator, and `[divider]` with the divider between numerator and denominator
 
 ### Example 
 
