@@ -29,10 +29,25 @@ This happens because t-ui uses a **free** API to gather info about the weather i
 
 The current weather is stored with **JSON**. You can see an **example** [here](http://samples.openweathermap.org/data/2.5/weather?q=London,uk&appid=b6907d289e10d714a6e88b30761fae22).
 <br><br>
-You can gather the information that you want inside t-ui with this format:<br>
-`%[name]`<br>
-For instance, if you want to know only the humidity level, you will change your format to:
-`%humidity` or better `Humidity: %humidity%`<br>
-The second example will appear like this:
+You can **gather** the information that you want inside t-ui with this **format**:<br>
+`%[name]`<br><br>
+For instance, if you want to know **only** the *humidity* level, you will change your format to:<br>
+`%humidity` or better `Humidity: %humidity%`<br><br>
+The second example will appear like this:<br>
 `Humidity: 56%`
 
+### Repeated values
+
+Since **some** `%name` (like *main*) appear **multiple times** inside the JSON file, you can **select** the one you want with **this** format:<br>
+`%[name][n]`<br><br>
+For instance, this format selects the third *main* inside the file:<br>
+`%main3`
+
+### Replace/Color
+
+You can **replace** some portions of your weather to customize them.<br>
+For instance, you let's say you want to change the weather label "Rain" to "Tears from the sky". This is how you would do it:<br>
+`#[Rain/Tears from the sky]%description`<br><br>
+You can color a piece of text with this format:<br>
+`Weather: %main, Temperature: #991100[%temp]`<br><br>
+More info [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract#the-replace-group).
