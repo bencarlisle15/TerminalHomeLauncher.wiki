@@ -57,7 +57,7 @@ For instance, this format selects the third *main* inside the file:<br>
 ### Replace/Color
 
 You can **replace** some portions of your weather to customize them.<br>
-For instance, you let's say you want to change the weather label "Rain" to "Tears from the sky". This is how you would do it:<br>
+For instance, let's say you want to change the weather label "Rain" to "Tears from the sky". This is how you would do it:<br>
 `#[Rain/Tears from the sky]%description`<br><br>
 You can color a piece of text with this format:<br>
 `Weather: %main, Temperature: #991100[%temp]`<br><br>
