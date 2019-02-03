@@ -62,3 +62,8 @@ For instance, let's say you want to change the weather label "Rain" to "Tears fr
 You can color a piece of text with this format:<br>
 `Weather: %main, Temperature: #991100[%temp]`<br><br>
 More info [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract#the-replace-group).
+
+### Conversion
+
+You can switch between Celsius and Fahrenheit using this special sequence:<br>
+`Temp: %temp$(*1.8+32)`
