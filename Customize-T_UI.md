@@ -64,7 +64,6 @@ Then **save**, go back to t-ui and use the command `restart`.
 
 # Options Index
 
-<br>
 
 ## apps.xml
 
@@ -82,7 +81,7 @@ app_groups_sorting | int | 2 | 0 = time up->down; 1 = time down->up; 2 = alphabe
 ## behavior.xml
 
 **Name** | **Type** | **Default** | **Description**
---- | --- | --- | --------
+--- | --- | --- | ---
 double_tap_lock | boolean | true | If true, t-ui will lock the screen on double tap
 double_tap_cmd | text |  | The command that will run when you touch two times the screen quickly
 random_play | boolean | true | If true, music player will play your tracks in random order
@@ -97,15 +96,15 @@ show_launch_history | boolean | true | If false, t-ui won't show the apps that y
 clear_after_cmds | int | -1 | Auto-clear after n commands (if -1, this feature will be disabled)
 clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
 max_lines | int | -1 | Set maximum number of lines that will be shown in the terminal (if -1, this feature is be disabled)
-time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time) | d MMM yyyy <br>HH:mm:ss@HH:mm:ss | Define the time format (see also Time Format)
+time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time) | d MMM yyyy HH:mm:ss@HH:mm:ss | Define the time format (see also Time Format)
 time_format_separator | text | @ | This is the separator between your different time formats
 battery_medium | int | 50 | The percentage below which the battery level will be considered "medium"
 battery_low | int | 15 | The percentage below which the battery level will be considered "low"
 device_format | [Device format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#device) | %d: %u | Define the device format
-ram_format | [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#ram) | Available RAM: %avgb GB of %totgb GB (%av%%) | Define the RAM format
+ram_format | [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#ram) | Available RAM: %avgb<br> GB of %totgb<br> GB (%av%%) | Define the RAM format
 battery_format | [Battery format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#battery) | %(Charging: /)%v% | Define the battery format
-storage_format | [Storage format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#storage) | Internal Storage: %iavgb GB / %itotgb GB (%iav%%) | Define the storage format
-network_info_format | [Network info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network) | %(WiFi - %wn/%[Mobile Data: %d3/No Internet access]) | Define the network format
+storage_format | [Storage format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#storage) | Internal Storage:<br> %iavgb GB / %itotgb<br> GB (%iav%%) | Define the storage format
+network_info_format | [Network info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network) | %(WiFi - %wn/%[Mobile<br> Data: %d3/No<br> Internet access]) | Define the network format
 input_format | [Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-input) | [%t] %p %i | Define the input format 
 output_format | [Output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output) | %o | Define the output format 
 session_info_format | [Session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info) | %u@%d:%p | Define the session info format
@@ -116,8 +115,8 @@ alias_param_separator | text | , | Define the separator between a group of param
 alias_replace_all_markers | boolean | true | If true, if you pass a lower number of parameters to an alias, t-ui will use the first one to replace the others
 multiple_cmd_separator | text | ; | The separator between two or more commands in a single input
 alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content) | %a --> [%v] | Define the format used to show your alias contents 
-external_storage_path | text | [Path to external storage] | The path to your external storage (used to evaluate free/total space)
-home_path | text | [Path to internal storage] | The path to your home directory
+external_storage_path | text | [Path to external<br> storage] | The path to your external storage (used to evaluate free/total space)
+home_path | text | [Path to internal<br> storage] | The path to your home directory
 app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App installed: %p | The format of the "app installed" message 
 app_uninstalled_format | [App uninstalled format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App uninstalled: %p | The format of the "app uninstalled" message 
 enable_music | boolean | false | If true, you will be able to use t-ui as a music player. Otherwise, the music command will try to communicate with the music player that your using
@@ -139,16 +138,16 @@ optional_values_separator | text | / | The separator between two optional values
 notes_sorting | int | 0 | 0 = time up->down; 1 = time down->up; 2 = alphabetical up->down; 3 = alphabetical down->up; 4 = locked before; 5 = unlocked before
 notes_allow_link | boolean | true | If false, adding links to notes will be disallowed (may slightly increase performance)
 orientation | int | 2 | 0 = landscape, 1 = portrait, 2 = auto-rotate
-htmlextractor_default_format | text | %t -> %v%n%a(%an = %av)(%n) | The default format used by htmlextract -use
+htmlextractor_default_format | text | %t -> %v%n%a(%an =<br> %av)(%n) | The default format used by htmlextract -use
 htmlextractor_notfound_message | text | Not found | The message printed when there are no result inside your htmlextract query
 tui_notification_time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | The time color inside the t-ui notification
 tui_notification_input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff00ff00 | The input color inside the t-ui notification
 weather_key | text | 1f798f99228596c20ccfda51b9771a86 | The key of your account on OpenWeatherMap. You can keep the default one, or create your custom key (check the wiki)
 weather_temperature_measure | text | metric | metric = Celsius; imperial = Fahrenheit; standard = Kelvin
 weather_location | int | null | The ID of your country (check the wiki) or your coords separated by a comma (lat,lon)
-weather_format | text | Weather: %main, Temp: %temp | The format used to show the weather
+weather_format | text | Weather: %main, Temp:<br> %temp | The format used to show the weather
 clear_on_lock | boolean | false | If true, t-ui will clear the screen when you lock the phone
-unlock_counter_format | text | Unlocked %c times (%a10/)%n%t(Unlock n. %i --> %w)3 | The format used to show the unlock counter
+unlock_counter_format | text | Unlocked %c times<br> (%a10/)%n%t(Unlock<br> n. %i --> %w)3 | The format used to show the unlock counter
 unlock_time_divider | text | %n | The divider between the last unlock times
 unlock_time_order | int | 1 | 1 = up-down. 2 = down-up
 unlock_counter_cycle_start | int | 6.00 | The starting hour of the unlock counter cycle (hh.mm)
@@ -198,7 +197,7 @@ reply_enabled | boolean | true | If false, notification reply will be disabled
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
 rss_default_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #f44336 | The default color
-rss_default_format | [RSS format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#format-guidelines) | %[50][green]title ### %[100][teal]description (%pubDate) | The default format
+rss_default_format | [RSS format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#format-guidelines) | %[50][green]title<br> ### %[100][teal]description (%pubDate) | The default format
 include_rss_default | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, a filter will exclude an item if it matches. If false, a filter will include an item if it matches
 rss_hidden_tags | text | img | A list of excluded tags (separated by comma)
 rss_time_format | text | %t0 | The time format used by RSS items
@@ -280,16 +279,16 @@ restart_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher
 weather_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | The color of the weather label
 unlock_counter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | The color of the unlock counter
 session_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #888888 | The color of the session info
-status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The color of the rect behind the nth status line
+status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The color of the rect behind the nth status line
 input_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the input field
 output_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the output field
 toolbar_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the toolbar
 suggestions_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the suggestions area
-status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The bg color of the nth line
+status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The bg color of the nth line
 input_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the input field
 output_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the output field
 suggestions_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the suggestions area
-status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The outline color of the nth line
+status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The outline color of the nth line
 input_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The outline color of the input field
 output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The outline color of the output field
 
@@ -301,3 +300,5 @@ output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/w
 --- | --- | --- | ---
 show_toolbar | boolean | true | If false, the toolbar is hidden
 hide_toolbar_no_input | boolean | false | If true, the toolbar will be hidden when the input field is empty
+
+<br>
