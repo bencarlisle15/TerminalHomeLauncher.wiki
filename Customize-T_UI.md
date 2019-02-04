@@ -7,7 +7,7 @@ That folder contains many files that tell t-ui how to work and decorate itself.
 - [**suggestions.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#suggestionsxml) -> color of text and background of suggestions
 - [**theme.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> color of ui elements (input, bg, output, ...)
 - [**toolbar.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#toolbarxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> options for toolbar
-- [**ui.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> enable/disable ui elements, define some behaviors
+- [**ui.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> enable/disable ui elements, define some behaviors
 - [**notifications.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#notificationsxml)
 - [**apps.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#appsxml)
 - [**rss.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#rssxml)
