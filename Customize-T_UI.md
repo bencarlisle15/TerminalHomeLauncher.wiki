@@ -69,7 +69,7 @@ Then **save**, go back to t-ui and use the command `restart`.
 ## behavior.xml
 
 **Name** | **Type** | **Default** | **Description**
---- | --- | --- | -------
+--- | --- | --- | -----------------
 double_tap_lock | boolean | true | If true, t-ui will lock the screen on double tap
 double_tap_cmd | String | "" | The command that will run when you touch two times the screen quickly
 random_play | boolean | true | If true, music player will play your tracks in random order
