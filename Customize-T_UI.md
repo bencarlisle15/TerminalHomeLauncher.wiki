@@ -66,7 +66,6 @@ Then **save**, go back to t-ui and use the command `restart`.
 
 
 
-
 ## apps.xml
 
 **Name** | **Type** | **Default** | **Description**
@@ -140,7 +139,7 @@ optional_values_separator | text | / | The separator between two optional values
 notes_sorting | int | 0 | 0 = time up->down; 1 = time down->up; 2 = alphabetical up->down; 3 = alphabetical down->up; 4 = locked before; 5 = unlocked before
 notes_allow_link | boolean | true | If false, adding links to notes will be disallowed (may slightly increase performance)
 orientation | int | 2 | 0 = landscape, 1 = portrait, 2 = auto-rotate
-htmlextractor_default_format | text | %t -> %v%n%a(%an =<br> %av)(%n) | The default format used by htmlextract -use
+htmlextractor_default_format | text | %t -> %v%n%a(%an<br> = %av)(%n) | The default format used by htmlextract -use
 htmlextractor_notfound_message | text | Not found | The message printed when there are no result inside your htmlextract query
 tui_notification_time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | The time color inside the t-ui notification
 tui_notification_input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff00ff00 | The input color inside the t-ui notification
@@ -204,7 +203,7 @@ include_rss_default | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/w
 rss_hidden_tags | text | img | A list of excluded tags (separated by comma)
 rss_time_format | text | %t0 | The time format used by RSS items
 show_rss_download | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, you will see a message when T-UI downloads a feed
-rss_download_format | [Download message format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#download-message-format) | RSS: %id --- Dow<br>nloaded %sb bytes | The message shown when an RSS feed is downloaded
+rss_download_format | [Download message format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#download-message-format) | RSS: %id --- Downloaded<br> %sb bytes | The message shown when an RSS feed is downloaded
 rss_download_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | aqua | The color of the download message
 click_rss | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, you will be able to click on an RSS item to open the associated webpage
 
@@ -281,16 +280,16 @@ restart_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher
 weather_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | The color of the weather label
 unlock_counter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | The color of the unlock counter
 session_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #888888 | The color of the session info
-status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The color of the rect behind the nth status line
+status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000,#ff000000 | The color of the rect behind the nth status line
 input_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the input field
 output_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the output field
 toolbar_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the toolbar
 suggestions_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the suggestions area
-status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The bg color of the nth line
+status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000,#ff000000 | The bg color of the nth line
 input_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the input field
 output_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the output field
 suggestions_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the suggestions area
-status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The outline color of the nth line
+status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000,#ff000000 | The outline color of the nth line
 input_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The outline color of the input field
 output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The outline color of the output field
 
