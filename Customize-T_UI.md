@@ -129,7 +129,6 @@ tui_notification_click_cmd | text |  | The command ran when the T-UI notificatio
 tui_notification_click_showhome | boolean | true | If false, the click on the T-UI notification won't bring you to your phone home
 tui_notification_lastcmds_size | int | 5 | The number of used commands that will appear inside the T-UI notification (<0 will disable the feature)
 tui_notification_lastcmds_updown | boolean | true | If true, the last used command will appear on top
-
 tui_notification_priority | int | 0 | The priority of the T-UI notification (-2 maximum priority, 2 minimum)
 long_click_vibration_duration | int | 100 | The duration (in milliseconds) of the vibration when you long click a notification or an RSS item (<0 will disable the feature)
 long_click_duration | int | 700 | The minimum duration of the long click on a notification or an RSS item
