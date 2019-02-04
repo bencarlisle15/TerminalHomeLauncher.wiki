@@ -65,16 +65,17 @@ Then **save**, go back to t-ui and use the command `restart`.
 # Options Index
 
 
+
 ## apps.xml
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-default_app_n1 | app | most_used | The first default-suggested app
-default_app_n2 | app | most_used | The second default-suggested app
-default_app_n3 | app | com.android.vending | The third default-suggested app
-default_app_n4 | app | null | The fourth default-suggested app
-default_app_n5 | app | null | The fifth default-suggested app
-app_groups_sorting | int | 2 | 0 = time up->down; 1 = time down->up; 2 = alphabetical up->down; 3 = alphabetical down->up; 4 = most used up->down; 5 = most used down->up
+default_app_n1 | app | most<br>_used | The first default-suggested app
+default_app_n2 | app | most<br>_used | The second default-suggested app
+default_app_n3 | app | com.andro<br>id.vending | The third default-suggested app
+default_app_n4 | app | nu<br>ll | The fourth default-suggested app
+default_app_n5 | app | nu<br>ll | The fifth default-suggested app
+app_groups_sorting | int | <br>2 | 0 = time up->down; 1 = time down->up; 2 = alphabetical up->down; 3 = alphabetical down->up; 4 = most used up->down; 5 = most used down->up
 
 <br>
 
@@ -82,81 +83,81 @@ app_groups_sorting | int | 2 | 0 = time up->down; 1 = time down->up; 2 = alphabe
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-double_tap_lock | boolean | true | If true, t-ui will lock the screen on double tap
-double_tap_cmd | text |  | The command that will run when you touch two times the screen quickly
-random_play | boolean | true | If true, music player will play your tracks in random order
-songs_folder | text |  | The folder that contains your music files
-songs_from_mediastore | boolean | true | If true, t-ui will get tracks from the system mediastore
-tui_notification | boolean | false | If true, there will always be a notification in your status bar, telling you that t-ui is running
-auto_show_keyboard | boolean | true | If true, your keyboard will be shown everytime you go back to t-ui
-auto_scroll | boolean | true | If true, the terminal will be automatically scrolled down when the keyboard is open
-show_hints | boolean | true | If true, t-ui will tell you some useful hints sometime
-show_alias_content | boolean | false | If true, when you use an alias you'll also be able to know what command has been executed
-show_launch_history | boolean | true | If false, t-ui won't show the apps that you launch
-clear_after_cmds | int | -1 | Auto-clear after n commands (if -1, this feature will be disabled)
-clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
-max_lines | int | -1 | Set maximum number of lines that will be shown in the terminal (if -1, this feature is be disabled)
+double_tap_lock | boolean | tr<br>ue | If true, t-ui will lock the screen on double tap
+double_tap_cmd | text | <br> | The command that will run when you touch two times the screen quickly
+random_play | boolean | tr<br>ue | If true, music player will play your tracks in random order
+songs_folder | text | <br> | The folder that contains your music files
+songs_from_mediastore | boolean | tr<br>ue | If true, t-ui will get tracks from the system mediastore
+tui_notification | boolean | fa<br>lse | If true, there will always be a notification in your status bar, telling you that t-ui is running
+auto_show_keyboard | boolean | tr<br>ue | If true, your keyboard will be shown everytime you go back to t-ui
+auto_scroll | boolean | tr<br>ue | If true, the terminal will be automatically scrolled down when the keyboard is open
+show_hints | boolean | tr<br>ue | If true, t-ui will tell you some useful hints sometime
+show_alias_content | boolean | fa<br>lse | If true, when you use an alias you'll also be able to know what command has been executed
+show_launch_history | boolean | tr<br>ue | If false, t-ui won't show the apps that you launch
+clear_after_cmds | int | -<br>1 | Auto-clear after n commands (if -1, this feature will be disabled)
+clear_after_seconds | int | -<br>1 | Auto-clear after n seconds (if -1, this feature will be disabled)
+max_lines | int | -<br>1 | Set maximum number of lines that will be shown in the terminal (if -1, this feature is be disabled)
 time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time) | d MMM yyyy HH:mm:ss@HH:mm:ss | Define the time format (see also Time Format)
-time_format_separator | text | @ | This is the separator between your different time formats
-battery_medium | int | 50 | The percentage below which the battery level will be considered "medium"
-battery_low | int | 15 | The percentage below which the battery level will be considered "low"
-device_format | [Device format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#device) | %d: %u | Define the device format
+time_format_separator | text | <br>@ | This is the separator between your different time formats
+battery_medium | int | 5<br>0 | The percentage below which the battery level will be considered "medium"
+battery_low | int | 1<br>5 | The percentage below which the battery level will be considered "low"
+device_format | [Device format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#device) | %d:<br> %u | Define the device format
 ram_format | [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#ram) | Available RAM: %avgb<br> GB of %totgb<br> GB (%av%%) | Define the RAM format
-battery_format | [Battery format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#battery) | %(Charging: /)%v% | Define the battery format
+battery_format | [Battery format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#battery) | %(Chargi<br>ng: /)%v% | Define the battery format
 storage_format | [Storage format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#storage) | Internal Storage:<br> %iavgb GB / %itotgb<br> GB (%iav%%) | Define the storage format
 network_info_format | [Network info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network) | %(WiFi - %wn/%[Mobile<br> Data: %d3/No<br> Internet access]) | Define the network format
-input_format | [Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-input) | [%t] %p %i | Define the input format 
-output_format | [Output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output) | %o | Define the output format 
-session_info_format | [Session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info) | %u@%d:%p | Define the session info format
-enable_app_launch | boolean | true | If false, you won't be able to launch apps from t-ui, unless you use "apps -frc"
-app_launch_format | [App-Launch Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch) | --> %a | Define app launch format 
-alias_param_marker | text | % | Define the marker that will be replaced with a provided param
-alias_param_separator | text | , | Define the separator between a group of params
-alias_replace_all_markers | boolean | true | If true, if you pass a lower number of parameters to an alias, t-ui will use the first one to replace the others
-multiple_cmd_separator | text | ; | The separator between two or more commands in a single input
-alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content) | %a --> [%v] | Define the format used to show your alias contents 
+input_format | [Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-input) | [%t] <br>%p %i | Define the input format 
+output_format | [Output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output) | %<br>o | Define the output format 
+session_info_format | [Session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info) | %u@%<br>d:%p | Define the session info format
+enable_app_launch | boolean | tr<br>ue | If false, you won't be able to launch apps from t-ui, unless you use "apps -frc"
+app_launch_format | [App-Launch Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch) | --><br> %a | Define app launch format 
+alias_param_marker | text | <br>% | Define the marker that will be replaced with a provided param
+alias_param_separator | text | <br>, | Define the separator between a group of params
+alias_replace_all_markers | boolean | tr<br>ue | If true, if you pass a lower number of parameters to an alias, t-ui will use the first one to replace the others
+multiple_cmd_separator | text | <br>; | The separator between two or more commands in a single input
+alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content) | %a --<br>> [%v] | Define the format used to show your alias contents 
 external_storage_path | text | [Path to external<br> storage] | The path to your external storage (used to evaluate free/total space)
 home_path | text | [Path to internal<br> storage] | The path to your home directory
-app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App installed: %p | The format of the "app installed" message 
-app_uninstalled_format | [App uninstalled format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App uninstalled: %p | The format of the "app uninstalled" message 
-enable_music | boolean | false | If true, you will be able to use t-ui as a music player. Otherwise, the music command will try to communicate with the music player that your using
-max_optional_depth | int | 2 | A value which is used to tell how deep t-ui can go in a nested optional value
-network_info_update_ms | int | 3500 | The time between two network info updates
-tui_notification_title | text | T-UI | The title of the T-UI notification
-tui_notification_subtitle | text | T-UI is running | The subtitle of the T-UI notification
-tui_notification_click_cmd | text |  | The command ran when the T-UI notification is clicked
-tui_notification_click_showhome | boolean | true | If false, the click on the T-UI notification won't bring you to your phone home
-tui_notification_lastcmds_size | int | 5 | The number of used commands that will appear inside the T-UI notification (<0 will disable the feature)
-tui_notification_lastcmds_updown | boolean | true | If true, the last used command will appear on top
-tui_notification_priority | int | 0 | The priority of the T-UI notification (-2 maximum priority, 2 minimum)
-long_click_vibration_duration | int | 100 | The duration (in milliseconds) of the vibration when you long click a notification or an RSS item (<0 will disable the feature)
-long_click_duration | int | 700 | The minimum duration of the long click on a notification or an RSS item
-click_commands | boolean | true | If true, you will be able to use a command again clicking on it
-long_click_commands | boolean | true | If true, you will be able to put a used command in the input field long-clicking it
-append_quote_before_file | boolean | false | If true, t-ui will automatically append a quote before a file inserted clicking on a suggestion
-optional_values_separator | text | / | The separator between two optional values (doesn't affect notification optional values)
-notes_sorting | int | 0 | 0 = time up->down; 1 = time down->up; 2 = alphabetical up->down; 3 = alphabetical down->up; 4 = locked before; 5 = unlocked before
-notes_allow_link | boolean | true | If false, adding links to notes will be disallowed (may slightly increase performance)
-orientation | int | 2 | 0 = landscape, 1 = portrait, 2 = auto-rotate
+app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App inst<br>alled: %p | The format of the "app installed" message 
+app_uninstalled_format | [App uninstalled format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App unins<br>talled: %p | The format of the "app uninstalled" message 
+enable_music | boolean | fa<br>lse | If true, you will be able to use t-ui as a music player. Otherwise, the music command will try to communicate with the music player that your using
+max_optional_depth | int | <br>2 | A value which is used to tell how deep t-ui can go in a nested optional value
+network_info_update_ms | int | 35<br>00 | The time between two network info updates
+tui_notification_title | text | T-<br>UI | The title of the T-UI notification
+tui_notification_subtitle | text | T-UI is<br> running | The subtitle of the T-UI notification
+tui_notification_click_cmd | text | <br> | The command ran when the T-UI notification is clicked
+tui_notification_click_showhome | boolean | tr<br>ue | If false, the click on the T-UI notification won't bring you to your phone home
+tui_notification_lastcmds_size | int | <br>5 | The number of used commands that will appear inside the T-UI notification (<0 will disable the feature)
+tui_notification_lastcmds_updown | boolean | tr<br>ue | If true, the last used command will appear on top
+tui_notification_priority | int | <br>0 | The priority of the T-UI notification (-2 maximum priority, 2 minimum)
+long_click_vibration_duration | int | 1<br>00 | The duration (in milliseconds) of the vibration when you long click a notification or an RSS item (<0 will disable the feature)
+long_click_duration | int | 7<br>00 | The minimum duration of the long click on a notification or an RSS item
+click_commands | boolean | tr<br>ue | If true, you will be able to use a command again clicking on it
+long_click_commands | boolean | tr<br>ue | If true, you will be able to put a used command in the input field long-clicking it
+append_quote_before_file | boolean | fa<br>lse | If true, t-ui will automatically append a quote before a file inserted clicking on a suggestion
+optional_values_separator | text | <br>/ | The separator between two optional values (doesn't affect notification optional values)
+notes_sorting | int | <br>0 | 0 = time up->down; 1 = time down->up; 2 = alphabetical up->down; 3 = alphabetical down->up; 4 = locked before; 5 = unlocked before
+notes_allow_link | boolean | tr<br>ue | If false, adding links to notes will be disallowed (may slightly increase performance)
+orientation | int | <br>2 | 0 = landscape, 1 = portrait, 2 = auto-rotate
 htmlextractor_default_format | text | %t -> %v%n%a(%an =<br> %av)(%n) | The default format used by htmlextract -use
-htmlextractor_notfound_message | text | Not found | The message printed when there are no result inside your htmlextract query
-tui_notification_time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | The time color inside the t-ui notification
-tui_notification_input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff00ff00 | The input color inside the t-ui notification
+htmlextractor_notfound_message | text | Not <br>found | The message printed when there are no result inside your htmlextract query
+tui_notification_time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03<br>A9F4 | The time color inside the t-ui notification
+tui_notification_input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>0ff00 | The input color inside the t-ui notification
 weather_key | text | 1f798f99228596c20ccfda51b9771a86 | The key of your account on OpenWeatherMap. You can keep the default one, or create your custom key (check the wiki)
-weather_temperature_measure | text | metric | metric = Celsius; imperial = Fahrenheit; standard = Kelvin
-weather_location | int | null | The ID of your country (check the wiki) or your coords separated by a comma (lat,lon)
+weather_temperature_measure | text | met<br>ric | metric = Celsius; imperial = Fahrenheit; standard = Kelvin
+weather_location | int | nu<br>ll | The ID of your country (check the wiki) or your coords separated by a comma (lat,lon)
 weather_format | text | Weather: %main, Temp:<br> %temp | The format used to show the weather
-clear_on_lock | boolean | false | If true, t-ui will clear the screen when you lock the phone
+clear_on_lock | boolean | fa<br>lse | If true, t-ui will clear the screen when you lock the phone
 unlock_counter_format | text | Unlocked %c times<br> (%a10/)%n%t(Unlock<br> n. %i --> %w)3 | The format used to show the unlock counter
-unlock_time_divider | text | %n | The divider between the last unlock times
-unlock_time_order | int | 1 | 1 = up-down. 2 = down-up
-unlock_counter_cycle_start | int | 6.00 | The starting hour of the unlock counter cycle (hh.mm)
-not_available_text | text | n/a | The text shown when a value is not available
-back_button_enabled | boolean | true | If true, the back button will put the previous command inside the input area
-weather_update_time | int | 3600 | The weather update time in seconds. This can only be used if you're using a custom weather key
-location_update_mintime | boolean | 20 | The amount of time between two location updates (in minutes, must be an integer value)
-location_update_mindistance | int | 500 | The minimum distance (in meters) to get a location update
-show_weather_updates | boolean | true | If false, t-ui won't show information about the weather in the output field
+unlock_time_divider | text | %<br>n | The divider between the last unlock times
+unlock_time_order | int | <br>1 | 1 = up-down. 2 = down-up
+unlock_counter_cycle_start | int | 6.<br>00 | The starting hour of the unlock counter cycle (hh.mm)
+not_available_text | text | n<br>/a | The text shown when a value is not available
+back_button_enabled | boolean | tr<br>ue | If true, the back button will put the previous command inside the input area
+weather_update_time | int | 36<br>00 | The weather update time in seconds. This can only be used if you're using a custom weather key
+location_update_mintime | boolean | 2<br>0 | The amount of time between two location updates (in minutes, must be an integer value)
+location_update_mindistance | int | 5<br>00 | The minimum distance (in meters) to get a location update
+show_weather_updates | boolean | tr<br>ue | If false, t-ui won't show information about the weather in the output field
 
 <br>
 
@@ -164,7 +165,7 @@ show_weather_updates | boolean | true | If false, t-ui won't show information ab
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-default_search | text | -gg | The param that will be used if you type "search apples" instead of "search -param apples"
+default_search | text | -<br>gg | The param that will be used if you type "search apples" instead of "search -param apples"
 
 <br>
 
@@ -172,15 +173,15 @@ default_search | text | -gg | The param that will be used if you type "search ap
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-show_notifications | boolean | false | If true, t-ui will show every incoming notification
-app_notification_enabled_default | boolean | true | If true, t-ui will show notifications from all apps, unless they are explicitly excluded. If false, t-ui won't show a notification from a specific app unless it was 	explicitly included
-default_notification_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00FF00 | The default color
+show_notifications | boolean | fa<br>lse | If true, t-ui will show every incoming notification
+app_notification_enabled_default | boolean | tr<br>ue | If true, t-ui will show notifications from all apps, unless they are explicitly excluded. If false, t-ui won't show a notification from a specific app unless it was 	explicitly included
+default_notification_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00<br>FF00 | The default color
 notification_format | text | [%t] %pkg: %[100][teal]title --- %text | The default format
-click_notification | boolean | true | If true, T-UI will perform the operation associated with the original notification when you click it
-long_click_notification | boolean | true | If true, you will be able to perform some quick operations long-clicking a notification
-notification_popup_exclude_app | boolean | true | If false, the "Exclude app" option won't be shown in the long click popup menu
-notification_popup_exclude_notification | boolean | true | If false, the "Exclude notification" option won't be shown in the long click popup menu
-notification_popup_reply | boolean | true | If false, the "Reply to the last notification" option won't be shown in the long click popup menu
+click_notification | boolean | tr<br>ue | If true, T-UI will perform the operation associated with the original notification when you click it
+long_click_notification | boolean | tr<br>ue | If true, you will be able to perform some quick operations long-clicking a notification
+notification_popup_exclude_app | boolean | tr<br>ue | If false, the "Exclude app" option won't be shown in the long click popup menu
+notification_popup_exclude_notification | boolean | tr<br>ue | If false, the "Exclude notification" option won't be shown in the long click popup menu
+notification_popup_reply | boolean | tr<br>ue | If false, the "Reply to the last notification" option won't be shown in the long click popup menu
 
 <br>
 
@@ -188,7 +189,7 @@ notification_popup_reply | boolean | true | If false, the "Reply to the last not
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-reply_enabled | boolean | true | If false, notification reply will be disabled
+reply_enabled | boolean | tr<br>ue | If false, notification reply will be disabled
 
 <br>
 
@@ -196,15 +197,15 @@ reply_enabled | boolean | true | If false, notification reply will be disabled
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-rss_default_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #f44336 | The default color
+rss_default_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #f4<br>4336 | The default color
 rss_default_format | [RSS format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#format-guidelines) | %[50][green]title<br> ### %[100][teal]description (%pubDate) | The default format
-include_rss_default | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, a filter will exclude an item if it matches. If false, a filter will include an item if it matches
-rss_hidden_tags | text | img | A list of excluded tags (separated by comma)
-rss_time_format | text | %t0 | The time format used by RSS items
-show_rss_download | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, you will see a message when T-UI downloads a feed
+include_rss_default | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | tr<br>ue | If true, a filter will exclude an item if it matches. If false, a filter will include an item if it matches
+rss_hidden_tags | text | i<br>mg | A list of excluded tags (separated by comma)
+rss_time_format | text | %<br>t0 | The time format used by RSS items
+show_rss_download | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | tr<br>ue | If true, you will see a message when T-UI downloads a feed
 rss_download_format | [Download message format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#download-message-format) | RSS: %id --- Downloaded %sb bytes | The message shown when an RSS feed is downloaded
-rss_download_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | aqua | The color of the download message
-click_rss | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, you will be able to click on an RSS item to open the associated webpage
+rss_download_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | aq<br>ua | The color of the download message
+click_rss | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | tr<br>ue | If true, you will be able to click on an RSS item to open the associated webpage
 
 <br>
 
@@ -212,36 +213,36 @@ click_rss | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defini
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-show_suggestions | boolean | true | If false, suggestions won't be shown
-transparent_suggestions | boolean | false | If true, the background will be transparent
-default_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | The default text color
-default_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffff | The default background color
-apps_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Apps suggestions text color
-apps_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00897B | Apps suggestions background color
-alias_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Aliases suggestions text color
-alias_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF5722 | Aliases suggestions background color
-cmd_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Commands suggestions text color
-cmd_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #76FF03 | Commands suggestions background color
-song_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Songs suggestions text color
-song_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #EEFF41 | Songs suggestions background color
-contact_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Contacts suggestions text color
-contact_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #64FFDA | Contacts suggestions background color
-file_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Files suggestions text color
-file_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Files suggestions background color
-suggest_alias_default | boolean | true | If true, your alias will be shown when the input field is empty
-suggest_appgp_default | boolean | true | If true, your app groups will be shown when the input field is empty
-click_to_launch | boolean | true | If true, some suggestions will be executed as soon as you click them
-suggestions_size | int | 12 | The text size of the suggestions
-double_space_click_first_suggestion | boolean | true | If true, t-ui will simulate a click on the current first suggestion if you double-click the space bar
-noinput_suggestions_order | text | 0(5)1(5)2(2)3(5) | The order and the number of suggestions that appears on-screen when the input field is empty. 0=apps, 1=alias, 2=cmds, 3=app groups. Put between round brackets the maximum number of suggestions of the leading type
-suggestions_order | text | 2(2)0(5)1(5)3(3) | The order and the number of suggestions that appears on-screen. 0=apps, 1=alias, 2=cmds, 3=app groups. Put between round brackets the maximum number of suggestions of the leading type
-noinput_min_command_priority | int | 5 | The minimum priority of a command shown when the input field is empty
-file_suggestions_minrate | int | -1 | The minimum rate of a file suggestion
-app_suggestions_minrate | int | -1 | The minimum rate of an app suggestion
-contact_suggestions_minrate | int | -1 | The minimum rate of a contact suggestion
-song_suggestions_minrate | int | -1 | The minimum rate of a song suggestion
-hide_suggestions_when_empty | text | always | If "always" the suggestion area will be hidden when there are no suggestions. If "true" it will be hidden only if also the input area is empty. "false" disables the feature
-suggestions_spaces | text | 15,15,25,20 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
+show_suggestions | boolean | tr<br>ue | If false, suggestions won't be shown
+transparent_suggestions | boolean | fa<br>lse | If true, the background will be transparent
+default_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00<br>0000 | The default text color
+default_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff<br>ffff | The default background color
+apps_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | <br> | Apps suggestions text color
+apps_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00<br>897B | Apps suggestions background color
+alias_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | <br> | Aliases suggestions text color
+alias_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF<br>5722 | Aliases suggestions background color
+cmd_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | <br> | Commands suggestions text color
+cmd_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #76<br>FF03 | Commands suggestions background color
+song_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | <br> | Songs suggestions text color
+song_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #EE<br>FF41 | Songs suggestions background color
+contact_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | <br> | Contacts suggestions text color
+contact_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #64<br>FFDA | Contacts suggestions background color
+file_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | <br> | Files suggestions text color
+file_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03<br>A9F4 | Files suggestions background color
+suggest_alias_default | boolean | tr<br>ue | If true, your alias will be shown when the input field is empty
+suggest_appgp_default | boolean | tr<br>ue | If true, your app groups will be shown when the input field is empty
+click_to_launch | boolean | tr<br>ue | If true, some suggestions will be executed as soon as you click them
+suggestions_size | int | 1<br>2 | The text size of the suggestions
+double_space_click_first_suggestion | boolean | tr<br>ue | If true, t-ui will simulate a click on the current first suggestion if you double-click the space bar
+noinput_suggestions_order | text | 0(5)1(5)<br>2(2)3(5) | The order and the number of suggestions that appears on-screen when the input field is empty. 0=apps, 1=alias, 2=cmds, 3=app groups. Put between round brackets the maximum number of suggestions of the leading type
+suggestions_order | text | 2(2)0(5)<br>1(5)3(3) | The order and the number of suggestions that appears on-screen. 0=apps, 1=alias, 2=cmds, 3=app groups. Put between round brackets the maximum number of suggestions of the leading type
+noinput_min_command_priority | int | <br>5 | The minimum priority of a command shown when the input field is empty
+file_suggestions_minrate | int | -<br>1 | The minimum rate of a file suggestion
+app_suggestions_minrate | int | -<br>1 | The minimum rate of an app suggestion
+contact_suggestions_minrate | int | -<br>1 | The minimum rate of a contact suggestion
+song_suggestions_minrate | int | -<br>1 | The minimum rate of a song suggestion
+hide_suggestions_when_empty | text | alw<br>ays | If "always" the suggestion area will be hidden when there are no suggestions. If "true" it will be hidden only if also the input area is empty. "false" disables the feature
+suggestions_spaces | text | 15,15<br>,25,20 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
 
 <br>
 
@@ -249,48 +250,48 @@ suggestions_spaces | text | 15,15,25,20 | [External horizontal margin],[E. verti
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff00ff00 | Input color
-output_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Output color
-bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | Background color
-device_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | Device label color
-battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Battery label color when the battery level is high
-battery_color_medium | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FFEB3B | Battery label color when the battery level is medium
-battery_color_low | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF5722 | Battery label color when the battery level is low
-time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Time label color
-storage_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #9C27B0 | Storage label color
-ram_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | RAM label color
-network_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FFCA28 | 
-toolbar_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | Toolbar background color
-toolbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff0000 | Toolbar icons color
-enter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Enter icon color
-cursor_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffff | 
-overlay_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #80000000 | The overlay that overlaps to the background (only when system_wallpaper is true)
-alias_content_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #1DE9B6 | Alias content color
-statusbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Status Bar color (5.0+)
-navigationbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Navigation Bar color (5.0+)
-app_installed_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App installed message color
-app_uninstalled_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App uninstalled message color
-hint_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Hint color
-mark_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #CDDC39 | The background color that will be used as marker
-notes_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #8BC34A | The default color of your notes
-notes_locked_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #3D5AFE | The color of your locked notes
-link_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #0000EE | The color of the links
-restart_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | The color of the restart message
-weather_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | The color of the weather label
-unlock_counter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | The color of the unlock counter
-session_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #888888 | The color of the session info
+input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>0ff00 | Input color
+output_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff<br>fffff | Output color
+bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | Background color
+device_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff<br>f9800 | Device label color
+battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4C<br>AF50 | Battery label color when the battery level is high
+battery_color_medium | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF<br>EB3B | Battery label color when the battery level is medium
+battery_color_low | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF<br>5722 | Battery label color when the battery level is low
+time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03<br>A9F4 | Time label color
+storage_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #9C<br>27B0 | Storage label color
+ram_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff<br>44336 | RAM label color
+network_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF<br>CA28 | 
+toolbar_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000<br>00000 | Toolbar background color
+toolbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff<br>f0000 | Toolbar icons color
+enter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff<br>fffff | Enter icon color
+cursor_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff<br>ffff | 
+overlay_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #800<br>00000 | The overlay that overlaps to the background (only when system_wallpaper is true)
+alias_content_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #1D<br>E9B6 | Alias content color
+statusbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00<br>0000 | Status Bar color (5.0+)
+navigationbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00<br>0000 | Navigation Bar color (5.0+)
+app_installed_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF<br>7043 | App installed message color
+app_uninstalled_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF<br>7043 | App uninstalled message color
+hint_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4C<br>AF50 | Hint color
+mark_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #CD<br>DC39 | The background color that will be used as marker
+notes_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #8B<br>C34A | The default color of your notes
+notes_locked_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #3D<br>5AFE | The color of your locked notes
+link_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00<br>00EE | The color of the links
+restart_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff<br>fffff | The color of the restart message
+weather_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff<br>44336 | The color of the weather label
+unlock_counter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff<br>f9800 | The color of the unlock counter
+session_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #88<br>8888 | The color of the session info
 status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The color of the rect behind the nth status line
-input_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the input field
-output_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the output field
-toolbar_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the toolbar
-suggestions_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the suggestions area
+input_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The color of the rect behind the input field
+output_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The color of the rect behind the output field
+toolbar_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The color of the rect behind the toolbar
+suggestions_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The color of the rect behind the suggestions area
 status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The bg color of the nth line
-input_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the input field
-output_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the output field
-suggestions_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the suggestions area
+input_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The background color of the input field
+output_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The background color of the output field
+suggestions_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The background color of the suggestions area
 status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000,#ff000000 | The outline color of the nth line
-input_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The outline color of the input field
-output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The outline color of the output field
+input_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The outline color of the input field
+output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff0<br>00000 | The outline color of the output field
 
 <br>
 
@@ -298,7 +299,7 @@ output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/w
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-show_toolbar | boolean | true | If false, the toolbar is hidden
-hide_toolbar_no_input | boolean | false | If true, the toolbar will be hidden when the input field is empty
+show_toolbar | boolean | tr<br>ue | If false, the toolbar is hidden
+hide_toolbar_no_input | boolean | fa<br>lse | If true, the toolbar will be hidden when the input field is empty
 
 <br>
