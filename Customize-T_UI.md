@@ -3,10 +3,10 @@ t-ui customization files are located in the t-ui folder (check [T_UI Folder](htt
 That folder contains many files that tell t-ui how to work and decorate itself.  
 
 - [**behavior.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> define the behavior of t-ui in many situations
-- [**cmd.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#cmdxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> behavior of some commands
-- [**suggestions.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#suggestionsxml)-> color of text and background of suggestions
-- [**theme.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml) -> color of ui elements (input, bg, output, ...)
-- [**toolbar.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#toolbarxml) -> options for toolbar
+- [**cmd.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#cmdxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> behavior of some commands
+- [**suggestions.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#suggestionsxml) -> color of text and background of suggestions
+- [**theme.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> color of ui elements (input, bg, output, ...)
+- [**toolbar.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#toolbarxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> options for toolbar
 - [**ui.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml) -> enable/disable ui elements, define some behaviors
 - [**notifications.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#notificationsxml)
 - [**apps.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#appsxml)
