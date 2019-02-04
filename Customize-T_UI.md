@@ -97,7 +97,7 @@ show_launch_history | boolean | true | If false, t-ui won't show the apps that y
 clear_after_cmds | int | -1 | Auto-clear after n commands (if -1, this feature will be disabled)
 clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
 max_lines | int | -1 | Set maximum number of lines that will be shown in the terminal (if -1, this feature is be disabled)
-time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time) | d MMM yyyy HH:mm:ss@HH:mm:ss | Define the time format (see also Time Format)
+time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time) | d MMM yyyy <br>HH:mm:ss@HH:mm:ss | Define the time format (see also Time Format)
 time_format_separator | text | @ | This is the separator between your different time formats
 battery_medium | int | 50 | The percentage below which the battery level will be considered "medium"
 battery_low | int | 15 | The percentage below which the battery level will be considered "low"
