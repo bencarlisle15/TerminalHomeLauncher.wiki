@@ -82,7 +82,7 @@ app_groups_sorting | int | 2 | 0 = time up->down; 1 = time down->up; 2 = alphabe
 ## behavior.xml
 
 **Name** | **Type** | **Default** | **Description**
---- | --- | --- | ---
+--- | --- | --- | --------
 double_tap_lock | boolean | true | If true, t-ui will lock the screen on double tap
 double_tap_cmd | text |  | The command that will run when you touch two times the screen quickly
 random_play | boolean | true | If true, music player will play your tracks in random order
