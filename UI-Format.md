@@ -276,7 +276,20 @@ To apply a chosen time format to a format which supports the **%t** option, appe
   * `%i` -> the unlock time index
   * `%w` -> the time 
 - `%n` -> newline
-- `%a[n][divider]` -> the advancement inside the cycle. Replace `[n]` with the desired denominator, and `[divider]` with the divider between numerator and denominator
+- `%a[n][divider]` -> the progress in the cycle. Replace `[n]` with the desired denominator, and `[divider]` with the divider between numerator and denominator.
+
+### Cycle
+
+You can change the cycle start time setting the option `unlock_counter_cycle_start` (behavior.xml). A cycle lasts 24hrs.
+<br>
+For instance:
+
+**Cycle start** | **Time now** | **Format** | **Output**
+--- | --- | --- | ---
+06.00 | 10.00 | %a24. | 4.24
+06.00 | 20.00 | %a24. | 14.24
+00.00 | 10.00 | %a12- | 5-12
+06.00 | 23.00 | %a12/ | 11/12
 
 ### Example 
 
