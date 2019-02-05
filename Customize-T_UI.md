@@ -65,7 +65,6 @@ Then **save**, go back to t-ui and use the command `restart`.
 # Options Index
 
 
-
 ## apps.xml
 
 **Name** | **Type** | **Default** | **Description**
@@ -148,7 +147,7 @@ weather_temperature_measure | text | metric | metric = Celsius; imperial = Fahre
 weather_location | int | null | The ID of your country (check the wiki) or your coords separated by a comma (lat,lon)
 weather_format | text | Weather: %main, Temp:<br> %temp | The format used to show the weather
 clear_on_lock | boolean | false | If true, t-ui will clear the screen when you lock the phone
-unlock_counter_format | text | Unlocked %c times<br> (%a10/)%n%t(Unlock<br> n. %i --> %w)3 | The format used to show the unlock counter
+unlock_counter_format | [Unlock counter format](https://github.com/fAndreuzzi/TUI-ConsoleLauncher/wiki/UI-Format#unlock-counter) | Unlocked %c times<br> (%a10/)%n%t(Unlock<br> n. %i --> %w)3 | The format used to show the unlock counter
 unlock_time_divider | text | %n | The divider between the last unlock times
 unlock_time_order | int | 1 | 1 = up-down. 2 = down-up
 unlock_counter_cycle_start | int | 6.00 | The starting hour of the unlock counter cycle (hh.mm)
