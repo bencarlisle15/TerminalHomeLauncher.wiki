@@ -128,7 +128,7 @@ tui_notification_click_cmd | text |  | The command ran when the T-UI notificatio
 tui_notification_click_showhome | boolean | true | If false, the click on the T-UI notification won't bring you to your phone home
 tui_notification_lastcmds_size | int | 5 | The number of used commands that will appear inside the T-UI notification (<0 will disable the feature)
 tui_notification_lastcmds_updown | boolean | true | If true, the last used command will appear on top
-tui_notification_priority | int | 0 | The priority of the T-UI notification (-2 maximum priority, 2 minimum)
+tui_notification_priority | int | 0 | The priority of the T-UI notification (min: -2, max: 2)
 long_click_vibration_duration | int | 100 | The duration (in milliseconds) of the vibration when you long click a notification or an RSS item (<0 will disable the feature)
 long_click_duration | int | 700 | The minimum duration of the long click on a notification or an RSS item
 click_commands | boolean | true | If true, you will be able to use a command again clicking on it
@@ -279,18 +279,18 @@ restart_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher
 weather_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | The color of the weather label
 unlock_counter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | The color of the unlock counter
 session_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #888888 | The color of the session info
-status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000,#ff000000 | The color of the rect behind the nth status line
-input_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the input field
-output_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the output field
-toolbar_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the toolbar
-suggestions_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The color of the rect behind the suggestions area
-status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000,#ff000000 | The bg color of the nth line
-input_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the input field
-output_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the output field
-suggestions_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The background color of the suggestions area
-status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000<br>,#ff000000,#ff000000<br>,#ff000000,#ff000000 | The outline color of the nth line
-input_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The outline color of the input field
-output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | The outline color of the output field
+status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The color of the rect behind the nth status line
+input_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the input field
+output_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the output field
+toolbar_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the toolbar
+suggestions_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the suggestions area
+status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The bg color of the nth line
+input_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the input field
+output_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the output field
+suggestions_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the suggestions area
+status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The outline color of the nth line
+input_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The outline color of the input field
+output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The outline color of the output field
 
 <br>
 
