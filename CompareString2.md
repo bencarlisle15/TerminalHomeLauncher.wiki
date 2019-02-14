@@ -29,8 +29,11 @@ Choose an ID from the table below:
 *Metric distance* | METRICLCS | 19
 
 Then use the following command:
+
 `config -set suggestions_algorithm ID`
+
 For instance, if you want to use the normalized-distance version of `JACCARD`, you will use the command:
+
 `config -set suggestions_algorithm 5`
 <br>
 You can get more info about the available algorithms [here](https://github.com/tdebatty/java-string-similarity) and [here](https://github.com/fAndreuzzi/CompareString2).
