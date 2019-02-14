@@ -3,6 +3,7 @@ T-UI 6.12 introduced [**CompareString2**](https://github.com/fAndreuzzi/CompareS
 ## Algorithms
 
 In order to change the **algorithm** used to compare your Stings, you need to set the option `suggestions_algorithm` in `suggestions.xml`.
+
 Choose an ID from the table below:
 
 **Category** | **Algorithm** | ID
