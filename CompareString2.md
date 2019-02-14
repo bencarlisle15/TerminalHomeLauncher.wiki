@@ -39,3 +39,22 @@ For instance, if you want to use the *normalized-distance* version of `JACCARD`,
 <br>
 
 You can get more info about the available algorithms [here](https://github.com/tdebatty/java-string-similarity) and [here](https://github.com/fAndreuzzi/CompareString2).
+
+## Deadline
+
+#### Result ranges
+
+**Category** | **Equals** | **Different**
+:--- | :---: | :---:
+Distance | 0 | +Infinity
+Normalized distance | 0 | 1
+Normalized similarity | 1 | 0
+Metric distance | 0 | +Infinity
+
+As you can see, there are some cases when an **higher** result means that the Strings are "more equal" (i.e. `normalized-similarity`) whereas the situation is opposite in other cases (i.e. `distance`, `normalized-distance`, `metric-distance`).
+
+Keep the table above in mind when you set your deadline, with the command
+
+`config -set suggestions_deadline [deadline]`
+
+Check [here](https://github.com/tdebatty/java-string-similarity#normalized-metric-similarity-and-distance) and [here](https://github.com/fAndreuzzi/CompareString2#result-ranges) for more details.
