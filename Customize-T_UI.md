@@ -234,4 +234,141 @@ click_to_launch | boolean | true | If true, some suggestions will be executed as
 suggestions_size | int | 12 | The text size of the suggestions
 double_space_click_first_suggestion | boolean | true | If true, t-ui will simulate a click on the current first suggestion if you double-click the space bar
 noinput_suggestions_order | text | 0(5)1(5)2(2)3(5) | The order and the number of suggestions that appears on-screen when the input field is empty. 0=apps, 1=alias, 2=cmds, 3=app groups. Put between round brackets the maximum number of suggestions of the leading type
-suggestions_order | text | 2(2)0(5)1(5)3(3) | The order and the number of suggestions that appears on-screen. 0=apps, 1=alias, 2=cmds, 3=app g
+suggestions_order | text | 2(2)0(5)1(5)3(3) | The order and the number of suggestions that appears on-screen. 0=apps, 1=alias, 2=cmds, 3=app groups. Put between round brackets the maximum number of suggestions of the leading type
+noinput_min_command_priority | int | 5 | The minimum priority of a command shown when the input field is empty
+file_suggestions_minrate | int | -1 | The minimum rate of a file suggestion
+app_suggestions_minrate | int | -1 | The minimum rate of an app suggestion
+contact_suggestions_minrate | int | -1 | The minimum rate of a contact suggestion
+song_suggestions_minrate | int | -1 | The minimum rate of a song suggestion
+hide_suggestions_when_empty | text | always | If "always" the suggestion area will be hidden when there are no suggestions. If "true" it will be hidden only if also the input area is empty. "false" disables the feature
+suggestions_spaces | text | 15,15,25,20 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
+suggestions_per_category | int | 5 | The number of suggestions shown per category. This doesn't affect "noinput_suggestions_order" and "suggestions_order"
+suggestions_deadline | text | 0.45 | The min/max rank that a suggestion needs to get in order to be shown. min/max depends on the comparison algorithm
+suggestions_algorithm | int | 13 | The algorithm used to compare strings
+
+<br>
+
+## theme.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff00ff00 | Input color
+output_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Output color
+bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | Background color
+device_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | Device label color
+battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Battery label color when the battery level is high
+battery_color_medium | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FFEB3B | Battery label color when the battery level is medium
+battery_color_low | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF5722 | Battery label color when the battery level is low
+time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Time label color
+storage_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #9C27B0 | Storage label color
+ram_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | RAM label color
+network_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FFCA28 | 
+toolbar_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | Toolbar background color
+toolbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff0000 | Toolbar icons color
+enter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Enter icon color
+cursor_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffff | 
+overlay_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #80000000 | The overlay that overlaps to the background (only when system_wallpaper is true)
+alias_content_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #1DE9B6 | Alias content color
+statusbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Status Bar color (5.0+)
+navigationbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Navigation Bar color (5.0+)
+app_installed_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App installed message color
+app_uninstalled_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App uninstalled message color
+hint_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Hint color
+mark_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #CDDC39 | The background color that will be used as marker
+notes_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #8BC34A | The default color of your notes
+notes_locked_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #3D5AFE | The color of your locked notes
+link_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #0000EE | The color of the links
+restart_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | The color of the restart message
+weather_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | The color of the weather label
+unlock_counter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | The color of the unlock counter
+session_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #888888 | The color of the session info
+status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The color of the rect behind the nth status line
+input_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the input field
+output_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the output field
+toolbar_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the toolbar
+suggestions_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the suggestions area
+status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The bg color of the nth line
+input_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the input field
+output_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the output field
+suggestions_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the suggestions area
+status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The outline color of the nth line
+input_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The outline color of the input field
+output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The outline color of the output field
+
+<br>
+
+## toolbar.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+show_toolbar | boolean | true | If false, the toolbar is hidden
+hide_toolbar_no_input | boolean | false | If true, the toolbar will be hidden when the input field is empty
+
+<br>
+
+## ui.xml
+
+**Name** | **Type** | **Default** | **Description**
+--- | --- | --- | ---
+show_enter_button | boolean | true | Hide/show the enter button
+system_font | boolean | false | If false, the default t-ui font ("Lucida Console") will be used for all texts
+ram_size | int | 13 | The ram label font size
+battery_size | int | 13 | The battery label font size
+device_size | int | 13 | The device label font size
+time_size | int | 13 | The time label font size
+storage_size | int | 13 | The storage label font size
+network_size | int | 13 | The network label font size
+notes_size | int | 13 | Notes size
+input_output_size | int | 15 | The input/output font size
+input_bottom | boolean | true | If false, the input field will be placed on top of the screen
+show_ram | boolean | true | If false, the RAM label will be hidden
+show_device_name | boolean | true | If false, the device label will be hidden
+show_battery | boolean | true | If false, the battery label will be hidden
+show_network_info | boolean | true | If false, the network info label will be hidden
+show_storage_info | boolean | true | If false, the time label will be hidden
+show_notes | boolean | true | If false, the notes label will be hidden
+enable_battery_status | boolean | true | If true, battery color will change when your battery level reach different percentages battery_color high, battery_color_medium, battery_color_low. If false, only battery_color_high is used
+show_time | boolean | true | If false, the time label will be hidden
+username | text | user | Your username
+deviceName | text | [Default device name] | Your device name
+system_wallpaper | boolean | false | If true, your system wallpaper will be used as background
+fullscreen | boolean | false | If true, t-ui will run in fullscreen mode
+device_index | int | 0 | This is used to order the labels on top of the screen
+ram_index | int | 1 | This is used to order the labels on top of the screen
+battery_index | int | 2 | This is used to order the labels on top of the screen
+time_index | int | 3 | This is used to order the labels on top of the screen
+storage_index | int | 4 | This is used to order the labels on top of the screen
+network_index | int | 5 | This is used to order the labels on top of the screen
+notes_index | int | 6 | This is used to order the labels on top of the screen
+status_lines_alignment | text | 0,-1,-1,-1,-1,-1<br>,-1,-1,-1 | The alignment of the nth status line (<0 = left, =0 = center, >0 = right)
+input_prefix | text | $ | The prefix placed before every input
+input_root_prefix | text | # | The prefix placed before a root command ("su ...")
+display_margin_mm | text | 0,0,0,0 | [left margin],[top margin],[right margin],[bottom margin]
+ignore_bar_color | boolean | false | If true, statusbar_color and navigationbar_color will be ignored
+show_app_installed | boolean | true | If true, you will receive a message when you install an app
+show_app_uninstalled | boolean | true | If true, you will receive a message when you uninstall an app
+show_session_info | boolean | true | If true, when your input field is empty there will be a short line containing some information about the current session
+notes_header | text | %( --- Notes : %c<br> ---%n/No notes) | The header above your notes
+notes_footer | text | %(%n --- ----- ---/) | The footer below your notes
+notes_divider | text | %n | The divider between two notes
+show_restart_message | boolean | true | If false, the restart message won't be shown
+notes_max_lines | int | 10 | The max number of lines of notes (-1 to disable)
+show_scroll_notes_message | boolean | true | If true, you will get a message when your notes reach the value set in notes_max_lines
+show_weather | boolean | false | If true, you will see a label containing the weather in your area
+weather_index | int | 7 | This is used to order the labels on top of the screen
+weather_size | int | 13 | Weather size
+show_unlock_counter | boolean | true | If false, the unlock counter feature will be disabled
+unlock_index | int | 8 | This is used to order the labels on top of the screen
+unlock_size | int | 13 | Unlock size
+statusbar_light_icons | boolean | true | If true, your status bar icons will be white. Dark otherwise
+bgrect_params | text | 2,0 | [Stroke width],[Rect corner radius]
+shadow_params | text | 2,2,0.2 | [Shadow X offset],[Shadow Y offset],[Shadow radius]
+text_redraw_times | int | 1 | A greater value will result in a bigger outline
+status_lines_margins | text | 3,3,0,0 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
+output_field_margins | text | 3,3,0,0 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
+input_field_margins | text | 3,3,0,0 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
+input_area_margins | text | 3,3,0,0 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
+toolbar_margins | text | 3,3,0,0 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
+suggestions_area_margin | text | 3,3,0,0 | [External horizontal margin],[E. vertical margin],[Internal horizontal margin],[I. vertical margin]
+
+<br>
