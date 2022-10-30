@@ -1,7 +1,5 @@
-This is the **wiki**/**tutorial** of **T-UI** (Linux CLI Launcher).  
+This is the **wiki**/**tutorial** of **Terminal Home Launcher**.  
 I'm **still working** on this, feel free to write me an e-mail if I forgot something.
-
-My email: andreuzzi.francesco@gmail.com
 
 <br>
 
@@ -21,17 +19,17 @@ My email: andreuzzi.francesco@gmail.com
 
 ### Customization
 
-- **[Customize T-UI](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI)**
-- **[UI format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format)**
-- **[Themes](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Themes)**
-- **[Font](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Font)**
+- **[Customize T-UI](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI)**
+- **[UI format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format)**
+- **[Themes](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Themes)**
+- **[Font](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Font)**
 
 ### How-To
 
-- **[Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors)**
-- **[Regular Expressions](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions)**
-- **[T-UI Folder](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/T_UI-Folder)**
-- **[Root Commands](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Root-commands)**
-- **[Format Bug report](https://github.com/Andre1299/TUI-ConsoleLauncher/blob/master/README.md#how-to-format-a-bug-report)**
+- **[Defining Colors](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors)**
+- **[Regular Expressions](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Regular-Expressions)**
+- **[T-UI Folder](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/T_UI-Folder)**
+- **[Root Commands](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Root-commands)**
+- **[Format Bug report](https://github.com/bencarlisle15/TerminalHomeLauncher/blob/master/README.md#how-to-format-a-bug-report)**
 
-### **[FAQ](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/FAQ)**
+### **[FAQ](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/FAQ)**
