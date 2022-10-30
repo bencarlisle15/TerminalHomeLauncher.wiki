@@ -7,15 +7,15 @@ I'm **still working** on this, feel free to write me an e-mail if I forgot somet
 
 ### Features
 
-- **[Alias](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias)**
-- **[Notifications](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications)**
-- **[Apps](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Apps)**
-- **[RSS Reader](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader)**
-- **[Reply](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Reply)**
-- **[Notes](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notes)**
-- **[Weather](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Weather)**
-- **[HTMLExtract](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract)**
-- **[CompareString2](https://github.com/fAndreuzzi/TUI-ConsoleLauncher/wiki/CompareString2)**
+- **[Alias](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Alias)**
+- **[Notifications](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Notifications)**
+- **[Apps](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Apps)**
+- **[RSS Reader](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/RSS-reader)**
+- **[Reply](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Reply)**
+- **[Notes](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Notes)**
+- **[Weather](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Weather)**
+- **[HTMLExtract](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/HTMLExtract)**
+- **[CompareString2](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/CompareString2)**
 
 ### Customization
 
