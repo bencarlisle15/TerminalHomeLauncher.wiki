@@ -24,13 +24,13 @@ Then, grant the notifications access to t-ui.
 
 `notifications -clr #color appName`
 
-**Tip**: Have a look at [Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors)
+**Tip**: Have a look at [Defining Colors](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors)
 
 ## Add a filter
 
 This command:  
 `notifications -add_filter 1 [df]og`  
-will set a filter with id "1" which excludes every notifications whose title matches the [regex](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions) `[df]og`.
+will set a filter with id "1" which excludes every notifications whose title matches the [regex](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Regular-Expressions) `[df]og`.
 
 So, every notifications which contains the word "dog" or the word "fog" won't be shown.
 
@@ -91,13 +91,13 @@ The last value will **always** be used as placeholder if the text is not found (
 
 This command:  
 `notifications -title_filter 1 [df]og`  
-will set a filter with id "1" which excludes every notifications whose title matches this [Regular Expression](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions).
+will set a filter with id "1" which excludes every notifications whose title matches this [Regular Expression](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Regular-Expressions).
 
 So, every notifications which contains the word "dog" or the word "fog" in its title won't be shown.
 
 "id" can be any integer value, it's needed to create filter groups.
 
-**Tip**: have a look at the [Regular Expressions](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions).
+**Tip**: have a look at the [Regular Expressions](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Regular-Expressions).
 
 ### Title filter
 
@@ -144,7 +144,7 @@ For example, this will apply the above filter group only to WhatsApp (and not, f
 
 ## Format notifications
 
-You can customize the format used to show notifications. Check the file [notifications.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#notificationsxml).
+You can customize the format used to show notifications. Check the file [notifications.xml](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#notificationsxml).
 
 Values:
 - sender app package: `%pkg`

@@ -1,17 +1,17 @@
 # Index
 
-- [**Input**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-input)
-- [**Output**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output)
-- [**App launch**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch)
-- [**Session Info**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info)
-- [**App Installed/Uninstalled**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message)
-- [**Time**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time)
-- [**Device**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#device)
-- [**RAM**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#ram)
-- [**Battery**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#battery)
-- [**Storage**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#storage)
-- [**Network**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network)
-- [**Unlock counter**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#unlock-counter)
+- [**Input**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-input)
+- [**Output**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-output)
+- [**App launch**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-app-launch)
+- [**Session Info**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-session-info)
+- [**App Installed/Uninstalled**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-app-installeduninstalled-message)
+- [**Time**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#time)
+- [**Device**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#device)
+- [**RAM**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#ram)
+- [**Battery**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#battery)
+- [**Storage**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#storage)
+- [**Network**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#network)
+- [**Unlock counter**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#unlock-counter)
 
 ## Format input
 
@@ -21,8 +21,8 @@
 
 ### Values
 - input text: `%i`
-- prefix: `%p` (check [input_prefix](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml) and [input_root_prefix](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml))
-- time/date: `%t` (check [time_format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))
+- prefix: `%p` (check [input_prefix](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#uixml) and [input_root_prefix](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#uixml))
+- time/date: `%t` (check [time_format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#behaviorxml))
 - newline: `%n`
 
 ### Example
@@ -77,8 +77,8 @@ $ echo t-ui!
 
 ### Example
 
-- `--> %a` --> ohi.andre.consolelauncher.LauncherActivity
-- `Launching: %n (%p)` Launching: T-UI (ohi.andre.consolelauncher)
+- `--> %a` --> com.bencarlisle15.TerminalHomeLauncher.LauncherActivity
+- `Launching: %n (%p)` Launching: T-UI (com.bencarlisle15.TerminalHomeLauncher)
 
 ## Format app installed/uninstalled message
 
@@ -100,8 +100,8 @@ $ echo t-ui!
 `$ config -set device_format [format]`
 
 ### Values
-1. device name -> `%d` (check also [device_name](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml))
-2. username -> `%u` (check also [username](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml))
+1. device name -> `%d` (check also [device_name](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#uixml))
+2. username -> `%u` (check also [username](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#uixml))
 3. newline -> `%n`
 
 ## RAM
@@ -214,7 +214,7 @@ Output:
 
 ### Multiple time formats
 
-You can define more than one time format. Check the option "time_format_separator" [behaviors.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml). By default, its value is "**@**".
+You can define more than one time format. Check the option "time_format_separator" [behaviors.xml](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#behaviorxml). By default, its value is "**@**".
 
 In order to have more than one time format, edit your time_format option in this way:
 

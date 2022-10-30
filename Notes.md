@@ -48,7 +48,7 @@ Example:<br>
 Example:<br>
 `notes -add #aa0011(hello t-ui), how are you?`
 
-(Check also [Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors))
+(Check also [Defining Colors](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors))
 
 ## Links
 

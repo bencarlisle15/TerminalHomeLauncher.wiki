@@ -49,14 +49,14 @@ The `/` symbol is the value of `optional_value_separator`.
 ## Example
 
 Matched node:<br>
-`<a href="https://github.com/Andre1299/TUI-ConsoleLauncher/subscription" class="myClass" role="button">This is a link</a>`
+`<a href="https://github.com/bencarlisle15/TerminalHomeLauncher/subscription" class="myClass" role="button">This is a link</a>`
 
 ### Example 1
 Format:<br>
 `#[%t(href)]`
 <br><br>
 Output:<br>
-[https://github.com/Andre1299/TUI-ConsoleLauncher/subscription](https://github.com/Andre1299/TUI-ConsoleLauncher/subscription)
+[https://github.com/bencarlisle15/TerminalHomeLauncher/subscription](https://github.com/bencarlisle15/TerminalHomeLauncher/subscription)
 
 ### Example 2
 Format:<br>
@@ -65,7 +65,7 @@ Format:<br>
 Output:<br>
 ```
 a -> This is a link
-href = https://github.com/Andre1299/TUI-ConsoleLauncher/subscription
+href = https://github.com/bencarlisle15/TerminalHomeLauncher/subscription
 class = myClass
 role = button
 ```
@@ -77,7 +77,7 @@ Format:<br>
 Output:<br>
 ```
 linkTag -> This is not a plain text
-href = https://github.com/Andre1299/TUI-ConsoleLauncher/subscription
+href = https://github.com/bencarlisle15/TerminalHomeLauncher/subscription
 class = myClass
 role = button
 ```

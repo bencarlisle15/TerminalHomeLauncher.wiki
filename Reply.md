@@ -1,7 +1,7 @@
 The `reply` command was introduced in t-ui beta 6.5. You can use it to reply from t-ui to some notifications (**not all**) which uses **inline reply**, a new feature that can be used in **Android 5.0+**.
 
 ## 0.
-Enable [Notifications](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Notifications#activation) in t-ui.<br>
+Enable [Notifications](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Notifications#activation) in t-ui.<br>
 Make sure that the app is not excluded.
 
 ## 1. Bind

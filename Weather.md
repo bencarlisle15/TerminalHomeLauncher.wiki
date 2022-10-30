@@ -61,7 +61,7 @@ For instance, let's say you want to change the weather label "Rain" to "Tears fr
 `#[Rain/Tears from the sky]%description`<br><br>
 You can color a piece of text with this format:<br>
 `Weather: %main, Temperature: #991100[%temp]`<br><br>
-More info [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/HTMLExtract#the-replace-group).
+More info [here](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/HTMLExtract#the-replace-group).
 
 ### Conversion
 

@@ -86,13 +86,13 @@ Example:<br>
 
 `apps -gp_bg_color [groupName] [#color]`
 
-(check [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) for more details)
+(check [here](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) for more details)
  about colors
 ## Set the foreground color
 
 `apps -gp_fore_color [groupName] [#color]`
 
-(check [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) for more details about colors)
+(check [here](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) for more details about colors)
 
 ## List your groups
 

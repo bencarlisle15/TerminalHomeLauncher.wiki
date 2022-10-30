@@ -55,7 +55,7 @@ For example:
 
 ## Parameterized aliases
 
-Have a look at *alias_param_marker* and *alias_param_separator* ([behavior.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+Have a look at *alias_param_marker* and *alias_param_separator* ([behavior.xml](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#behaviorxml)).
 
 To create a parameterized alias, use the usual command  
 `alias -add`  
@@ -89,7 +89,7 @@ to quickly open the corresponding bus plan.
 
 ## Format alias content
 
-Have a look at *alias_content_format* ([behavior.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)).
+Have a look at *alias_content_format* ([behavior.xml](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#behaviorxml)).
 
 Values:
 - `%a` -> alias name

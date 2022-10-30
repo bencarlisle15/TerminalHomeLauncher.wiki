@@ -96,7 +96,7 @@ To overcome the problem, replace every space inside your regex with a `\s` (= an
 
 ## Groups
 
-**Regexes** support a very nice feature called **capturing groups**.  You can find more details [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Regular-Expressions#capturing-groups).
+**Regexes** support a very nice feature called **capturing groups**.  You can find more details [here](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Regular-Expressions#capturing-groups).
 
 Create a new command like this:
 

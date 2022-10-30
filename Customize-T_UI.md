@@ -1,18 +1,18 @@
-t-ui customization files are located in the t-ui folder (check [T_UI Folder](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/T_UI-Folder) to get further information).
+t-ui customization files are located in the t-ui folder (check [T_UI Folder](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/T_UI-Folder) to get further information).
 
 That folder contains many files that tell t-ui how to work and decorate itself.  
 
-- [**behavior.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> define the behavior of t-ui in many situations
-- [**cmd.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#cmdxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> behavior of some commands
-- [**suggestions.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#suggestionsxml) -> color of text and background of suggestions
-- [**theme.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#themexml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> color of ui elements (input, bg, output, ...)
-- [**toolbar.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#toolbarxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> options for toolbar
-- [**ui.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#uixml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> enable/disable ui elements, define some behaviors
-- [**notifications.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#notificationsxml)
-- [**apps.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#appsxml)
-- [**rss.xml**](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#rssxml)
+- [**behavior.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#behaviorxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> define the behavior of t-ui in many situations
+- [**cmd.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#cmdxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> behavior of some commands
+- [**suggestions.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#suggestionsxml) -> color of text and background of suggestions
+- [**theme.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#themexml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> color of ui elements (input, bg, output, ...)
+- [**toolbar.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#toolbarxml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> options for toolbar
+- [**ui.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#uixml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> enable/disable ui elements, define some behaviors
+- [**notifications.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#notificationsxml)
+- [**apps.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#appsxml)
+- [**rss.xml**](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Customize-T_UI#rssxml)
 
-**Note that colors are defined in the configuration files in hexadecimal format. Refer to [Defining Colors](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) if you are not familiar with this format.**
+**Note that colors are defined in the configuration files in hexadecimal format. Refer to [Defining Colors](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) if you are not familiar with this format.**
 
 # How to
 
@@ -96,29 +96,29 @@ show_launch_history | boolean | true | If false, t-ui won't show the apps that y
 clear_after_cmds | int | -1 | Auto-clear after n commands (if -1, this feature will be disabled)
 clear_after_seconds | int | -1 | Auto-clear after n seconds (if -1, this feature will be disabled)
 max_lines | int | -1 | Set maximum number of lines that will be shown in the terminal (if -1, this feature is be disabled)
-time_format | [Time Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#time) | d MMM yyyy HH:<br>mm:ss@HH:mm:ss | Define the time format (see also Time Format)
+time_format | [Time Format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#time) | d MMM yyyy HH:<br>mm:ss@HH:mm:ss | Define the time format (see also Time Format)
 time_format_separator | text | @ | This is the separator between your different time formats
 battery_medium | int | 50 | The percentage below which the battery level will be considered "medium"
 battery_low | int | 15 | The percentage below which the battery level will be considered "low"
-device_format | [Device format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#device) | %d: %u | Define the device format
-ram_format | [RAM format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#ram) | Available RAM: %avgb<br> GB of %totgb<br> GB (%av%%) | Define the RAM format
-battery_format | [Battery format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#battery) | %(Charging: /)%v% | Define the battery format
-storage_format | [Storage format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#storage) | Internal Storage:<br> %iavgb GB / %itotgb<br> GB (%iav%%) | Define the storage format
-network_info_format | [Network info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#network) | %(WiFi - %wn/%[Mobile<br> Data: %d3/No<br> Internet access]) | Define the network format
-input_format | [Input format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-input) | [%t] %p %i | Define the input format 
-output_format | [Output format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-output) | %o | Define the output format 
-session_info_format | [Session info format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-session-info) | %u@%d:%p | Define the session info format
+device_format | [Device format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#device) | %d: %u | Define the device format
+ram_format | [RAM format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#ram) | Available RAM: %avgb<br> GB of %totgb<br> GB (%av%%) | Define the RAM format
+battery_format | [Battery format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#battery) | %(Charging: /)%v% | Define the battery format
+storage_format | [Storage format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#storage) | Internal Storage:<br> %iavgb GB / %itotgb<br> GB (%iav%%) | Define the storage format
+network_info_format | [Network info format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#network) | %(WiFi - %wn/%[Mobile<br> Data: %d3/No<br> Internet access]) | Define the network format
+input_format | [Input format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-input) | [%t] %p %i | Define the input format 
+output_format | [Output format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-output) | %o | Define the output format 
+session_info_format | [Session info format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-session-info) | %u@%d:%p | Define the session info format
 enable_app_launch | boolean | true | If false, you won't be able to launch apps from t-ui, unless you use "apps -frc"
-app_launch_format | [App-Launch Format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-launch) | --> %a | Define app launch format 
+app_launch_format | [App-Launch Format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-app-launch) | --> %a | Define app launch format 
 alias_param_marker | text | % | Define the marker that will be replaced with a provided param
 alias_param_separator | text | , | Define the separator between a group of params
 alias_replace_all_markers | boolean | true | If true, if you pass a lower number of parameters to an alias, t-ui will use the first one to replace the others
 multiple_cmd_separator | text | ; | The separator between two or more commands in a single input
-alias_content_format | [Alias content format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Alias#format-alias-content) | %a --> [%v] | Define the format used to show your alias contents 
+alias_content_format | [Alias content format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Alias#format-alias-content) | %a --> [%v] | Define the format used to show your alias contents 
 external_storage_path | text | [Path to external<br> storage] | The path to your external storage (used to evaluate free/total space)
 home_path | text | [Path to internal<br> storage] | The path to your home directory
-app_installed_format | [App installed format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App installed: %p | The format of the "app installed" message 
-app_uninstalled_format | [App uninstalled format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App uninstalled: %p | The format of the "app uninstalled" message 
+app_installed_format | [App installed format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App installed: %p | The format of the "app installed" message 
+app_uninstalled_format | [App uninstalled format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#format-app-installeduninstalled-message) | App uninstalled: %p | The format of the "app uninstalled" message 
 enable_music | boolean | false | If true, you will be able to use t-ui as a music player. Otherwise, the music command will try to communicate with the music player that your using
 max_optional_depth | int | 2 | A value which is used to tell how deep t-ui can go in a nested optional value
 network_info_update_ms | int | 3500 | The time between two network info updates
@@ -140,14 +140,14 @@ notes_allow_link | boolean | true | If false, adding links to notes will be disa
 orientation | int | 2 | 0 = landscape, 1 = portrait, 2 = auto-rotate
 htmlextractor_default_format | text | %t -> %v%n%a(%an<br> = %av)(%n) | The default format used by htmlextract -use
 htmlextractor_notfound_message | text | Not found | The message printed when there are no result inside your htmlextract query
-tui_notification_time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | The time color inside the t-ui notification
-tui_notification_input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff00ff00 | The input color inside the t-ui notification
+tui_notification_time_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #03A9F4 | The time color inside the t-ui notification
+tui_notification_input_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ff00ff00 | The input color inside the t-ui notification
 weather_key | text | 1f798f99228596c2<br>0ccfda51b9771a86 | The key of your account on OpenWeatherMap. You can keep the default one, or create your custom key (check the wiki)
 weather_temperature_measure | text | metric | metric = Celsius; imperial = Fahrenheit; standard = Kelvin
 weather_location | int | null | The ID of your country (check the wiki) or your coords separated by a comma (lat,lon)
 weather_format | text | Weather: %main, Temp:<br> %temp | The format used to show the weather
 clear_on_lock | boolean | false | If true, t-ui will clear the screen when you lock the phone
-unlock_counter_format | [Unlock counter format](https://github.com/fAndreuzzi/TUI-ConsoleLauncher/wiki/UI-Format#unlock-counter) | Unlocked %c times<br> (%a10/)%n%t(Unlock<br> n. %i --> %w)3 | The format used to show the unlock counter
+unlock_counter_format | [Unlock counter format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/UI-Format#unlock-counter) | Unlocked %c times<br> (%a10/)%n%t(Unlock<br> n. %i --> %w)3 | The format used to show the unlock counter
 unlock_time_divider | text | %n | The divider between the last unlock times
 unlock_time_order | int | 1 | 1 = up-down. 2 = down-up
 unlock_counter_cycle_start | int | 6.00 | The starting hour of the unlock counter cycle (hh.mm)
@@ -174,7 +174,7 @@ default_search | text | -gg | The param that will be used if you type "search ap
 --- | --- | --- | ---
 show_notifications | boolean | false | If true, t-ui will show every incoming notification
 app_notification_enabled_default | boolean | true | If true, t-ui will show notifications from all apps, unless they are explicitly excluded. If false, t-ui won't show a notification from a specific app unless it was 	explicitly included
-default_notification_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00FF00 | The default color
+default_notification_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00FF00 | The default color
 notification_format | text | [%t] %pkg: %[100][t<br>eal]title --- %text | The default format
 click_notification | boolean | true | If true, T-UI will perform the operation associated with the original notification when you click it
 long_click_notification | boolean | true | If true, you will be able to perform some quick operations long-clicking a notification
@@ -196,15 +196,15 @@ reply_enabled | boolean | true | If false, notification reply will be disabled
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-rss_default_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #f44336 | The default color
-rss_default_format | [RSS format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#format-guidelines) | %[50][green]title<br> ### %[100][teal]description (%pubDate) | The default format
-include_rss_default | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, a filter will exclude an item if it matches. If false, a filter will include an item if it matches
+rss_default_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #f44336 | The default color
+rss_default_format | [RSS format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/RSS-reader#format-guidelines) | %[50][green]title<br> ### %[100][teal]description (%pubDate) | The default format
+include_rss_default | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | true | If true, a filter will exclude an item if it matches. If false, a filter will include an item if it matches
 rss_hidden_tags | text | img | A list of excluded tags (separated by comma)
 rss_time_format | text | %t0 | The time format used by RSS items
-show_rss_download | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, you will see a message when T-UI downloads a feed
-rss_download_format | [Download message format](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/RSS-reader#download-message-format) | RSS: %id --- Downloaded<br> %sb bytes | The message shown when an RSS feed is downloaded
-rss_download_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | aqua | The color of the download message
-click_rss | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | true | If true, you will be able to click on an RSS item to open the associated webpage
+show_rss_download | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | true | If true, you will see a message when T-UI downloads a feed
+rss_download_format | [Download message format](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/RSS-reader#download-message-format) | RSS: %id --- Downloaded<br> %sb bytes | The message shown when an RSS feed is downloaded
+rss_download_message_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | aqua | The color of the download message
+click_rss | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | true | If true, you will be able to click on an RSS item to open the associated webpage
 
 <br>
 
@@ -214,20 +214,20 @@ click_rss | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defini
 --- | --- | --- | ---
 show_suggestions | boolean | true | If false, suggestions won't be shown
 transparent_suggestions | boolean | false | If true, the background will be transparent
-default_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | The default text color
-default_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffff | The default background color
-apps_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Apps suggestions text color
-apps_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00897B | Apps suggestions background color
-alias_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Aliases suggestions text color
-alias_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF5722 | Aliases suggestions background color
-cmd_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Commands suggestions text color
-cmd_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #76FF03 | Commands suggestions background color
-song_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Songs suggestions text color
-song_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #EEFF41 | Songs suggestions background color
-contact_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Contacts suggestions text color
-contact_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #64FFDA | Contacts suggestions background color
-file_text_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) |  | Files suggestions text color
-file_bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Files suggestions background color
+default_text_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #000000 | The default text color
+default_bg_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ffffff | The default background color
+apps_text_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) |  | Apps suggestions text color
+apps_bg_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00897B | Apps suggestions background color
+alias_text_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) |  | Aliases suggestions text color
+alias_bg_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #FF5722 | Aliases suggestions background color
+cmd_text_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) |  | Commands suggestions text color
+cmd_bg_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #76FF03 | Commands suggestions background color
+song_text_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) |  | Songs suggestions text color
+song_bg_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #EEFF41 | Songs suggestions background color
+contact_text_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) |  | Contacts suggestions text color
+contact_bg_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #64FFDA | Contacts suggestions background color
+file_text_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) |  | Files suggestions text color
+file_bg_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #03A9F4 | Files suggestions background color
 suggest_alias_default | boolean | true | If true, your alias will be shown when the input field is empty
 suggest_appgp_default | boolean | true | If true, your app groups will be shown when the input field is empty
 click_to_launch | boolean | true | If true, some suggestions will be executed as soon as you click them
@@ -252,48 +252,48 @@ suggestions_algorithm | int | 13 | The algorithm used to compare strings
 
 **Name** | **Type** | **Default** | **Description**
 --- | --- | --- | ---
-input_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff00ff00 | Input color
-output_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Output color
-bg_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ff000000 | Background color
-device_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | Device label color
-battery_color_high | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Battery label color when the battery level is high
-battery_color_medium | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FFEB3B | Battery label color when the battery level is medium
-battery_color_low | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF5722 | Battery label color when the battery level is low
-time_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #03A9F4 | Time label color
-storage_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #9C27B0 | Storage label color
-ram_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | RAM label color
-network_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FFCA28 | 
-toolbar_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | Toolbar background color
-toolbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff0000 | Toolbar icons color
-enter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | Enter icon color
-cursor_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffff | 
-overlay_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #80000000 | The overlay that overlaps to the background (only when system_wallpaper is true)
-alias_content_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #1DE9B6 | Alias content color
-statusbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Status Bar color (5.0+)
-navigationbar_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #000000 | Navigation Bar color (5.0+)
-app_installed_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App installed message color
-app_uninstalled_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #FF7043 | App uninstalled message color
-hint_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #4CAF50 | Hint color
-mark_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #CDDC39 | The background color that will be used as marker
-notes_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #8BC34A | The default color of your notes
-notes_locked_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #3D5AFE | The color of your locked notes
-link_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #0000EE | The color of the links
-restart_message_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffffffff | The color of the restart message
-weather_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #fff44336 | The color of the weather label
-unlock_counter_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #ffff9800 | The color of the unlock counter
-session_info_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #888888 | The color of the session info
-status_lines_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The color of the rect behind the nth status line
-input_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the input field
-output_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the output field
-toolbar_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the toolbar
-suggestions_bgrectcolor | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the suggestions area
-status_lines_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The bg color of the nth line
-input_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the input field
-output_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the output field
-suggestions_bg | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The background color of the suggestions area
-status_lines_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The outline color of the nth line
-input_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The outline color of the input field
-output_shadow_color | [color](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) | #00000000 | The outline color of the output field
+input_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ff00ff00 | Input color
+output_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ffffffff | Output color
+bg_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ff000000 | Background color
+device_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ffff9800 | Device label color
+battery_color_high | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #4CAF50 | Battery label color when the battery level is high
+battery_color_medium | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #FFEB3B | Battery label color when the battery level is medium
+battery_color_low | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #FF5722 | Battery label color when the battery level is low
+time_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #03A9F4 | Time label color
+storage_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #9C27B0 | Storage label color
+ram_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #fff44336 | RAM label color
+network_info_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #FFCA28 | 
+toolbar_bg | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | Toolbar background color
+toolbar_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ffff0000 | Toolbar icons color
+enter_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ffffffff | Enter icon color
+cursor_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ffffff | 
+overlay_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #80000000 | The overlay that overlaps to the background (only when system_wallpaper is true)
+alias_content_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #1DE9B6 | Alias content color
+statusbar_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #000000 | Status Bar color (5.0+)
+navigationbar_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #000000 | Navigation Bar color (5.0+)
+app_installed_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #FF7043 | App installed message color
+app_uninstalled_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #FF7043 | App uninstalled message color
+hint_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #4CAF50 | Hint color
+mark_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #CDDC39 | The background color that will be used as marker
+notes_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #8BC34A | The default color of your notes
+notes_locked_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #3D5AFE | The color of your locked notes
+link_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #0000EE | The color of the links
+restart_message_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ffffffff | The color of the restart message
+weather_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #fff44336 | The color of the weather label
+unlock_counter_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #ffff9800 | The color of the unlock counter
+session_info_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #888888 | The color of the session info
+status_lines_bgrectcolor | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The color of the rect behind the nth status line
+input_bgrectcolor | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the input field
+output_bgrectcolor | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the output field
+toolbar_bgrectcolor | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the toolbar
+suggestions_bgrectcolor | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The color of the rect behind the suggestions area
+status_lines_bg | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The bg color of the nth line
+input_bg | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The background color of the input field
+output_bg | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The background color of the output field
+suggestions_bg | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The background color of the suggestions area
+status_lines_shadow_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000,#00000000<br>,#00000000,#00000000<br>,#00000000<br>,#00000000,#00000000<br>,#00000000,#00000000 | The outline color of the nth line
+input_shadow_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The outline color of the input field
+output_shadow_color | [color](https://github.com/bencarlisle15/TerminalHomeLauncher/wiki/Defining-Colors) | #00000000 | The outline color of the output field
 
 <br>
 
